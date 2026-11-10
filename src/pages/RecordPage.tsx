@@ -599,9 +599,11 @@ export default function RecordPage() {
           </CollapsibleSection>
 
           {/* 4. FamilySearch — Add as Source */}
+          <div id="fs-add-source" className="scroll-mt-4">
           <CollapsibleSection title="FamilySearch — Add as Source" defaultOpen={!!frontMatter.verified && !frontMatter.on_familysearch}>
             <FamilySearchPanel recordId={frontMatter.id} frontMatter={frontMatter} body={body} setStatus={setStatus} />
           </CollapsibleSection>
+          </div>
 
           {/* 5. Tools (collapsed) */}
           <CollapsibleSection title="Tools" defaultOpen={false}>

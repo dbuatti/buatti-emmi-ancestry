@@ -98,3 +98,17 @@ export async function callApiOpenInbox() {
   }
   return data as { ok: boolean; path: string };
 }
+
+/** Mark a derived task done (or clear it). Key: personId|type|eventType|recordId. */
+export async function callApiTaskDone(key: string, doneOn: string | null) {
+  const res = await fetch('/api/task-done', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ key, doneOn }),
+  });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) {
+    throw new Error(data.error ?? `API error: ${res.status}`);
+  }
+  return data as { ok: boolean };
+}

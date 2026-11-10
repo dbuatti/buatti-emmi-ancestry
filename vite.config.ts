@@ -1338,6 +1338,74 @@ function localRecordsApiPlugin(): Plugin {
           return;
         }
 
+        // ---- POST /api/task-done ----
+        // Manual done/undone marks for derived tasks (the queue re-derives
+        // everything, so "done" needs a sidecar like person-skips.json).
+        // Body: { key: "personId|type|eventType|recordId", doneOn: "yyyy-mm-dd" | null }
+        if (method === "POST" && url === "/api/task-done") {
+          readBody(req)
+            .then((raw) => {
+              try {
+                const { key, doneOn } = JSON.parse(raw);
+                if (typeof key !== "string" || !/^[a-z0-9_|.-]+$/i.test(key)) {
+                  return sendJson(res, 400, { error: "invalid key" });
+                }
+                const storePath = path.resolve(__dirname, "src", "data", "task-done.json");
+                let store: Record<string, Record<string, unknown>> = {};
+                if (fs.existsSync(storePath)) {
+                  try { store = JSON.parse(fs.readFileSync(storePath, "utf-8")) || {}; } catch { store = {}; }
+                }
+                if (doneOn === null || doneOn === undefined || doneOn === "") {
+                  delete store[key];
+                } else {
+                  store[key] = { doneOn };
+                }
+                fs.writeFileSync(storePath, JSON.stringify(store, null, 2) + "\n");
+                return sendJson(res, 200, { ok: true });
+              } catch (e: any) {
+                return sendJson(res, 500, { error: e.message });
+              }
+            })
+            .catch(() => sendJson(res, 500, { error: "Failed to read body" }));
+          return;
+        }
+
+        // ---- POST /api/person-photo ----
+        // Avatar upload for the spotlight cards. Body: { personId, dataUrl }.
+        // Writes records-local/_avatars/<personId>.png (served by the
+        // existing /records-local route) and records the path in
+        // src/data/person-meta.json as `photo`. Dev-only, ~5MB cap.
+        if (method === "POST" && url === "/api/person-photo") {
+          readBody(req)
+            .then((raw) => {
+              try {
+                const { personId, dataUrl } = JSON.parse(raw);
+                if (typeof personId !== "string" || !/^[a-z0-9-]+$/i.test(personId)) {
+                  return sendJson(res, 400, { error: "invalid personId" });
+                }
+                const m = typeof dataUrl === "string" && dataUrl.match(/^data:(image\/(png|jpeg|webp));base64,(.+)$/);
+                if (!m) return sendJson(res, 400, { error: "dataUrl must be a PNG/JPEG/WebP data URL" });
+                const buf = Buffer.from(m[3], "base64");
+                if (buf.length > 5 * 1024 * 1024) return sendJson(res, 413, { error: "image too large (5MB max)" });
+                const dir = path.join(RECORDS_LOCAL, "_avatars");
+                if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
+                fs.writeFileSync(path.join(dir, `${personId}.png`), buf);
+                const storePath = path.resolve(__dirname, "src", "data", "person-meta.json");
+                let store: Record<string, Record<string, unknown>> = {};
+                if (fs.existsSync(storePath)) {
+                  try { store = JSON.parse(fs.readFileSync(storePath, "utf-8")) || {}; } catch { store = {}; }
+                }
+                store[personId] = { ...(store[personId] ?? {}), photo: `_avatars/${personId}.png` };
+                fs.writeFileSync(storePath, JSON.stringify(store, null, 2) + "\n");
+                return sendJson(res, 200, { ok: true, photo: `_avatars/${personId}.png` });
+              } catch (e: any) {
+                return sendJson(res, 500, { error: e.message });
+              }
+            })
+            .catch(() => sendJson(res, 500, { error: "Failed to read body" }));
+          return;
+        }
+
         // ---- POST /api/person-meta ----
         // Persists per-person extras (FamilySearch ID, alt profiles, links,
         // notes) into src/data/person-meta.json. The client merges the entry

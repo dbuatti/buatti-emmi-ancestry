@@ -10,10 +10,12 @@ import { getAllTasksForPerson } from '../../scripts/next-task';
 import eventRequests from '@/data/event-requests.json';
 import fsChecks from '@/data/fs-checks.json';
 import personSkips from '@/data/person-skips.json';
+import personMeta from '@/data/person-meta.json';
 import { getAllRecords } from '@/lib/record-loader';
 import type { RecordEntry } from '@/lib/record-loader';
 import { FactQualificationPanel } from '@/components/FactQualificationPanel';
 import { PersonTaskList } from '@/components/PersonTaskList';
+import { Spotlight } from '@/components/Spotlight';
 import { calculateCompleteness } from '@/lib/research';
 
 interface ThreadLink {
@@ -70,7 +72,9 @@ const ResearchPeople = () => {
         eventRequests as unknown as Parameters<typeof getAllTasksForPerson>[2],
         new Date(),
         fsChecks as unknown as Parameters<typeof getAllTasksForPerson>[4],
-        personSkips as unknown as Parameters<typeof getAllTasksForPerson>[5]
+        personSkips as unknown as Parameters<typeof getAllTasksForPerson>[5],
+        personMeta as unknown as Parameters<typeof getAllTasksForPerson>[6],
+        initialPeople
       );
       counts.set(p.id, tasks.length);
     }
@@ -154,6 +158,10 @@ const ResearchPeople = () => {
             Systems-analyst view of every person in the tree: research completeness, linked records,
             open leads, open questions, and connected correspondence threads.
           </p>
+        </div>
+
+        <div className="mb-6">
+          <Spotlight />
         </div>
 
         {/* Filters */}

@@ -49,23 +49,34 @@ export function calculateCompleteness(
       (verified * 1.0 + unverifiedFound * 0.5 + requested * 0.35 + searching * 0.25) / total;
   }
 
-  // Research status score (20%): statuses carry suffixes
-  // ("Confirmed — Fully Mapped", "In Progress — Marriage Cert Requested"),
-  // so match on the leading word.
-  const leadingStatus = (person.researchStatus?.status ?? '').split(' — ')[0];
+  // Research status score (20%). Statuses carry suffixes ("Confirmed — Fully
+  // Mapped", "Confirmed (indirect)"), so match on the leading word with
+  // parentheticals stripped. Unrecognised non-empty statuses get the
+  // benefit of the doubt (0.2); only an explicitly bad/absent status scores 0.
+  const leadingStatus = (person.researchStatus?.status ?? '')
+    .split(' — ')[0]
+    .replace(/\s*\(.*\)\s*$/, '')
+    .trim();
   const statusMap: Record<string, number> = {
     'Confirmed': 1.0,
     'In Progress': 0.5,
     'Outstanding': 0.2,
     'Ruled Out': 0.0,
   };
-  const statusScore = statusMap[leadingStatus] ?? 0;
+  const statusScore = leadingStatus in statusMap ? statusMap[leadingStatus] : (leadingStatus ? 0.2 : 0);
+
+  // A date/place holding "Unknown", "TBC" etc. is NOT a known fact.
+  // ('1952 (exact date TBC)' counts as missing — the exact value is unknown.)
+  const isKnown = (v: unknown): boolean =>
+    typeof v === 'string' &&
+    v.trim().length > 0 &&
+    !/unknown|t\.?\s*b\.?\s*c\.?|to be confirmed|\btbd\b/i.test(v);
 
   // Facts score (20%): count present key facts
   const keyFacts = [
-    !!person.birthDate,
-    !!person.birthPlace,
-    person.isLiving ? true : !!person.deathDate,
+    isKnown(person.birthDate),
+    isKnown(person.birthPlace),
+    person.isLiving ? true : isKnown(person.deathDate),
     (person.parents?.length ?? 0) > 0,
     (person.spouses?.length ?? 0) > 0,
   ];

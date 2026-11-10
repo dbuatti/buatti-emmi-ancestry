@@ -3,6 +3,8 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { getNextStepInfo } from '@/lib/workflow-steps';
 import type { RecordFrontMatter } from '@/types/record';
+import { initialPeople } from '@/data/familyDataWrapper';
+import { getMeta } from '@/lib/person-meta';
 
 interface RecordNextStepProps {
   recordId: string;
@@ -105,16 +107,42 @@ export function RecordNextStep({
               {copied ? 'Copied ✓' : 'Copy prompt'}
             </Button>
           )}
-          {next.number === 5 && (
-            <Button
-              size="sm"
-              variant="outline"
-              className="text-xs h-7 px-3"
-              onClick={() => window.open('https://www.familysearch.org/tree/find/name', '_blank')}
-            >
-              Open FamilySearch ↗
-            </Button>
-          )}
+          {next.number === 5 && (() => {
+            const linkedIds = (frontMatter.people ?? []) as string[];
+            const withId = linkedIds
+              .map((pid) => ({
+                pid,
+                fsId:
+                  initialPeople.find((p) => p.id === pid)?.familySearchId ?? getMeta(pid).familySearchId,
+              }))
+              .find((x) => x.fsId);
+            const href = withId
+              ? `https://www.familysearch.org/tree/person/details/${withId.fsId}`
+              : 'https://www.familysearch.org/tree/find/name';
+            const label = withId
+              ? `Open ${initialPeople.find((p) => p.id === withId.pid)?.name ?? withId.pid} on FamilySearch ↗`
+              : 'Open FamilySearch ↗';
+            return (
+              <>
+              <Button
+                size="sm"
+                variant="outline"
+                className="text-xs h-7 px-3"
+                onClick={() => window.open(href, '_blank')}
+                title={withId ? withId.fsId : 'No linked person has a FamilySearch ID saved yet — search by name'}
+              >
+                {label}
+              </Button>
+              <Button
+                size="sm"
+                className="text-xs h-7 px-3 bg-[#800020] text-white hover:bg-[#600018]"
+                onClick={() => document.getElementById('fs-add-source')?.scrollIntoView({ behavior: 'smooth', block: 'start' })}
+              >
+                Go to the section ↓
+              </Button>
+              </>
+            );
+          })()}
         </div>
       </CardContent>
     </Card>

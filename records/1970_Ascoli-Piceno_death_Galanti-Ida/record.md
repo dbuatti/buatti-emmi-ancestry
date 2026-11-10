@@ -15,7 +15,7 @@ transcribed_by: OpenCode (tesseract OCR draft 10/11/2026 — Daniele to verify e
 filed: true
 transcribed: true
 verified: true
-in_app: false
+in_app: true
 on_familysearch: false
 original_filename:
 - doc07061420261105133528.pdf
@@ -71,3 +71,33 @@ Why this matters: the act names the deceased's parents — this settles whether 
 
 
 
+
+## FamilySearch
+
+### 1. Event Date
+26 January 1970
+
+### 2. Source Title
+Death of GALANTI IDA (26 January 1970) — Ascoli Piceno, ATTI DI MORTE, n. 236
+
+### 3. Source Type
+Add a Memory → Upload Memory (1970_Ascoli-Piceno_death_Galanti-Ida.pdf)
+
+### 4. Citation
+Comune di Ascoli Piceno, ATTI DI MORTE, n. 236, act dated 26 January 1970. Officer: Dott. Mario Serianni (printed name; signature illegible). Copia conforme received via PEC prot. 0101199/2026 (D13 reply, thread 1a1abc46de4b71d3).
+
+### 5. Notes
+English (checked against the image):
+Died 26 January 1970 at three o'clock, at Casa di Cura Villa S. Marco, Ascoli Piceno. GALANTI IDA, Italian citizen, resident Ascoli Piceno, pensioner. Born 19 March 1893 at Ascoli Piceno. Father: late Antonio, resident Ascoli Piceno. Mother: late Rosati Virginia, resident Ascoli Piceno. Civil status: widow of Buatti Alfredo.
+Italian (as written on the act):
+Deceduta: GALANTI IDA. Data del decesso: 26 gennaio 1970, alle ore tre. Luogo: Casa di Cura Villa S. Marco, Ascoli Piceno. Stato: cittadina italiana, residente in Ascoli Piceno, pensionata. Data di nascita: 19 marzo 1893. Luogo di nascita: Ascoli Piceno. Padre: fu Antonio. Madre: fu Rosati Virginia. Stato civile: vedova di Buatti Alfredo.
+Tiebreaker verdict: "figlia di Antonio" — she is the 1893 Ida (daughter of Antonio Galanti × Rosati Virginia), NOT the 1904 Ida (Ignazio × Clementina). Closed 10/11/2026.
+
+### 6. Reason to Attach Source
+Full death act for Ida Galanti: proves death date/place (26 Jan 1970, Villa S. Marco), birth (19 Mar 1893 Ascoli) and — decisively — parents fu Antonio + fu Rosati Virginia, closing the 1893-vs-1904 tiebreaker.
+
+### 7. Vital Tags
+Name, Death, Burial
+
+### 8. Add Source to My Source Box
+Yes — reusable for Antonio Galanti, Virginia Rosati and Alfredo Buatti.

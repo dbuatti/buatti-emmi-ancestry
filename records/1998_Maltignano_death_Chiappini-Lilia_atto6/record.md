@@ -17,7 +17,7 @@ transcribed_by: OpenCode (Daniele selected-text reading 10/11/2026 — Daniele t
 filed: true
 transcribed: true
 verified: true
-in_app: false
+in_app: true
 on_familysearch: false
 original_filename: Prot_Par 0008863 del 11-08-2026 - Allegato atto di morte Chiappini
   Lilia_signed.pdf
@@ -59,3 +59,33 @@ mentioned: []
 Cover page shared with Ezio's act (Dichiarazione di conformità, Dott.ssa Paola D'Emidio, 11/08/2026, prot. 0007783 — copy filed in this folder as ..._cover.pdf) indexes her act: n°6 CHIAPPINI LILIA, born 03/07/1930 San Benedetto del Tronto, died 23-05-1998 Melbourne. Front matter above is from that cover table; the act itself (…_atto6.pdf) still awaits transcription.
 
 
+
+## FamilySearch
+
+### 1. Event Date
+23 May 1998
+
+### 2. Source Title
+Death of CHIAPPINI LILIA (23 May 1998) — Maltignano transcription, Atti di Morte 1998 Parte II Serie C n. 6
+
+### 3. Source Type
+Add a Memory → Upload Memory (1998_Maltignano_death_Chiappini-Lilia_atto6.pdf)
+
+### 4. Citation
+Comune di Maltignano, Atti di Morte 1998 Parte II Serie C n. 6, transcribed 7 October 1998 (9:21 am) by Dott.ssa Paola D'Emidio from the Victorian death certificate with abridged translation, on request of the Italian Consulate General in Melbourne (Prot. 9211 of 22/09/1998, Registrar Stefano Cirilli; Matr. 36094, File L9952). Copia integrale received 11 Aug 2026 (prot. 0008863).
+
+### 5. Notes
+English (transcribed from Daniele's selected-text reading — verify every line in check mode):
+Deceduta: CHIAPPINI LILIA. Born 03/07/1930, San Benedetto del Tronto (birth act n. 196). Died 23/05/1998, Melbourne. Consulate visa: Cancelliere Stefano Cirilli, 22/09/1998.
+Conflict note: her birth-act margin annotation reads 22/05/1998; this full death act's 23/05/1998 is authoritative (full consulate-chain copy beats a margin annotation).
+Italian (as on the act):
+Deceduta: CHIAPPINI LILIA. Data di nascita: 03/07/1930, San Benedetto del Tronto (atto di nascita n. 196). Data del decesso: 23/05/1998, Melbourne. Visto consolare: Cancelliere Stefano Cirilli, 22/09/1998; Matr. 36094, Pos. L9952.
+
+### 6. Reason to Attach Source
+Full death-act transcription for Lilia Chiappini: proves death date/place (23 May 1998, Melbourne), birth (3 Jul 1930 SBT, act 196) and the consulate chain (L9952/36094). Logs the 22-vs-23 May conflict with the 23rd authoritative.
+
+### 7. Vital Tags
+Name, Death, Burial
+
+### 8. Add Source to My Source Box
+Yes — reusable for Ezio Buatti (surviving spouse).

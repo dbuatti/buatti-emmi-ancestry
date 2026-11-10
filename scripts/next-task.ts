@@ -38,6 +38,10 @@ export interface Person {
   line?: string;
   gender?: 'M' | 'F';
   isLiving?: boolean;
+  /** FamilySearch person ID, when already known (familyData field). */
+  familySearchId?: string;
+  /** Record entries (status drives FS-task grounding for people with no lifeEvents). */
+  records?: { status?: string }[];
   lifeEvents?: LifeEvent[];
   parents?: string[];
   children?: string[];
@@ -74,7 +78,8 @@ export type NextTaskType =
   | 'process_inbox'
   | 'missing_event'
   | 'unsorted_file'
-  | 'fs_person_check';
+  | 'fs_person_check'
+  | 'fs_person_add';
 
 export interface NextTask {
   personId: string;
@@ -205,6 +210,9 @@ export function placeFromOffice(office?: string): string {
 }
 
 export type FsChecks = Record<string, { checkedOn?: string; openItems?: number; snoozedOn?: string }>;
+
+/** FamilySearch IDs saved via the app sidecar (person-meta.json). */
+export type PersonMeta = Record<string, { familySearchId?: string } & Record<string, unknown>>;
 
 /* ------------------------------------------------------------------ */
 /* Graph helpers for ordering + relationship labels                    */
@@ -366,6 +374,59 @@ function queueOrder(people: Person[], personSkips: PersonSkips): Person[] {
 }
 
 /* ------------------------------------------------------------------ */
+/* FamilySearch person tasks                                        */
+/* ------------------------------------------------------------------ */
+
+/**
+ * One task per person towards "this person exists on FamilySearch":
+ * - no FS ID yet → fs_person_add: add/find them on FamilySearch, then save
+ *   the ID back into the app (person page → FamilySearch ID → Save).
+ * - FS ID known → fs_person_check: bring their page up to date.
+ * Living people are excluded (local-only, never on FamilySearch).
+ * Grounded on ≥1 verified linked record or ≥1 Found record claim, so people
+ * with nothing at all don't get nagged.
+ */
+export function fsTaskFor(
+  person: Person,
+  base: { personId: string; personName: string; relationship?: string },
+  recordSteps: Map<string, RecordStepInfo>,
+  overrides: EventOverrides,
+  now: Date,
+  fsChecks: FsChecks,
+  personMeta: PersonMeta = {}
+): NextTask | null {
+  if (person.isLiving) return null;
+  const lifeEvents = person.lifeEvents ?? [];
+  const ov = overrides ?? {};
+  const linked = lifeEvents
+    .map((ev) => ev.recordId ?? ov[eventKey(person.id, ev.type)]?.recordId)
+    .filter((id): id is string => !!id);
+  const anyVerified = linked.some((id) => (recordSteps?.get(id)?.stepNumber ?? 0) >= 3);
+  const anyFoundClaim = (person.records ?? []).some((r) => r.status === 'Found');
+  if (!anyVerified && !anyFoundClaim) return null;
+  const chk = fsChecks[person.id];
+  const snoozeDays = chk?.snoozedOn ? daysSince(chk.snoozedOn, now) : null;
+  const snoozed = snoozeDays !== null && snoozeDays < REQUEST_CHASE_DAYS;
+  const done = !!chk?.checkedOn && (chk.openItems ?? 1) === 0;
+  if (done || snoozed) return null;
+  const fsId = person.familySearchId ?? personMeta[person.id]?.familySearchId;
+  if (!fsId) {
+    return {
+      ...base,
+      type: 'fs_person_add',
+      note: `Add ${person.name} to FamilySearch, then save their FS ID in the app (person page → FamilySearch ID → Save).`,
+    };
+  }
+  return {
+    ...base,
+    type: 'fs_person_check',
+    note: chk?.checkedOn
+      ? `Last check ${chk.checkedOn}: ${chk.openItems} item(s) still to do on FamilySearch.`
+      : `Update ${person.name}'s page on FamilySearch from the verified records.`,
+  };
+}
+
+/* ------------------------------------------------------------------ */
 /* Per-person work detection                                          */
 /* ------------------------------------------------------------------ */
 
@@ -380,7 +441,8 @@ function tryPerson(
   overrides: EventOverrides,
   now: Date,
   fsChecks: FsChecks,
-  ctx: GraphCtx
+  ctx: GraphCtx,
+  personMeta: PersonMeta = {}
 ): PersonWorkResult {
   const lifeEvents = person.lifeEvents ?? [];
   const ov = overrides ?? {};
@@ -423,29 +485,10 @@ function tryPerson(
     };
   }
 
-  // 1b. Every linked record is done → is the PERSON page up to date on FamilySearch?
+  // 1b. FamilySearch person task (add them, or bring their page up to date).
   if (!isLiving) {
-    const linked = lifeEvents
-      .map((ev) => ev.recordId ?? ov[eventKey(person.id, ev.type)]?.recordId)
-      .filter((id): id is string => !!id);
-    const allDone =
-      linked.length > 0 && linked.every((id) => (recordSteps?.get(id)?.stepNumber ?? 0) >= maxStep);
-    const chk = fsChecks[person.id];
-    const snoozeDays = chk?.snoozedOn ? daysSince(chk.snoozedOn, now) : null;
-    const snoozed = snoozeDays !== null && snoozeDays < REQUEST_CHASE_DAYS;
-    const done = !!chk?.checkedOn && (chk.openItems ?? 1) === 0;
-    if (allDone && !done && !snoozed) {
-      return {
-        task: {
-          ...base,
-          type: 'fs_person_check',
-          note: chk?.checkedOn
-            ? `Last check ${chk.checkedOn}: ${chk.openItems} item(s) still to do on FamilySearch.`
-            : `Update ${person.name}'s page on FamilySearch from the verified records.`,
-        },
-        waiting: false,
-      };
-    }
+    const fsTask = fsTaskFor(person, base, recordSteps, ov, now, fsChecks, personMeta);
+    if (fsTask) return { task: fsTask, waiting: false };
   }
 
   // 2. Missing events — no document is known to exist anywhere.
@@ -572,11 +615,14 @@ export function getAllTasksForPerson(
   overrides?: EventOverrides,
   now: Date = new Date(),
   fsChecks: FsChecks = {},
-  personSkips: PersonSkips = {}
+  personSkips: PersonSkips = {},
+  personMeta: PersonMeta = {},
+  /** Full people list for relationship labels (defaults to [person], which yields no ancestors). */
+  allPeople?: Person[]
 ): NextTask[] {
   const rs = recordSteps ?? new Map();
   const ov = overrides ?? {};
-  const ctx = buildGraph([person]);
+  const ctx = buildGraph(allPeople ?? [person]);
   const base = { personId: person.id, personName: person.name, relationship: relationshipLabel(person, ctx) };
   const isLiving = !!person.isLiving;
   const maxStep = isLiving ? 4 : 5;
@@ -616,24 +662,8 @@ export function getAllTasksForPerson(
 
   // 1b. FS person check.
   if (!isLiving) {
-    const linked = lifeEvents
-      .map((ev) => ev.recordId ?? ov[eventKey(person.id, ev.type)]?.recordId)
-      .filter((id): id is string => !!id);
-    const allDone =
-      linked.length > 0 && linked.every((id) => (rs.get(id)?.stepNumber ?? 0) >= maxStep);
-    const chk = fsChecks[person.id];
-    const snoozeDays = chk?.snoozedOn ? daysSince(chk.snoozedOn, now) : null;
-    const snoozed = snoozeDays !== null && snoozeDays < REQUEST_CHASE_DAYS;
-    const done = !!chk?.checkedOn && (chk.openItems ?? 1) === 0;
-    if (allDone && !done && !snoozed) {
-      tasks.push({
-        ...base,
-        type: 'fs_person_check',
-        note: chk?.checkedOn
-          ? `Last check ${chk.checkedOn}: ${chk.openItems} item(s) still to do on FamilySearch.`
-          : `Update ${person.name}'s page on FamilySearch from the verified records.`,
-      });
-    }
+    const fsTask = fsTaskFor(person, base, rs, ov, now, fsChecks, personMeta);
+    if (fsTask) tasks.push(fsTask);
   }
 
   // 2. Missing events.
@@ -758,7 +788,8 @@ export function getNextTask(
   overrides?: EventOverrides,
   now: Date = new Date(),
   fsChecks: FsChecks = {},
-  personSkips: PersonSkips = {}
+  personSkips: PersonSkips = {},
+  personMeta: PersonMeta = {}
 ): NextTask | null {
   const rs = recordSteps ?? new Map();
   const ov = overrides ?? {};
@@ -768,7 +799,7 @@ export function getNextTask(
 
   // First pass: actionable work.
   for (const person of ordered) {
-    const res = tryPerson(person, rs, ov, now, fsChecks, ctx);
+    const res = tryPerson(person, rs, ov, now, fsChecks, ctx, personMeta);
     if (res.task) return res.task;
   }
 

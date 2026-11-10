@@ -17,7 +17,7 @@ transcribed_by: OpenCode (Gemini visual reading 10/11/2026 — Daniele to verify
 filed: true
 transcribed: true
 verified: true
-in_app: false
+in_app: true
 on_familysearch: false
 original_filename:
 - Prot_Par 0008863 del 11-08-2026 - Allegato attestazione conformità all'originale_signed.pdf
@@ -76,3 +76,33 @@ Cover page (p1: Dichiarazione di conformità, Dott.ssa Paola D'Emidio, 11/08/202
 
 
 
+
+## FamilySearch
+
+### 1. Event Date
+16 October 1991
+
+### 2. Source Title
+Death of BUATTI EZIO (16 October 1991) — Maltignano transcription, Atti di Morte 1991 Parte II Serie C n. 4
+
+### 3. Source Type
+Add a Memory → Upload Memory (1991_Maltignano_death_Buatti-Ezio_atto4.pdf)
+
+### 4. Citation
+Comune di Maltignano, Atti di Morte 1991 Parte II Serie C n. 4, transcribed 6 November 1991 (1:33 pm) by Luciani Cesare from the Ascoli Piceno copy (Ascoli Piceno, ATTI DI MORTE Parte II Serie B n. 315 of 17/10/1991, 12:22 pm, officer Pasquale Luci, on USL N.24 notice of 17/10/1991). Copia integrale received 11 Aug 2026 (Dott.ssa Paola D'Emidio, prot. 0008863).
+
+### 5. Notes
+English (checked against the image):
+Died 16 October 1991, 6:13 am, at Ospedale Civile, Via degli Iris 6. BUATTI EZIO, Italian, resident in Maltignano, pensioner. Born 27 April 1923, Ascoli Piceno (birth act n. 377, P. I S., 1923). Father: Alfredo (Buatti). Mother: Galanti Ida. Civil status: married to Chiappini Lilia. Register closed with 4 acts in 1991 (Sergio Marini, 01/01/1992).
+Italian (as written on the act):
+Data del decesso: 16 ottobre 1991, ore 6:13. Luogo del decesso: Ospedale Civile, Via degli Iris 6. Deceduto: BUATTI EZIO, italiano, residente in Maltignano, pensionato. Data di nascita: 27 aprile 1923, Ascoli Piceno. Atto di nascita: n. 377, P. I S., anno 1923. Padre: Alfredo (Buatti). Madre: Galanti Ida. Stato civile: coniugato Chiappini Lilia.
+Major correction this act carries: Ezio died in ITALY (Ascoli Piceno hospital), not in Australia as the family long believed.
+
+### 6. Reason to Attach Source
+Full death-act transcription for Ezio Buatti: proves death date/place (16 Oct 1991, Ospedale Civile), birth (27 Apr 1923 Ascoli, act 377), parents (Alfredo + Ida Galanti) and marriage to Lilia Chiappini. Corrects the family's Australia-death belief.
+
+### 7. Vital Tags
+Name, Death, Burial
+
+### 8. Add Source to My Source Box
+Yes — reusable for Alfredo Buatti, Ida Galanti and Lilia Chiappini.

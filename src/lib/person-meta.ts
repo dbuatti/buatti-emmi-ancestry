@@ -14,6 +14,8 @@ export interface PersonMeta {
   altFamilySearchIds?: AltProfile[];
   links?: PersonLink[];
   notes?: PersonNote[];
+  /** Avatar path under records-local (e.g. "_avatars/ezio-buatti.png"). */
+  photo?: string;
 }
 
 export const personMeta = metaJson as Record<string, PersonMeta>;

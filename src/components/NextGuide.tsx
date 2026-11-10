@@ -21,6 +21,7 @@ import {
   Hourglass,
 } from 'lucide-react';
 import { initialPeople } from '@/data/familyData';
+import { savePersonMeta, extractFamilySearchId } from '@/lib/person-meta';
 import {
   getNextTask,
   getWaitingTasks,
@@ -36,6 +37,7 @@ import {
 import eventRequests from '@/data/event-requests.json';
 import fsChecks from '@/data/fs-checks.json';
 import personSkips from '@/data/person-skips.json';
+import personMeta from '@/data/person-meta.json';
 import {
   callApi,
   callApiOpenInFinder,
@@ -81,6 +83,7 @@ const TASK_BADGES: Record<string, { label: string; color: string }> = {
   process_inbox: { label: 'Process inbox', color: 'bg-emerald-100 text-emerald-700' },
   missing_event: { label: 'Search', color: 'bg-stone-100 text-stone-600' },
   unsorted_file: { label: 'Unsorted files', color: 'bg-stone-100 text-stone-600' },
+  fs_person_add: { label: 'Add to FS', color: 'bg-purple-100 text-purple-700' },
 };
 
 /** DD/MM/YYYY, the format the rest of the data uses. */
@@ -91,7 +94,7 @@ function formatIso(iso?: string): string {
   return `${d}/${m}/${y}`;
 }
 
-export function NextGuide() {
+export function NextGuide({ compact = false }: { compact?: boolean } = {}) {
   const navigate = useNavigate();
   const people = initialPeople;
   const overrides = eventRequests as EventOverrides;
@@ -153,7 +156,7 @@ export function NextGuide() {
     return () => { cancelled = true; };
   }, []);
 
-  const task = getNextTask(people, recordSteps, overrides, new Date(), fsChecks as Record<string, { checkedOn?: string; openItems?: number; snoozedOn?: string }>, personSkips as Record<string, { skippedOn?: string }>);
+  const task = getNextTask(people, recordSteps, overrides, new Date(), fsChecks as Record<string, { checkedOn?: string; openItems?: number; snoozedOn?: string }>, personSkips as Record<string, { skippedOn?: string }>, personMeta as Record<string, { familySearchId?: string }>);
 
   // Source-in-email lookup: break the task into key terms (act numbers, years,
   // surnames, office tokens) and search each one. A single verbatim-sentence
@@ -307,6 +310,150 @@ export function NextGuide() {
         </div>
         {status && <div className="px-4 pb-3 text-[11px] text-stone-500 font-sans">{status}</div>}
       </Card>
+    );
+  }
+
+  // The queue demotes skipped people to last place — but when they are the
+  // ONLY actionable work left, the card lands on them anyway and "Skip"
+  // looks broken. Say so honestly instead, with a way back.
+  const taskSkippedOn = task ? (personSkips as Record<string, { skippedOn?: string }>)[task.personId]?.skippedOn : undefined;
+  if (task && taskSkippedOn) {
+    const waiting = getWaitingTasks(initialPeople, eventRequests as EventOverrides, new Date());
+    const unskip = async () => {
+      setStatus('Saving...');
+      try {
+        await callApiPersonSkip(task.personId, null);
+        setStatus(`Saved: unskipped ${task.personName}`);
+      } catch (e) {
+        setStatus(`Error: ${(e as Error).message}`);
+      }
+    };
+    return (
+      <Card className="border-stone-200 bg-white rounded-xl shadow-sm">
+        <div className="p-4 border-b border-stone-100">
+          <h2 className="text-xs font-bold text-stone-500 uppercase tracking-wider leading-none">
+            Next task — parked
+          </h2>
+          <div className="mt-1 text-2xl font-serif font-bold text-stone-800 leading-tight">
+            {task.personName}
+          </div>
+          {task.relationship && (
+            <div className="text-sm text-stone-600 mt-0.5 capitalize">{task.relationship}</div>
+          )}
+        </div>
+        <CardContent className="p-4 space-y-3">
+          <p className="text-sm text-stone-700">
+            Skipped on {taskSkippedOn} — and nobody else has actionable work right now, so there is
+            nowhere to move on to. The rest is waiting on replies.
+            {waiting.length > 0 && (
+              <> {waiting.length} request{waiting.length === 1 ? '' : 's'} in the waiting room.</>
+            )}
+          </p>
+          <div className="flex flex-wrap gap-2">
+            <Button size="sm" className="text-xs bg-[#800020] text-white hover:bg-[#600018]" onClick={unskip}>
+              Unskip {task.personName}
+            </Button>
+            <Button
+              size="sm"
+              variant="outline"
+              className="text-xs"
+              onClick={() => navigate(`/research/people/${task.personId}`)}
+            >
+              Open person page
+            </Button>
+          </div>
+          {status && <div className="text-[11px] text-stone-500 font-sans">{status}</div>}
+        </CardContent>
+      </Card>
+    );
+  }
+
+  if (task.type === 'fs_person_add') {
+    const saveFsId = async () => {
+      const id = extractFamilySearchId(fsIdInput);
+      if (!id) {
+        setStatus('That does not look like a FamilySearch ID — paste the profile link or bare ID (e.g. P65X-5T7).');
+        return;
+      }
+      setStatus('Saving...');
+      try {
+        await savePersonMeta(task.personId, { familySearchId: id });
+        setStatus(`Saved: ${task.personName} → ${id}`);
+      } catch (e) {
+        setStatus(`Error: ${(e as Error).message}`);
+      }
+    };
+    return (
+      <Card className="bg-white rounded-xl shadow-sm border-2 border-[#800020]/20">
+        <div className="bg-[#FAF6F0] rounded-t-xl p-4 border-b border-[#800020]/20">
+          <h2 className="text-xs font-bold text-[#800020] uppercase tracking-wider">Next task</h2>
+          <a href={`/research/people/${task.personId}`} className="text-[10px] text-stone-500 mt-0.5 underline">{task.personName}</a>
+        </div>
+        <CardContent className="p-4 space-y-3">
+          <div className="text-sm font-semibold text-stone-800">
+            Add {task.personName} to FamilySearch
+          </div>
+          <p className="text-sm text-stone-600">{task.note}</p>
+          <ol className="list-decimal ml-5 text-sm text-stone-700 space-y-1">
+            <li>On FamilySearch, find or create {task.personName} (check duplicates first).</li>
+            <li>Paste their profile link or ID below and press Save — no need to leave this page.</li>
+          </ol>
+          <div className="flex flex-wrap items-center gap-2">
+            <a
+              href="https://www.familysearch.org/en/tree/pedigree/"
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center rounded border border-stone-300 bg-white px-3 text-xs h-9 font-semibold text-stone-700 hover:border-[#800020] hover:text-[#800020]"
+            >
+              <ExternalLink className="w-3 h-3 mr-1" /> Open FamilySearch
+            </a>
+            <Input
+              value={fsIdInput}
+              onChange={(e) => setFsIdInput(e.target.value)}
+              onKeyDown={(e) => { if (e.key === 'Enter') saveFsId(); }}
+              placeholder="P65X-5T7 or profile link"
+              className="text-xs font-mono max-w-[260px]"
+            />
+            <Button
+              size="sm"
+              className="text-xs bg-[#800020] text-white hover:bg-[#600018]"
+              disabled={!fsIdInput.trim()}
+              onClick={saveFsId}
+            >
+              <Check className="w-3 h-3 mr-1" /> Save ID
+            </Button>
+          </div>
+          {status && <div className="text-[11px] text-stone-500 font-sans">{status}</div>}
+        </CardContent>
+      </Card>
+    );
+  }
+
+  // Compact "Up next" strip for the Tasks page (the list below is the focus).
+  if (compact) {
+    if (!task) {
+      return (
+        <div className="rounded-lg border border-stone-200 bg-white px-3 py-2 text-xs text-stone-500 font-sans">
+          Up next: nothing actionable — everything is done or waiting.
+        </div>
+      );
+    }
+    const cbadge = (TASK_BADGES as Record<string, { label: string; color: string }>)[task.type] ?? { label: task.type, color: 'bg-stone-100 text-stone-600' };
+    return (
+      <div className="rounded-lg border-2 border-[#800020]/20 bg-white px-3 py-2 flex items-center gap-2 min-w-0">
+        <span className="text-[10px] font-bold uppercase tracking-wider text-[#800020] shrink-0">Up next</span>
+        <Badge variant="outline" className={`${cbadge.color} text-[10px] shrink-0`}>{cbadge.label}</Badge>
+        <span className="text-xs font-bold text-stone-800 truncate">{task.personName}</span>
+        <span className="text-[11px] text-stone-500 truncate hidden sm:inline">{task.note}</span>
+        <Button
+          size="sm"
+          variant="outline"
+          className="text-[10px] h-6 px-2 ml-auto shrink-0"
+          onClick={() => navigate(`/research/tasks?open=${task.personId}`)}
+        >
+          Work on it
+        </Button>
+      </div>
     );
   }
 
@@ -827,6 +974,9 @@ export function NextGuide() {
                 >
                   <Inbox className="w-4 h-4 mr-1.5" /> Document received
                 </Button>
+                <p className="text-[11px] text-stone-500 font-sans">
+                  Click this the day it arrives — the card then walks you through filing it. Nothing else to do until then.
+                </p>
                 <div className="text-[11px] text-stone-500 font-sans">Nothing arrived yet?</div>
                 <div className="flex flex-wrap gap-2">
                   <Button
@@ -880,13 +1030,21 @@ export function NextGuide() {
               </>
             ) : (
               <>
+                <ol className="list-decimal ml-5 space-y-1 text-sm text-stone-700">
+                  <li>Send the request first (email the office named below, or draft it with Claude), then come back here.</li>
+                  <li>Click the green button once it is actually sent — it only logs the date, it sends nothing.</li>
+                </ol>
                 <Button
                   size="sm"
                   className="w-full sm:w-auto text-sm h-9 px-4 font-semibold bg-[#800020] text-white hover:bg-[#600018] shadow-sm"
                   onClick={markRequested}
                 >
-                  <Send className="w-4 h-4 mr-1.5" /> Mark as requested
+                  <Send className="w-4 h-4 mr-1.5" /> I've sent it — mark as requested
                 </Button>
+                <p className="text-[11px] text-stone-500 font-sans">
+                  This logs today and hides the card for 30 days, then it returns as a chase. Clicking it does not send any email.
+                </p>
+                <div className="text-[11px] font-semibold text-stone-600 font-sans">Or, if there's nothing to send:</div>
                 <div className="flex flex-wrap gap-2">
                   <Button size="sm" variant="outline" className="text-xs h-8 px-3" onClick={() => setShowLinkInput((v) => !v)}>
                     <Link2 className="w-3 h-3 mr-1" /> Found online
@@ -1009,7 +1167,7 @@ export function NextGuide() {
             <details className="group rounded-lg border border-stone-200 bg-white overflow-hidden">
               <summary className="flex items-center gap-2 px-3 py-2 text-xs font-semibold text-stone-700 cursor-pointer hover:bg-stone-50 list-none">
                 <MapPin className="w-3.5 h-3.5 text-[#800020]" />
-                Where to request it
+                Request details
                 <ChevronDown className="w-3.5 h-3.5 ml-auto text-stone-400 group-open:rotate-180 transition-transform" />
               </summary>
               <div className="px-3 pb-3">{whereItIsPanel}</div>
@@ -1018,7 +1176,7 @@ export function NextGuide() {
               <details className="group rounded-lg border border-stone-200 bg-white overflow-hidden">
                 <summary className="flex items-center gap-2 px-3 py-2 text-xs font-semibold text-stone-700 cursor-pointer hover:bg-stone-50 list-none">
                   <MailCheck className="w-3.5 h-3.5 text-[#800020]" />
-                  Check imported email
+                  Search imported email
                   {sourceHits.length > 0 && (
                     <span className="ml-1 rounded-full bg-emerald-100 text-emerald-800 px-1.5 py-0.5 text-[10px] font-bold">
                       {sourceHits.length}

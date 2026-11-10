@@ -3,19 +3,25 @@ import { useNavigate, useParams } from 'react-router-dom';
 import { Button } from '@/components/ui/button';
 import { ArrowLeft, Copy, ExternalLink, Trash2, Plus, Check } from 'lucide-react';
 import { initialPeople } from '@/data/familyDataWrapper';
+import { initialOpenQuestions } from '@/data/familyDataWrapper';
+import { calculateCompleteness } from '@/lib/research';
+import { getAllTasksForPerson } from '../../scripts/next-task';
+import fsChecksJson from '@/data/fs-checks.json';
+import personSkipsJson from '@/data/person-skips.json';
 import type { Person } from '@/types';
 import type { LifeEvent } from '@/types/record';
 import { getAllRecords, parseFamilySearchSection, type RecordEntry } from '@/lib/record-loader';
 import { FamilySearchCheck } from '@/components/FamilySearchCheck';
+import { EventCorrespondence } from '@/components/EventCorrespondence';
 import { QuickSearchLinks } from '@/components/QuickSearchLinks';
 import { PersonTaskList } from '@/components/PersonTaskList';
 import { FactQualificationPanel } from '@/components/FactQualificationPanel';
 import { callApiEventOverride, callApi, callApiOpenInFinder } from '@/components/next-guide-api';
 import eventRequests from '@/data/event-requests.json';
-import {
-  getMeta, withMeta, extractFamilySearchId, savePersonMeta,
+import { getMeta, withMeta, extractFamilySearchId, savePersonMeta,
   type PersonMeta, type PersonLink,
 } from '@/lib/person-meta';
+import personMetaSidecar from '@/data/person-meta.json';
 
 const EVENT_LABEL: Record<LifeEvent['type'], string> = {
   birth: 'Birth', baptism: 'Baptism', marriage: 'Marriage', death: 'Death',
@@ -167,6 +173,35 @@ function PersonPageInner() {
     (r) => linkedIds.has(r.id) || (r.frontMatter.people ?? []).includes(person.id)
   );
 
+  // ---- overall completeness: records + status + facts + questions + tasks ----
+  // Plain const (not a hook): this sits after the no-person early return.
+  const completeness = (() => {
+    const steps = new Map<string, { step: string; stepNumber: number }>();
+    for (const [id, rec] of records) steps.set(id, { step: rec.step, stepNumber: rec.stepNumber });
+    const tasks = getAllTasksForPerson(
+      person,
+      steps as never,
+      eventRequests as never,
+      new Date(),
+      fsChecksJson as never,
+      personSkipsJson as never,
+      personMetaSidecar as never,
+      initialPeople
+    );
+    const verified = personRecords.filter((r) => r.frontMatter.verified).length;
+    const toks = person.name.toLowerCase().replace(/\([^)]*\)/g, ' ').split(/\s+/).filter((t) => t.length > 2);
+    const first = toks[0] ?? '';
+    const last = toks[toks.length - 1] ?? '';
+    const relQ = initialOpenQuestions.filter(
+      (q) => q.status !== 'Resolved' && (q.question.toLowerCase().includes(`${first} ${last}`) ||
+        (q.question.toLowerCase().includes(first) && q.question.toLowerCase().includes(last)))
+    ).length;
+    return {
+      result: calculateCompleteness(person, initialOpenQuestions, tasks.length, verified, relQ),
+      tasks: tasks.length,
+    };
+  })();
+
   const fsId = person.familySearchId;
   const alts = meta.altFamilySearchIds ?? [];
   const links = meta.links ?? [];
@@ -188,6 +223,20 @@ function PersonPageInner() {
           </div>
           <div className="text-xs mt-2 opacity-90">
             Life events with a record on FamilySearch: <b>{done} of {events.length}</b>
+          </div>
+          <div className="mt-3 rounded-lg bg-white/10 p-2.5">
+            <div className="flex items-center justify-between text-xs">
+              <span className="font-bold">Completeness: {completeness.result.score}%</span>
+              <span className="opacity-80 font-sans">
+                Records {completeness.result.breakdown.records} · Status {completeness.result.breakdown.status} · Facts {completeness.result.breakdown.facts} · Questions {completeness.result.breakdown.questions} · Tasks {completeness.result.breakdown.tasks}
+              </span>
+            </div>
+            <div className="mt-1.5 h-2 rounded-full bg-white/20 overflow-hidden">
+              <div className="h-full rounded-full bg-emerald-400 transition-all" style={{ width: `${completeness.result.score}%` }} />
+            </div>
+            <div className="mt-1 text-[11px] opacity-80 font-sans">
+              {completeness.result.found} found · {completeness.result.requested} requested · {completeness.result.searching} searching · {completeness.result.notFound} not found · {completeness.tasks} open task{completeness.tasks === 1 ? '' : 's'}
+            </div>
           </div>
         </div>
 
@@ -319,6 +368,21 @@ function PersonPageInner() {
         {/* Life events + full step guide */}
         <Section title="Life events — step by step">
           {events.length === 0 && <div className="text-sm text-stone-500">No life events set up for this person yet.</div>}
+          {isLocal && <AddLifeEvent personId={person.id} personName={person.name} />}
+          {events.length > 0 && (
+            <div className="mb-3 rounded-lg border border-stone-200 bg-white px-3 py-2">
+              <div className="flex items-center justify-between text-xs font-sans">
+                <span className="font-bold text-stone-700">{done} of {events.length} complete</span>
+                <span className="text-stone-400">{Math.round((done / events.length) * 100)}%</span>
+              </div>
+              <div className="mt-1.5 h-2 rounded-full bg-stone-100 overflow-hidden">
+                <div
+                  className="h-full rounded-full bg-emerald-500 transition-all"
+                  style={{ width: `${Math.round((done / events.length) * 100)}%` }}
+                />
+              </div>
+            </div>
+          )}
           <div className="space-y-3">
             {evRows.map((r, i) => {
               const finished = !!r.rec && r.step >= 5;
@@ -327,7 +391,23 @@ function PersonPageInner() {
                 <details key={r.ev.type} open={!finished && i === firstOpen} className="rounded-lg border border-stone-200 bg-[#FCFAF7]">
                   <summary className="cursor-pointer list-none p-3 grid md:grid-cols-[11rem_1fr_auto] gap-3 items-center">
                     <div>
-                      <div className="font-semibold text-sm text-stone-800">{EVENT_LABEL[r.ev.type]}</div>
+                      <div className="flex items-center gap-2">
+                        <div className="font-semibold text-sm text-stone-800">{EVENT_LABEL[r.ev.type]}</div>
+                        {r.rec ? (
+                          <span className="inline-flex items-center rounded-full bg-emerald-100 text-emerald-800 px-2 py-0.5 text-[10px] font-bold font-sans">DOCUMENT HELD ✓</span>
+                        ) : r.o?.receivedOn ? (
+                          <span className="inline-flex items-center rounded-full bg-emerald-100 text-emerald-800 px-2 py-0.5 text-[10px] font-bold font-sans">RECEIVED — FILE IT</span>
+                        ) : r.o?.requestedOn ? (
+                          <span className="inline-flex items-center rounded-full bg-amber-100 text-amber-800 px-2 py-0.5 text-[10px] font-bold font-sans">REQUESTED</span>
+                        ) : r.ev.status === 'known_no_record' ? (
+                          <span className="inline-flex items-center rounded-full bg-stone-100 text-stone-500 px-2 py-0.5 text-[10px] font-bold font-sans">KNOWN — NO COPY</span>
+                        ) : (
+                          <span className="inline-flex items-center rounded-full bg-stone-100 text-stone-400 px-2 py-0.5 text-[10px] font-bold font-sans">MISSING</span>
+                        )}
+                        {/parked|do not re-request/i.test(r.ev.note || '') && (
+                          <span className="inline-flex items-center rounded-full bg-red-50 text-red-700 border border-red-200 px-2 py-0.5 text-[10px] font-bold font-sans">Parked — do not re-request</span>
+                        )}
+                      </div>
                       <div className="text-[11px] text-stone-500">
                         {r.rec ? `Step ${Math.min(r.step, 5)} of 5 · ${STEP_LABEL[Math.min(r.step, 5)]}`
                           : r.o?.receivedOn ? 'Document received — file it'
@@ -341,6 +421,7 @@ function PersonPageInner() {
                   {!finished && (
                     <div className="border-t border-stone-200 p-4">
                       <StepGuide
+                        personId={person.id}
                         personName={person.name}
                         ev={r.ev}
                         rec={r.rec}
@@ -490,6 +571,39 @@ function CopyCmd({ cmd }: { cmd: string }) {
   );
 }
 
+function AddLifeEvent({ personId, personName }: { personId: string; personName: string }) {
+  const [type, setType] = useState('birth');
+  const [note, setNote] = useState('');
+  const [c, setC] = useState(false);
+  const cmd = `Add a ${type} life event for ${personId}${note.trim() ? ` — note: "${note.trim()}"` : ' (known, no document held)'}`;
+  return (
+    <div className="mt-3 rounded-lg border border-dashed border-stone-300 bg-white p-3 space-y-2">
+      <div className="text-[11px] font-bold uppercase tracking-wide text-stone-500 font-sans">Add a life event (via OpenCode — life events live in familyData.ts)</div>
+      <div className="flex flex-wrap gap-2">
+        <select value={type} onChange={(e) => setType(e.target.value)} className="rounded border border-stone-300 bg-white px-2 py-1 text-xs">
+          {['birth', 'baptism', 'marriage', 'death', 'burial', 'migration_naturalisation'].map((t) => (
+            <option key={t} value={t}>{t}</option>
+          ))}
+        </select>
+        <input
+          value={note}
+          onChange={(e) => setNote(e.target.value)}
+          placeholder={`What is known (e.g. date, place, act ref) — ${personName}…`}
+          className="flex-1 min-w-[200px] rounded border border-stone-300 px-2 py-1 text-xs"
+        />
+        <Button
+          size="sm"
+          variant="outline"
+          className="text-xs"
+          onClick={() => { navigator.clipboard.writeText(cmd); setC(true); setTimeout(() => setC(false), 1500); }}
+        >
+          <Copy className="w-3 h-3 mr-1" /> {c ? 'Copied ✓ — paste to OpenCode' : 'Copy instruction'}
+        </Button>
+      </div>
+    </div>
+  );
+}
+
 function Steps({ who, title, items }: { who: string; title: string; items: React.ReactNode[] }) {
   return (
     <div>
@@ -503,6 +617,7 @@ function Steps({ who, title, items }: { who: string; title: string; items: React
 }
 
 function StepGuide(props: {
+  personId: string;
   personName: string;
   ev: LifeEvent;
   rec?: RecordEntry;
@@ -512,7 +627,7 @@ function StepGuide(props: {
   onReceived: () => void;
   onMsg: (m: string) => void;
 }) {
-  const { personName, ev, rec, step, o, onRequested, onReceived, onMsg } = props;
+  const { personId, personName, ev, rec, step, o, onRequested, onReceived, onMsg } = props;
   const navigate = useNavigate();
   const first = personName.split(' ')[0];
   const label = EVENT_LABEL[ev.type].toLowerCase();
@@ -543,6 +658,14 @@ function StepGuide(props: {
             <Button size="sm" variant="outline" className="text-xs" onClick={onReceived}>Received</Button>
           </div>
         )}
+        <EventCorrespondence
+          personId={personId}
+          personName={personName}
+          eventType={ev.type}
+          whereNote={ev.note}
+          requestedOn={o?.requestedOn}
+          requestedFrom={o?.requestedFrom}
+        />
       </div>
     );
   }

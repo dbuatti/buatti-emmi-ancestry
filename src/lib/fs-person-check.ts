@@ -221,10 +221,39 @@ function verifiedFacts(person: Person, records: Map<string, RecordEntry>): { fac
       });
     }
   }
+  // No linked verified record — fall back to the tree's own dates/places so
+  // the check still tells Daniele exactly what to add (flagged as such).
+  // Without this, people with no lifeEvents (Ezio, Lilia, Rosaria) only get
+  // FamilySearch's bare "Missing Vital Event" with no values to enter.
+  const profile: { vital: Vital | 'Marriage'; date?: string; place?: string }[] = [
+    { vital: 'Birth', date: person.birthDate, place: person.birthPlace },
+    { vital: 'Death', date: person.deathDate, place: person.deathPlace },
+    { vital: 'Burial', date: undefined, place: person.burialPlace },
+  ];
+  for (const pv of profile) {
+    if (facts.some((f) => f.vital === pv.vital)) continue;
+    if (!pv.date && !pv.place) continue;
+    facts.push({
+      vital: pv.vital,
+      date: fsDate(pv.date ?? ''),
+      place: fsPlace((pv.place ?? '').split(/[—–]/)[0].trim()),
+      sourceTitle: 'Tree data (no verified record linked yet — confirm against a document)',
+      reason: 'From the app person profile; link a verified record for full provenance.',
+      via: 'person profile',
+    });
+  }
   return { facts, notReady };
 }
 
 const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9àèéìòù ]/g, ' ').replace(/\s+/g, ' ').trim();
+
+/** Strip generational suffixes and parentheticals so "Alfredo Buatti (Sr.)" matches "Alfredo Buatti". */
+const normName = (s: string) =>
+  norm(s)
+    .replace(/\s*\([^)]*\)\s*/g, ' ')
+    .replace(/\s*\b(sr|snr|jr|jnr|senior|junior|i{2,3}|iv)\b\s*/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
 
 export function comparePerson(person: Person, people: Person[], records: Map<string, RecordEntry>, page: ParsedFsPage): CheckItem[] {
   const items: CheckItem[] = [];
@@ -250,9 +279,10 @@ export function comparePerson(person: Person, people: Person[], records: Map<str
     }
     const year = f.date.match(/\d{4}/)?.[0] ?? '';
     if (!fsText || !/\d{4}/.test(fsText)) {
+      const what = [f.date, f.place].filter(Boolean).join(' · ');
       items.push({
         kind: 'add',
-        title: `Add ${label}: ${f.date}${f.place ? ` · ${f.place}` : ''}`,
+        title: `Add ${label}${what ? `: ${what}` : ''}`,
         detail: f.vital === 'Marriage' ? 'Add it on the couple relationship (Spouses and Children → the couple → Add event: Marriage).' : `Cite: ${f.sourceTitle}`,
         copy,
       });
@@ -274,7 +304,13 @@ export function comparePerson(person: Person, people: Person[], records: Map<str
   for (const pid of person.parents ?? []) {
     const p = people.find((x) => x.id === pid);
     if (!p) continue;
-    const fsP = page.parents.find((x) => norm(x.name) === norm(p.name) || norm(x.name).includes(norm(p.name.split(' ')[0])) && norm(x.name).includes(norm(p.name.split(' ').slice(-1)[0])));
+    const fsP = page.parents.find((x) => {
+      const a = normName(x.name);
+      const b = normName(p.name);
+      const first = b.split(' ')[0] ?? '';
+      const last = b.split(' ').slice(-1)[0] ?? '';
+      return a === b || (first.length > 2 && last.length > 2 && a.includes(first) && a.includes(last));
+    });
     if (!fsP) {
       items.push({ kind: 'review', title: `Parent ${p.name} not found on the FamilySearch page`, detail: 'Check the Parents and Siblings section.' });
       continue;

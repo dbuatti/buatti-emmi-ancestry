@@ -35,6 +35,7 @@ function extractPeople(r: RecordEntry): string[] {
 
 export default function Records() {
   const [records, setRecords] = useState<RecordEntry[] | null>(null);
+  const [view, setView] = useState<'all' | 'fs'>('all');
   const [typeFilter, setTypeFilter] = useState<string>('all');
   const [personFilter, setPersonFilter] = useState<string>('all');
   const [stepFilter, setStepFilter] = useState<string>('all');
@@ -67,6 +68,7 @@ export default function Records() {
       const type = r.frontMatter.type || 'Unknown';
       const step = r.step;
       const recPeople = extractPeople(r);
+      if (view === 'fs' && r.frontMatter.on_familysearch === true) return false;
       if (typeFilter !== 'all' && type !== typeFilter) return false;
       if (stepFilter !== 'all' && step !== stepFilter) return false;
       if (personFilter !== 'all' && !recPeople.includes(personFilter)) return false;
@@ -74,7 +76,14 @@ export default function Records() {
     });
 
     // Sort
-    if (sortBy === 'date') {
+    if (view === 'fs') {
+      // Ready to attach (verified) first, then the rest by step.
+      result.sort((a, b) => {
+        const av = a.frontMatter.verified === true ? 0 : 1;
+        const bv = b.frontMatter.verified === true ? 0 : 1;
+        return av - bv || b.stepNumber - a.stepNumber;
+      });
+    } else if (sortBy === 'date') {
       result.sort((a, b) => {
         const da = extractDate(a);
         const db = extractDate(b);
@@ -89,7 +98,7 @@ export default function Records() {
     }
 
     return result;
-  }, [records, typeFilter, personFilter, stepFilter, sortBy]);
+  }, [records, typeFilter, personFilter, stepFilter, sortBy, view]);
 
   // Group by type
   const grouped = useMemo(() => {
@@ -101,6 +110,9 @@ export default function Records() {
     }
     return groups;
   }, [filtered]);
+
+  const fsPending = useMemo(() => (records ?? []).filter((r) => r.frontMatter.on_familysearch !== true), [records]);
+  const fsReady = useMemo(() => fsPending.filter((r) => r.frontMatter.verified === true), [fsPending]);
 
   if (records === null) {
     return (
@@ -123,6 +135,25 @@ export default function Records() {
           <p className="text-stone-600 font-sans max-w-3xl">
             Every transcription record filed in the research workspace. Filter by type, person, or workflow step.
           </p>
+          <div className="mt-3 flex gap-2 font-sans">
+            <button
+              onClick={() => setView('all')}
+              className={`rounded-full px-3 py-1.5 text-xs font-semibold border transition-colors ${view === 'all' ? 'bg-[#800020] text-white border-[#800020]' : 'bg-white text-stone-600 border-stone-300 hover:border-[#800020] hover:text-[#800020]'}`}
+            >
+              All records
+            </button>
+            <button
+              onClick={() => setView('fs')}
+              className={`rounded-full px-3 py-1.5 text-xs font-semibold border transition-colors ${view === 'fs' ? 'bg-[#800020] text-white border-[#800020]' : 'bg-white text-stone-600 border-stone-300 hover:border-[#800020] hover:text-[#800020]'}`}
+            >
+              To add to FamilySearch ({fsPending.length})
+            </button>
+          </div>
+          {view === 'fs' && (
+            <p className="text-xs text-stone-600 font-sans mt-2 max-w-3xl">
+              {fsReady.length} ready now (verified — open the record, use its FamilySearch section, attach, then tick it done). The rest need transcribing or your check-mode verify first. Every sourced person and record you add is another hook for relatives to find you.
+            </p>
+          )}
         </div>
 
         {/* Filters */}

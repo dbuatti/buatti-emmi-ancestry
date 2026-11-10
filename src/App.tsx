@@ -16,6 +16,7 @@ import ResearchAssistant from "./pages/ResearchAssistant";
 import Documents from "./pages/Documents";
 import Triangulate from "./pages/Triangulate";
 import Matrix from "./pages/Matrix";
+import ResearchTreePage from "./pages/ResearchTreePage";
 import FamilyLayout from "./layouts/FamilyLayout";
 import FamilyTree from "./pages/FamilyTree";
 import FamilyPeople from "./pages/FamilyPeople";
@@ -40,6 +41,7 @@ const RESEARCH_NAV = [
   { to: '/research/documents', label: 'Documents' },
   { to: '/research/triangulate', label: 'Triangulate' },
   { to: '/research/matrix', label: 'Matrix' },
+  { to: '/research/tree', label: 'Tree' },
   { to: '/research/assistant', label: 'Assistant' },
   { to: '/research/goals', label: 'Goals' },
 ];
@@ -101,6 +103,7 @@ const App = () => (
           <Route path="/research/documents" element={<Documents />} />
           <Route path="/research/triangulate" element={<Triangulate />} />
           <Route path="/research/matrix" element={<Matrix />} />
+          <Route path="/research/tree" element={<ResearchTreePage />} />
         </Route>
 
         {/* Legacy routes preserved via redirects */}

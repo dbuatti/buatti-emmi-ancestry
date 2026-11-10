@@ -14,5 +14,17 @@
   "gregorio-emmi|migration_naturalisation": {
     "requestedOn": "2026-11-10",
     "requestedFrom": "Comune di Linguaglossa"
+  },
+  "ezio-buatti|burial": {
+    "requestedOn": "2026-11-10",
+    "requestedFrom": "protocollo@comune.ap.it (Servizi Cimiteriali)"
+  },
+  "rosaria-patane|birth": {
+    "requestedOn": "2026-11-10",
+    "requestedFrom": "servizio1@comune.fiumefreddo-di-sicilia.ct.it"
+  },
+  "irma-pirri|death": {
+    "requestedOn": "2026-11-05",
+    "requestedFrom": "Rosa De Falco, Comune di San Benedetto del Tronto (D14 copia integrale + Curia D15 parish route)"
   }
 }

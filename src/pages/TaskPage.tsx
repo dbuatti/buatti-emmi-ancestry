@@ -24,10 +24,10 @@ export default function TaskPage() {
           <h1 className="text-3xl font-bold text-stone-900 mb-2 flex items-center gap-2">
             <ListTodo className="w-8 h-8 text-[#800020]" /> Tasks
           </h1>
-          <p className="text-stone-600 font-sans">Walk through every pending task, one at a time.</p>
+          <p className="text-stone-600 font-sans">Your task list — the full picture. Up next is just the pointer.</p>
         </div>
 
-        <NextGuide />
+        <NextGuide compact />
 
         <AllTasksByPerson />
 

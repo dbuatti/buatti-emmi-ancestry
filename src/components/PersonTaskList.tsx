@@ -15,6 +15,7 @@ import {
 import eventRequests from '@/data/event-requests.json';
 import fsChecks from '@/data/fs-checks.json';
 import personSkips from '@/data/person-skips.json';
+import personMeta from '@/data/person-meta.json';
 import { getAllRecords } from '@/lib/record-loader';
 import type { RecordStepInfo } from '../../scripts/next-task';
 
@@ -32,6 +33,7 @@ const TASK_BADGES: Record<string, { label: string; color: string }> = {
   record_app: { label: 'Link facts', color: 'bg-blue-100 text-blue-700' },
   record_fs: { label: 'FamilySearch', color: 'bg-purple-100 text-purple-700' },
   fs_person_check: { label: 'FS check', color: 'bg-purple-100 text-purple-700' },
+  fs_person_add: { label: 'Add to FS', color: 'bg-purple-100 text-purple-700' },
 };
 
 export function PersonTaskList({ personId, onTaskClick }: PersonTaskListProps) {
@@ -74,7 +76,9 @@ export function PersonTaskList({ personId, onTaskClick }: PersonTaskListProps) {
     eventRequests as unknown as Parameters<typeof getAllTasksForPerson>[2],
     new Date(),
     fsChecks as unknown as Parameters<typeof getAllTasksForPerson>[4],
-    personSkips as unknown as Parameters<typeof getAllTasksForPerson>[5]
+    personSkips as unknown as Parameters<typeof getAllTasksForPerson>[5],
+    personMeta as unknown as Parameters<typeof getAllTasksForPerson>[6],
+    initialPeople
   );
 
   if (tasks.length === 0) {

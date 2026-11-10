@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { TrendingUp, Mail } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
@@ -50,12 +50,33 @@ export interface CorrespondenceMessage {
 }
 
 export function ResearchCentre() {
-  const [searchParams] = useSearchParams();
+  const [searchParams, setSearchParams] = useSearchParams();
   const initialTab = searchParams.get('tab') || 'correspondence';
   const [activeTab, setActiveTab] = useState(initialTab);
   const [relevance, setRelevance] = useState<'definite' | 'possible' | 'all'>('definite');
   const [selectedThreadId, setSelectedThreadId] = useState<string | null>(null);
   const [threadOpen, setThreadOpen] = useState(false);
+
+  // Deep link: /research/centre?tab=correspondence&thread=<gmail_thread_id>
+  // opens the thread straight from a person page or task card.
+  useEffect(() => {
+    const t = searchParams.get('thread');
+    if (t) {
+      setActiveTab('correspondence');
+      setSelectedThreadId(t);
+      setThreadOpen(true);
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  const closeThread = (open: boolean) => {
+    setThreadOpen(open);
+    if (!open) {
+      const next = new URLSearchParams(searchParams);
+      next.delete('thread');
+      setSearchParams(next, { replace: true });
+    }
+  };
 
   return (
     <div className="min-h-screen bg-[#FAF6F0] text-stone-900 font-serif selection:bg-[#800020]/20 selection:text-[#800020]">
@@ -121,7 +142,7 @@ export function ResearchCentre() {
             <ThreadReader
               threadId={selectedThreadId}
               open={threadOpen}
-              onOpenChange={setThreadOpen}
+              onOpenChange={closeThread}
             />
           </TabsContent>
 

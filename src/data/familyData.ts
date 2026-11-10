@@ -37,6 +37,12 @@ export const initialPeople: Person[] = [
     ,
       { type: 'Baptism Record', status: 'Not Found', notes: 'Not yet located' },
       { type: 'Population Register', status: 'Not Found', notes: 'Not yet searched' }],
+    lifeEvents: [
+      { type: 'birth', status: 'known_no_record', note: 'Born 18 Mar 1888, Ascoli Piceno (Duomo parish; foglio famiglia N. 1527; birth act n. 245 P. I S. cited in death act). No copy held.' },
+      { type: 'marriage', status: 'known_no_record', note: 'Married Ida Galanti c. 1920–1922 (request prot. 0062771/2026 + sollecito 11 Aug 2026; €300 fee regime — PARKED under no-spending rule; tiebreaker question already closed by D13 Ida death act 10/11/2026). No marriage copy held.' },
+      { type: 'death', recordId: '1964_Ascoli-Piceno_death_Buatti-Alfredo', status: 'linked', note: 'Died 5 Sep 1964, Ospedale Civile Ascoli Piceno — ATTI DI MORTE Parte II Serie B n. 148.' },
+      { type: 'burial', status: 'known_no_record', note: 'Borgo Solestà Cimitero 01, Settore L / Blocco L074O / lotto 074 ossari / Posto 8 fila 1 (comune varId 15951) — same ossuary as Ida + Ezio. No burial document held.' }
+    ],
     researchStatus: {
       status: 'In Progress',
       details: 'Birth confirmed 18 Mar 1888 via foglio famiglia N. 1527 (Alessandra Buondi, 17 Jul 2026). Parents: Giovanni Buatti + Emidia Bruni. Grandparents: Emidio Buatti + Antonia Lenzi. Marriage to Ida Galanti and her parentage still outstanding — Perugia file (4 Aug 2026) confirms "Galanti Ida" as Ezio\'s mother but no birth date or paternity. Tribunale AP route CLOSED (archive interdetto, 20 Jul).',
@@ -89,6 +95,12 @@ export const initialPeople: Person[] = [
     ,
       { type: 'Baptism Record', status: 'Not Found', notes: 'Not yet located' },
       { type: 'Population Register', status: 'Not Found', notes: 'Not yet searched' }],
+    lifeEvents: [
+      { type: 'birth', status: 'known_no_record', note: 'Born 19 Mar 1893, Ascoli Piceno (foglio 5120; confirmed by death act n. 236 naming fu Antonio + fu Rosati Virginia). No birth copy held.' },
+      { type: 'marriage', status: 'known_no_record', note: 'Married Alfredo Buatti c. 1920–1922 (request prot. 0062771/2026; tiebreaker route SUPERSEDED by her own death act 10/11/2026 which closed 1893-vs-1904). No marriage copy held.' },
+      { type: 'death', recordId: '1970_Ascoli-Piceno_death_Galanti-Ida', status: 'linked', note: 'Died 26 Jan 1970, Casa di Cura Villa S. Marco Ascoli Piceno — death act n. 236.' },
+      { type: 'burial', status: 'known_no_record', note: 'Borgo Solestà Cimitero 01, Settore L / Blocco L074O / lotto 074 ossari / Posto 8 fila 1 (comune varId 15950) — same ossuary as Alfredo + Ezio. No burial document held.' }
+    ],
     researchStatus: {
       status: 'Confirmed',
       details: 'CLOSED 10/11/2026: Ida is the 1893 daughter of Antonio Galanti + Virginia Rosati. Her 1970 death act (Ascoli Piceno, atto 236, filed as 1970_Ascoli-Piceno_death_Galanti-Ida, verified by Daniele from the image) states all three identifiers on one page: born 19 Mar 1893, daughter of fu Antonio + fu Rosati Virginia, widow of Buatti Alfredo. Four independent sources converge (foglio 5120, AS-AP cartellino prot. 1733-P, death act, burial with Alfredo). 1904 Ida (d/o Ignazio + Clementina) ruled out as ours. Previously: 1893 Ida confirmed as real person (foglio 5120): born 19 Mar 1893 to Antonio Galanti + Virginia Rosati, landowning family from Lisciano. Right-hand columns visible but BLANK — no marriage annotation. Register closed ~1901. 1904 Ida (f. 5545, d/o Ignazio Galanti the barber + Clementina Curcozzi) also documented. BREAKTHROUGH (22 Jul 2026): Galanti Alessandro on WWI Morti allegati confirms Ignazio + Clementina as a real couple with children — first hard evidence beyond the single birth entry. Makes 1904 candidate more credible. Perugia file (4 Aug 2026) confirms "Galanti Ida" as Ezio\'s mother across four independent institutional sources, but gives no birth date or paternity. Perugia second batch (21 Aug 2026) reproduced the 1944 certificato di nascita and confirmed it is silent on Ida\'s parentage — this source cannot resolve the tiebreaker. Tiebreaker still awaits Comune AP marriage cert (prot. 0062771).',
@@ -669,12 +681,17 @@ export const initialPeople: Person[] = [
       'NSW marriage certificate 27340/1952 (Ezio + Lilia, 4 Oct 1952): Remo recorded as LIVING as of 4 Oct 1952 (no "deceased" notation — only Irma carries it). Recorded occupation: Labourer; birthplace per certificate: Italy (no town stated).'
     ],
     records: [
-      { type: 'Birth Record', status: 'Not Found', notes: 'No records found — entirely unknown' },
-      { type: 'Marriage Record', status: 'Found', notes: 'To Irma Pirri — 13 Sep 1930, SBT, atto 45 parte 2 serie A. Estratto per riassunto received 06/08/2026 (prot. 0066017/2026, same PDF as Lilia birth). Transcribed in-app (needs Daniele check). WARNING: this riassunto does NOT name parents (names/ages/places only) — parents still need the D10 estratto-with-parents. Filed: 1930_San-Benedetto_marriage_Chiappini-Pirri_atto45. Also recorded as father on NSW marriage cert 27340/1952.' },
+      { type: 'Birth Record', status: 'Not Found', notes: 'No record held -- implied ~1907-08 from age 22 at 1930 marriage (arithmetic only). SBT Nati 1907-1908 not on Antenati; parish route unexplored.' },
+      { type: 'Marriage Record', status: 'Found', notes: 'To Irma Pirri — 13 Sep 1930, SBT, atto 45 parte 2 serie A. Estratto per riassunto received 06/08/2026 (prot. 0066017/2026, same PDF as Lilia birth). Transcribed in-app; VERIFIED by Daniele in check mode. Act states: Remo 22, Irma 18, both of San Benedetto del Tronto; NESSUNA annotazione. WARNING: riassunto does NOT name parents (names/ages/places only) — parents still need the D10 estratto-with-parents. Implied birth windows (arithmetic, not documents): Remo ~1907–08, Irma ~1911–12. Filed: 1930_San-Benedetto_marriage_Chiappini-Pirri_atto45. Also recorded as father on NSW marriage cert 27340/1952.' },
       { type: 'Death Record', status: 'Not Found', notes: 'No records found' }
     ,
       { type: 'Baptism Record', status: 'Not Found', notes: 'Not yet located' },
       { type: 'Population Register', status: 'Not Found', notes: 'Not yet searched' }],
+    lifeEvents: [
+      { type: 'birth', status: 'known_no_record', note: 'Unknown. Implied ~1907–08 from age 22 at 13 Sep 1930 marriage (arithmetic only, not a document).' },
+      { type: 'marriage', recordId: '1930_San-Benedetto_marriage_Chiappini-Pirri_atto45', status: 'linked', note: 'Married Irma Pirri 13 Sep 1930, San Benedetto del Tronto — atto n. 45, parte 2, serie A.' },
+      { type: 'death', status: 'known_no_record', note: 'Unknown. Recorded LIVING 4 Oct 1952 (no "deceased" notation on NSW cert — only Irma carries it).' }
+    ],
     researchStatus: {
       status: 'In Progress',
       details: 'Name confirmed as father of Lilia via Branxton marriage extract 10 Jul 2026. Wife now named (Irma Pirri). 1930 marriage act (Remo × Irma) requested from SBT anagrafe (Rosa De Falco) — the act will name both sets of parents. Remo\'s own details still unknown.',
@@ -703,12 +720,17 @@ export const initialPeople: Person[] = [
       'KEY FINDING (Aug 2026): Irma Pirri was ALREADY DEAD by 4 October 1952 — recorded on the NSW marriage certificate (reg. 27340/1952, Maitland district) for Ezio Buatti + Lilia Chiappini. Death window 1930–1952, almost certainly at San Benedetto del Tronto; she would have been at most about forty. The narrowest unexplored question in the Chiappini line — nobody has searched for her death record.',
     ],
     records: [
-      { type: 'Birth Record', status: 'Not Found', notes: 'Name now known — search Ascoli Piceno area' },
-      { type: 'Marriage Record', status: 'Found', notes: 'To Remo Chiappini — 13 Sep 1930, SBT, atto 45 parte 2 serie A. Estratto per riassunto received 06/08/2026 (prot. 0066017/2026, same PDF as Lilia birth). Transcribed in-app (needs Daniele check). WARNING: this riassunto does NOT name parents — parents still need the D10 estratto-with-parents. Filed: 1930_San-Benedetto_marriage_Chiappini-Pirri_atto45.' },
+      { type: 'Birth Record', status: 'Not Found', notes: 'Name now known -- implied ~1911-12 from age 18 at 1930 marriage (arithmetic only). Search SBT parish registers (Antenati has no SBT holdings); Curia D15 route pending.' },
+      { type: 'Marriage Record', status: 'Found', notes: 'To Remo Chiappini — 13 Sep 1930, SBT, atto 45 parte 2 serie A. Estratto per riassunto received 06/08/2026 (prot. 0066017/2026, same PDF as Lilia birth). Transcribed in-app; VERIFIED by Daniele in check mode. Act states: Remo 22, Irma 18, both of San Benedetto del Tronto; NESSUNA annotazione. WARNING: riassunto does NOT name parents — parents still need the D10 estratto-with-parents. Implied birth windows (arithmetic, not documents): Remo ~1907–08, Irma ~1911–12. Filed: 1930_San-Benedetto_marriage_Chiappini-Pirri_atto45.' },
       { type: 'Death Record', status: 'Requested', notes: 'DIED BEFORE 4 Oct 1952 (recorded on NSW marriage cert 27340/1952). Window 1930–1952, probably San Benedetto del Tronto. D14 SENT 05/11/2026 to Sig.ra Rosa De Falco (Comune di SBT, Ufficio Stato Civile): copia integrale of her death act showing her parents, 1930–1952 window, flagging the family story that she may have died at "San Giorgio" (probably Porto San Giorgio, Fermo). The request states explicitly that this is a DEATH act, not one of the birth/marriage acts SBT refused on privacy grounds on 02/11/2026. Secondary route: Curia di San Benedetto del Tronto (Sig.ra Veccia) for the parish burial record.' }
     ,
       { type: 'Baptism Record', status: 'Not Found', notes: 'Not yet located' },
       { type: 'Population Register', status: 'Not Found', notes: 'Not yet searched' }],
+    lifeEvents: [
+      { type: 'birth', status: 'known_no_record', note: 'Unknown. Implied ~1911–12 from age 18 at 13 Sep 1930 marriage (arithmetic only, not a document).' },
+      { type: 'marriage', recordId: '1930_San-Benedetto_marriage_Chiappini-Pirri_atto45', status: 'linked', note: 'Married Remo Chiappini 13 Sep 1930, San Benedetto del Tronto — atto n. 45, parte 2, serie A.' },
+      { type: 'death', status: 'known_no_record', note: 'DIED BEFORE 4 Oct 1952 (recorded on NSW marriage cert 27340/1952). Window 1930–1952, probably San Benedetto del Tronto. D14 SENT 05/11/2026 (copia integrale, parents) + Curia D15 parish route — both waiting.' }
+    ],
     researchStatus: {
       status: 'In Progress',
       details: 'Name confirmed as Lilia Chiappini\'s mother via Branxton marriage extract 10 Jul 2026. KEY: already dead by 4 Oct 1952 (NSW marriage cert 27340/1952) — death window 1930–1952, probably San Benedetto del Tronto. 1930 marriage act (Remo × Irma) requested from SBT anagrafe.',
@@ -758,9 +780,14 @@ export const initialPeople: Person[] = [
     parents: ['antonino-emmi', 'rosaria-nasti'],
     children: ['gregorio-emmi', 'emmi-older-brother-venezuela'],
     records: [
-      { type: 'Birth Record', status: 'Found', notes: '03/02/1870, Linguaglossa — Nati 1870, atto n. 31, parte I. Estratto issued 27/10/2026 by Comune di Linguaglossa (Foti Maria Angela). Parents: Antonino Emmi × Rosaria Raiti (variant Nasti). Margin: married Sgroi Concetta 04/11/1900.' },
-      { type: 'Marriage Record', status: 'Found', notes: 'Marriage act atto № 59, 4 Nov 1900, Linguaglossa. Officer: Concetto Scarlata. Witnesses: Cassaniti Vincenzo (40), Arlotta Giuseppe (23). Both illiterate. Banns also atto № 59 (8 Sep 1900) — coincidental same number. CORRECTS earlier banns which had wrong mother (Raiti — clerical slip), father (Salvatore), age (20), and bride occupation (contadina vs industriosa).' },
+      { type: 'Birth Record', status: 'Found', notes: '03/02/1870, Linguaglossa — Nati 1870, atto n. 31, parte I. Estratto issued 27/10/2026 by Comune di Linguaglossa (Foti Maria Angela). Parents: Antonino Emmi × Rosaria Raiti (variant Nasti). Margin: married Sgroi Concetta 04/11/1900. Atto-number dispute closed 10/11/2026 as 31. Filed as 1870_Linguaglossa_birth_Emmi-Egidio_atto31.' },
+      { type: 'Marriage Record', status: 'Found', notes: 'Marriage act atto № 59, 4 Nov 1900, Linguaglossa. Officer: Concetto Scarlata. Witnesses: Cassaniti Vincenzo (40), Arlotta Giuseppe (23). Both illiterate. Banns also atto № 59 (8 Sep 1900) — coincidental same number. CORRECTS earlier banns which had wrong mother (Raiti — clerical slip), father (Salvatore), age (20), and bride occupation (contadina vs industriosa). Estratto per riassunto (Foti, 27/10/2026): NESSUNA annotazione; bride birth date blank on extract. Filed as 1900_Linguaglossa_marriage_Emmi-Sgroi_atto59.' },
       { type: 'Death Record', status: 'Found', notes: 'Pre-1943 per POW report — confirmed "fu Egidio" on 1949 certificate' }
+    ],
+    lifeEvents: [
+      { type: 'birth', recordId: '1870_Linguaglossa_birth_Emmi-Egidio_atto31', status: 'linked', note: 'Born 03/02/1870, Linguaglossa — Nati 1870 atto n. 31 (estratto Foti 27/10/2026; mother RAITI vs NASTI preserved).' },
+      { type: 'marriage', recordId: '1900_Linguaglossa_marriage_Emmi-Sgroi_atto59', status: 'linked', note: 'Married Concetta Sgroi 4 Nov 1900, Linguaglossa — atto n. 59 (estratto Foti 27/10/2026; NESSUNA annotazione).' },
+      { type: 'death', status: 'known_no_record', note: 'Deceased prior to 1943 (POW report "DEC"; "fu Egidio" on 1949 certificate).' }
     ],
     researchStatus: {
       status: 'Confirmed',
@@ -824,9 +851,14 @@ export const initialPeople: Person[] = [
     ],
     records: [
       { type: 'Birth Record', status: 'Found', notes: 'Atto n. 58, 11 Mar 1877, Linguaglossa Nati 1877 (Antenati), page 23. Born 10 Mar 1877 at 5:46 PM, via Liotto 120. Father: Gregorio Sgroi (27, falegname). Mother: Santa Calì (industriosa). Witnesses: Mariano Vecchio (24), Pietro Stagnitti (22). Officer: Carmelo Vecchio. Margin: married Egidio Emmi 4 Nov 1900.', link: 'https://antenati.cultura.gov.it/ark:/12657/an_ua81372/LeG9zQR' },
-      { type: 'Marriage Record', status: 'Found', notes: 'Marriage act atto № 59, 4 Nov 1900, Linguaglossa. Officer: Concetto Scarlata. CORRECTS earlier banns (8 Sep 1900). Bride age 23, father Gregorio Sgroi.' },
+      { type: 'Marriage Record', status: 'Found', notes: 'Marriage act atto № 59, 4 Nov 1900, Linguaglossa. Officer: Concetto Scarlata. CORRECTS earlier banns (8 Sep 1900). Bride age 23, father Gregorio Sgroi. Estratto per riassunto (Foti, 27/10/2026): NESSUNA annotazione; bride birth date blank on extract (use Nati 1877 atto 58: 10 Mar 1877). Filed as 1900_Linguaglossa_marriage_Emmi-Sgroi_atto59.' },
       { type: 'Death Record', status: 'Not Found', notes: 'Pre-1967 per later church records. Exact date unknown.' },
       { type: 'Surname Confirmation', status: 'Found', notes: '"Sgroi" confirmed via Gregorio\'s 1943 POW record and 1900 marriage record' }
+    ],
+    lifeEvents: [
+      { type: 'birth', status: 'known_no_record', note: 'Born 10 Mar 1877, via Liotto 120 Linguaglossa (Nati 1877 atto n. 58, Antenati — no extract held).' },
+      { type: 'marriage', recordId: '1900_Linguaglossa_marriage_Emmi-Sgroi_atto59', status: 'linked', note: 'Married Egidio Emmi 4 Nov 1900, Linguaglossa — atto n. 59.' },
+      { type: 'death', status: 'known_no_record', note: 'Deceased prior to 1967 (per later church records). No document held.' }
     ],
     researchStatus: {
       status: 'Confirmed',
@@ -899,7 +931,12 @@ export const initialPeople: Person[] = [
       { type: 'Marriage Record (Civil)', status: 'Found', notes: 'Atto 12, 23 Apr 1911, Fiumefreddo Matrimoni 1911 Parte I. Married Venera Vecchio (23). Officer: Luigi Continella. Witnesses: Giuseppe Cardone (27, calzolaio), Rosario Pagano (23, bracciante). Groom signed (literate). Bride, second witness, and parents could not write.' },
       { type: 'Marriage Record (Church)', status: 'Found', notes: '24 Apr 1911, Fiumefreddo. Liber Matrimoniorum N.18. Witnesses: Ascenzio Giuliano & Rosario Pagano. Celebrated by Fr. Eutichio Scarcella.' },
       { type: 'Death Record', status: 'Not Found', notes: 'Unknown — Morti search window opens Nov 1911 (film 2278546 / DGS 7851868)' },
-      { type: 'NAA File (A446 1967/39646)', status: 'Searching', notes: 'Requested 28 Jun 2026 — due 2 Nov 2026' }
+      { type: 'NAA File (A446 1967/39646)', status: 'Searching', notes: 'Requested 28 Jun 2026 -- 90-day deadline PASSED 02/11/2026; NAA says still processing, decision pending. No action.' }
+    ],
+    lifeEvents: [
+      { type: 'birth', status: 'known_no_record', note: 'Born 8 Feb 1889, Contrada Trifilippi Calatabiano (atto n. 28, Antenati; baptism note reads 9 Feb — both kept). No extract held.' },
+      { type: 'marriage', status: 'known_no_record', note: 'Married Venera Vecchio (date/place TBC).' },
+      { type: 'death', status: 'known_no_record', note: 'Unknown — Morti search window opens Nov 1911. Possible 1969 Ingham burial (RC 19/1078, age 77) under investigation — see open question.' }
     ],
     researchStatus: {
       status: 'Confirmed',
@@ -970,6 +1007,11 @@ export const initialPeople: Person[] = [
       { type: 'Marriage Record (Civil)', status: 'Found', notes: 'Atto 12, 23 Apr 1911, Fiumefreddo Matrimoni 1911 Parte I. Groom: Rosario Patanè (22, bracciante, born Calatabiano). Bride: Venera Vecchio (23, casalinga, born Fiumefreddo). Parents: Vincenzo Vecchio (47, bracciante) & Rosaria Raiti (casalinga) — bride\'s parents; Sebastiano Patanè (61, bracciante) & Rosaria D\'Agata (casalinga) — groom\'s parents. Witnesses: Giuseppe Cardone (27, calzolaio), Rosario Pagano (23, bracciante). Officer: Luigi Continella.' },
       { type: 'Marriage Record (Church)', status: 'Found', notes: '24 Apr 1911, Fiumefreddo. Liber Matrimoniorum N.18. Witnesses: Ascenzio Giuliano & Rosario Pagano. Celebrated by Fr. Eutichio Scarcella.' },
       { type: 'Death Record', status: 'Searching', notes: 'Death window: 1930–1953 (absent from Morti 1911–1929; "fu Venera" on 1953 cert confirms deceased by 1953). Under 100-year embargo. QLD BDM search needed if she emigrated.' }
+    ],
+    lifeEvents: [
+      { type: 'birth', status: 'known_no_record', note: 'Born 1888, Fiumefreddo di Sicilia (Nati 1888 atto 6 — see Birth Record note). No extract held.' },
+      { type: 'marriage', status: 'known_no_record', note: 'Married Rosario Patanè (date/place TBC).' },
+      { type: 'death', status: 'known_no_record', note: 'Deceased by 1953 ("fu Venera" that year). Window 1930–1953; under-100-year embargo considerations apply.' }
     ],
     researchStatus: {
       status: 'Confirmed',
@@ -2095,8 +2137,8 @@ export const initialPeople: Person[] = [
       'BURIAL LOCATED (05/11/2026): the Comune di Ascoli Piceno online cemetery search lists "BUATTI EZIO — data decesso 10/16/1991 — Cimitero 01 b.go solestà — Settore L loculi — Blocco L074O lotto 074 ossari — Posto 8 fila 1" (varId 25135). This is the same ossuary as his mother Ida Galanti (d. 26 Jan 1970) and his father Alfredo Buatti Sr. (d. 5 September 1964), so the family plot is now documented for all three. It also independently corroborates the Maltignano death act: the comune\'s own burial register records the 16 Oct 1991 death. The database shows no birth date or age — only the death date and the loculo.'
     ],
     records: [
-      { type: 'Birth Record', status: 'Found', notes: '27 Apr 1923 — atto n. 377, Parte I, 1923 (Ascoli Piceno). Confirmed via Maltignano anagrafe correspondence (Dott.ssa Paola D\'Emidio, prot. 0008863, 11 Aug 2026).' },
-      { type: 'Death Record', status: 'Found', notes: '16 Oct 1991 at Ascoli Piceno (Ospedale Civile, Via degli Iris). Atto di morte Parte 2ª, serie C, n. 4/1991 (Maltignano copia integrale received). CORRECTION: Ezio died in ITALY, not Australia as family long believed. Resident in Maltignano at time of death, pensionato.' },
+      { type: 'Birth Record', status: 'Found', notes: '27 Apr 1923 — atto n. 377, Parte I, 1923 (Ascoli Piceno). Confirmed via Maltignano anagrafe correspondence (prot. 0008863, 11 Aug 2026). Copy requested 4x Jun-Aug 2026; 14/08 reply sent fee letter instead -- 250 EUR with exact date. PARKED under no-spending rule; do NOT re-request.' },
+      { type: 'Death Record', status: 'Found', notes: '16 Oct 1991 at Ascoli Piceno (Ospedale Civile, Via degli Iris 6), 6:13am. Atto di morte Parte 2ª, serie C, n. 4/1991 (Maltignano copia integrale received; transcribed 6 Nov 1991 by Luciani Cesare from Ascoli act P2 S-B n. 315 of 17/10/1991, Pasquale Luci). CORRECTION: Ezio died in ITALY, not Australia as family long believed. Resident in Maltignano at time of death, pensionato. Born 27/04/1923 Ascoli (act 377 P.I); parents Alfredo + Ida Galanti; married Chiappini Lilia. Filed as 1991_Maltignano_death_Buatti-Ezio_atto4.' },
       { type: 'Burial Record', status: 'Found', notes: 'Cimitero di Borgo Solestà (Cimitero 01), Ascoli Piceno — Settore L (loculi), Blocco L074O, Lotto 074 (ossari), Posto 8, Fila 1, i.e. the family ossuary shared with Ida Galanti (d. 1970) and Alfredo Buatti Sr. (d. 1964). Located 05/11/2026 in the Comune online cemetery search (varId 25135).' },
       { type: 'Immigration File (NAA)', status: 'Found', notes: 'B78, ITALIAN/BUATTI EZIO — digitised copy received 9 Jul 2026 (Item 5746087). Full file: arrival form RA, marriage notification, passport photo.' },
       { type: 'Alien Registration', status: 'Found', notes: 'No. 290718, issued Sydney 27 Sep 1952. Re-issued 23 Jan 1957 (entered register 22 Feb 1957).' },
@@ -2106,6 +2148,12 @@ export const initialPeople: Person[] = [
       { type: 'Military Record (Ruolo Matricolare)', status: 'Found', notes: 'Foglio matricolare n. 20102, Distretto di Ascoli Piceno. Received from Archivio di Stato di Ascoli Piceno (Alessandra Buondi) 13 Jul 2026. Confirms education, RSI recall/depennato, officer cadet at Rieti, discharge 1951.' },
       { type: 'University Student File', status: 'Found', notes: 'Fascicolo studente posiz. n. 2005, Università di Perugia (Facoltà di Agraria). Batch 1 (21 pages) reproduced free by Monica Fiore, received via PEC 4 Aug 2026 (prot. 2026-USDPAMM-0309113, incoming 290425 of 21/07/2026): full academic trajectory 1944-1949, exam transcript, laurea 95/110 (26 Nov 1949), legalised photograph 18 Dec 1944. Batch 2 (21 Aug 2026): 1944 certificato di nascita (enclosure 3 of admission application) — confirmed SILENT on Ida Galanti\'s parentage; annual enrolment forms 1945/46–1948/49 show Via E. B. Barro 11 (some forms lack domicilio; Fiore supplemented with certification requests). Next address Via Fabriano 25 only on a 1964 doc — move date 1949–1963 unknown. No payment required. Fascicolo released for refiling after reply 25 Aug 2026.' },
       { type: 'School File (IIS Celso Ulpiani)', status: 'Found', notes: 'Fascicolo studente Ezio Buatti (b. 27/04/1923), R. Istituto Tecnico Agrario "Celso Ulpiani", Ascoli Piceno — received free 02/11/2026 (A.A. Zangari, apis00800e@istruzione.it). Two PDFs: Fascicolo Buatti Ezio.pdf (19 pp) + Ritiro diploma Buatti.pdf (1 p). Covers 1938–1952: enrolment Oct 1938 (from R. Istituto Tecnico Commerciale "Umberto I"), admissions to 3rd/4th courses 1940/1941, diploma a.s. 1941–42 collected 11/08/1942, grade certificates 1942/1946/1949, 1944 racial-laws declaration, 1944 Orsini culture generale request, 1946 Perugia diploma confirmation, 1952 Ministry of Agriculture concorso application (Div. V, n. 80788, 23/02/1952, confirmed by Ulpiani prot. 214, 25/02/1952). Father Alfredo signed as "Economo di questo Comune" (Comune di Ascoli Piceno), residence Via T. B. Barro 11 (1938–1941). Staff: Preside Dott. Corrado Simoncini, Segretario Guido Ciucci. D9 thank-you sent 03/11/2026.' }
+    ],
+    lifeEvents: [
+      { type: 'birth', status: 'known_no_record', note: 'Born 27 Apr 1923, Ascoli Piceno (act n. 377, P. I S. — cited in his 1991 death act). Copy requested 4x Jun–Aug 2026 (prot 57745/59919/66127/73622); 14/08 reply (REG 74898) sent fee letter instead — €250 with exact date known. PARKED under no-spending rule; do NOT re-request.' },
+      { type: 'marriage', recordId: '1952_NSW_marriage_Buatti-Chiappini_reg27340', status: 'linked', note: 'Married Lilia Chiappini 4 Oct 1952, St Anthony\'s Chapel, Greta NSW — NSW cert 27340/1952, reg. no. 154.' },
+      { type: 'death', recordId: '1991_Maltignano_death_Buatti-Ezio_atto4', status: 'linked', note: 'Died 16 Oct 1991, Ospedale Civile Ascoli Piceno — Maltignano transcription Parte II Serie C n. 4/1991.' },
+      { type: 'burial', status: 'known_no_record', note: 'Borgo Solestà Cimitero 01, Settore L / Blocco L074O / lotto 074 ossari / Posto 8 fila 1 (comune varId 25135) — same ossuary as Ida Galanti + Alfredo Buatti Sr. No burial document held.' }
     ],
     researchStatus: {
       status: 'In Progress',
@@ -2196,13 +2244,19 @@ export const initialPeople: Person[] = [
       'Trove (Aug 2026): "Buatti Chiappini" and bare "Buatti" return nothing across Trove\'s digitised NSW papers — the surname Buatti is effectively absent from the digitised text. Weak negative (Trove AND-search plus patchy digitisation of Hunter Valley papers for the early 1950s).',
     ],
     records: [
-      { type: 'Birth Record', status: 'Found', notes: '3 Jul 1930 — estratto atto 196 received 06/08/2026 from SBT (prot. 0066017/2026, same PDF as Remo x Irma marriage). Transcribed in-app from OCR (needs Daniele check). Parents NOT named in estratto. Annotations confirm Lilia x Ezio 1952 marriage + 1998 death. Filed: 1930_San-Benedetto_birth_Chiappini-Lilia_atto196.' },
-      { type: 'Death Record', status: 'Found', notes: '23 May 1998 — atto di morte Parte 2ª serie C n. 6/1998 (Maltignano copia integrale received 11 Aug 2026). Transcribed by Consolato Generale Melbourne (Prot. 9211, 22.09.1998, Cancelliere Stefano Cirilli; Posizione consolare L9952, Matricola 36094).' },
+      { type: 'Birth Record', status: 'Found', notes: '3 Jul 1930 — estratto atto 196 (Parte Serie Deleg. 1) received 06/08/2026 from SBT (prot. 0066017/2026, officer Di Falco; same PDF as Remo x Irma marriage). Transcribed in-app from OCR; VERIFIED by Daniele in check mode. Parents NOT named in estratto. Margin annotations: marriage to Ezio Buatti 04/10/1952 Greta Australia (transcribed Ascoli 1963 P2 S-C n. 36, 18/12/1963) + death in Melbourne 22/05/1998 (Maltignano 1998 P2 S-C n. 6) — see Death Record note for 22-vs-23 conflict. Filed: 1930_San-Benedetto_birth_Chiappini-Lilia_atto196.' },
+      { type: 'Death Record', status: 'Found', notes: '23 May 1998 — atto di morte Parte 2ª serie C n. 6/1998 (Maltignano copia integrale received 11 Aug 2026). Transcribed by Consolato Generale Melbourne (Prot. 9211, 22.09.1998, Cancelliere Stefano Cirilli; Posizione consolare L9952, Matricola 36094). CONFLICT: her birth-act margin annotation reads 22/05/1998 — full death act (23rd) is authoritative. Filed as 1998_Maltignano_death_Chiappini-Lilia_atto6.' },
       { type: 'Burial Record', status: 'Found', notes: 'Springvale Botanical Cemetery, Spotted Gums, Row AS, Grave 68' },
       { type: 'Alien Registration', status: 'Found', notes: 'No. 290730 — issued same batch as Ezio (290718), Sydney 27 Sep 1952. Per Ezio\'s marriage notification (Form RA 6).' },
       { type: 'Naturalisation Record', status: 'Found', notes: 'Commonwealth Gazette notice, 18 Nov 1965 — lists address 303 Punt Rd, Richmond. Cert EF10155554, file V653748 (Victorian registry). Confirmed by NAA.' },
       { type: 'Passenger List', status: 'Found', notes: 'Toscana, 27 Sep 1952 — listed as "CHIAPPINI, Lilia"' },
       { type: 'Marriage Record', status: 'Found', notes: 'Ezio Buatti, 4 Oct 1952 at St Anthony\'s Chapel, Greta, NSW — cert C810020; NSW BDM reg. 27340/1952 (West Maitland & Singleton district, register no. 154). Officiant Fr Zefferino Grisendi. Certificate names parents Remo Chiappini + Irma Pirri (deceased); witnesses Emidio Pica + Domenico Michetti. Branxton parish extract (10 Jul 2026, filed as 1952_Branxton-parish_marriage_Buatti-Chiappini, transcribed 10/11/2026) agrees on all names/dates BUT names celebrant Rev Z Lewandowski (vs Grisendi on the cert) and spells Ascoli as \'Acoli\' — celebrant discrepancy flagged.' }
+    ],
+    lifeEvents: [
+      { type: 'birth', recordId: '1930_San-Benedetto_birth_Chiappini-Lilia_atto196', status: 'linked', note: 'Born 3 Jul 1930, San Benedetto del Tronto — atto n. 196 (estratto Di Falco 06/08/2026, prot. 0066017/2026). Parents not named in extract.' },
+      { type: 'marriage', recordId: '1952_NSW_marriage_Buatti-Chiappini_reg27340', status: 'linked', note: 'Married Ezio Buatti 4 Oct 1952, St Anthony\'s Chapel, Greta NSW — NSW cert 27340/1952, reg. no. 154.' },
+      { type: 'death', recordId: '1998_Maltignano_death_Chiappini-Lilia_atto6', status: 'linked', note: 'Died 23 May 1998, Melbourne — Maltignano transcription Parte II Serie C n. 6/1998 (22/05 margin annotation on birth extract noted as slip).' },
+      { type: 'burial', status: 'known_no_record', note: 'Springvale Botanical Cemetery, Spotted Gums, Row AS, Grave 68. Roman Catholic. Interment 29 May 1998. No burial document held.' }
     ],
     researchStatus: {
       status: 'Confirmed',
@@ -2268,6 +2322,8 @@ export const initialPeople: Person[] = [
       '4-day birth date discrepancy: civil birth extract (atto n. 202) says 23 Oct 1915; baptismal record (DGS 5455112, n. 251) says 27 Oct 1915. Civil date legally authoritative — baptism may reflect actual birth reported to parish later.',
       'Married Rosaria Patanè 7 July 1948 in Fiumefreddo di Sicilia (atto n. 34, part 2, series A).',
       'Lost Italian citizenship 26 Jan 1961 per naturalisation certificate EM(2)28650 — acquired Australian citizenship, transcribed at Linguaglossa 1961 atto n. 32 part I.',
+      'July 1950 (NAA J25 1950/8776, in his own hand): cane cutter, £18/1/- per week, £120 assets, ~5 months in Australia, Black Rock via Ingham C/- Pietro Patane; nominated wife Rosaria + daughter Concetta (application 10 Jul 1950, permit C60302).',
+      'Ingham police report 8 Sep 1950 (same file): born Linguaglossa 23 Oct 1915, arrived 1950 per M/V Napoli, disembarked Sydney 13 Mar 1950, straight to Ingham, cane cutter.',
       'Had at least 5 siblings per Mum (28 Jun 2026): one older brother (his family migrated to Venezuela — confirmed by Connie Emmi), another brother in NSW, and 3 sisters (one met in Italy).',
       'Connie Emmi also said "there are many Emmis in Griffith NSW that are not directly related to us."',
     ],
@@ -2301,8 +2357,8 @@ export const initialPeople: Person[] = [
     records: [
       { type: 'Birth (Civil)', status: 'Found', notes: 'Estratto atto n. 202, Comune di Linguaglossa — issued 30 Jun 2026. Date: 23 Oct 1915. (4-day discrepancy with baptismal record: 27 Oct 1915.)', recordId: '1915_Linguaglossa_birth_Emmi-Gregorio_atto202' },
       { type: 'Baptismal Record', status: 'Found', notes: 'Parish register Linguaglossa, DGS 5455112 — baptised 5 Dec 1915, entry N.251, folio 80. Officiated by Fr. Rochus La Rosa (per license of Archpriest Blasius Palermo). Godmother: Rosaria Emmi (previously unknown Emmi relative — possibly Egidio\'s sister or cousin). Midwife: Giuseppa Nicotra. Born 27 Oct 1915. No marriage annotations in margin. RE-TRANSCRIBED line by line 05/11/2026 from the filed images (records-local/1915_Linguaglossa_baptism_Emmi-Gregorio_n251_p1.jpg + _p2.png), record id 1915_Linguaglossa_baptism_Emmi-Gregorio_n251. Line 4 unreadable in this pass — the officiant\'s name and licence text are [?]; the older reading "Fr. Rochus La Rosa per license of Archpriest Blasius Palermo" is retained but UNVERIFIED. Final line reads "vero Josepha Nicotra" with no legible role; the older reading logged her as the midwife (Giuseppa Nicotra) — role UNCONFIRMED. "(ut ass.)" = "ut asseritur" ("as is stated") — the priest records the couple\'s legitimacy claim as stated, not proven [inference].', link: 'https://www.familysearch.org/ark:/61903/3:1:3QS7-89MY-24XN?cat=olib%3A2028634&view=explore&lang=en&groupId=TH-1942-27830-4120-90' },
-      { type: 'Death Record', status: 'Found', notes: 'Confirmation: death notice in Sydney Morning Herald 30 Nov 1979 (Ryerson Index). Died 24 Nov 1979, age 64, late of Stanmore, formerly of Highett, Melbourne.' },
-      { type: 'Burial Record', status: 'Found', notes: 'Rookwood Catholic Cemetery, Lawn (5) plot 1070' },
+      { type: 'Death Record', status: 'Found', notes: 'Confirmation: death notice in Sydney Morning Herald 30 Nov 1979 (Ryerson Index). Died 24 Nov 1979, age 64, late of Stanmore, formerly of Highett, Melbourne. REQUESTED 05/11/2026 from Comune di Fiumefreddo (with death + burial) — waiting.' },
+      { type: 'Burial Record', status: 'Requested', notes: 'Rookwood Catholic Cemetery, Lawn (5) plot 1070. REQUESTED 05/11/2026 from Comune di Fiumefreddo (with death) — waiting.' },
       { type: 'POW Record', status: 'Found', notes: 'NAA MP1103/1 & MP1103/2 — captured Asmara 1941, Cowra POW Camp, repatriated 1946' },
       { type: 'Immigration File (NAA)', status: 'Found', notes: 'J25, 1949/13301 — Piero Lalli sponsorship application' },
       { type: 'Passenger List', status: 'Found', notes: 'M/V Napoli, Mar 1950; SS Uruguay, Oct 1943 (POW transport); H.T. Chitral, Sep 1946 (repatriation)' },
@@ -2310,8 +2366,8 @@ export const initialPeople: Person[] = [
       { type: 'Identity Document', status: 'Found', notes: 'Carta d\'identità No. 17.771.300, Comune di Linguaglossa' },
       { type: 'Police Record', status: 'Found', notes: 'Townsville District Police Report, 15 Sep 1950 — "good character and repute"' },
       { type: 'Medical Record', status: 'Found', notes: 'Malaria (May 1944) & epistaxis (Dec 1944) during POW internment' },
-      { type: 'Naturalisation Record', status: 'Found', notes: 'Certificate EM(2)28650, 26 Jan 1961. Transcribed Linguaglossa 1961 atto n. 32 part I. Per civil birth extract (atto n. 202).' },
-      { type: 'Marriage Record', status: 'Found', notes: 'Rosaria Patanè, 7 Jul 1948, Fiumefreddo di Sicilia — atto n. 34, part 2, series A. Recorded in margin of civil birth extract (atto n. 202).' },
+      { type: 'Naturalisation Record', status: 'Requested', notes: 'Certificate EM(2)28650, 26 Jan 1961. Transcribed Linguaglossa 1961 atto n. 32 part I (margin annotation only). D16 estratto request SENT 10/11/2026 to Comune di Linguaglossa -- waiting.' },
+      { type: 'Marriage Record', status: 'Requested', notes: 'Rosaria Patanè, 7 Jul 1948, Fiumefreddo di Sicilia — atto n. 34, part 2, series A. Recorded in margin of civil birth extract (atto n. 202).' },
     ],
     lifeEvents: [
       { type: 'birth', recordId: '1915_Linguaglossa_birth_Emmi-Gregorio_atto202', status: 'linked', note: 'Estratto atto n. 202, Comune di Linguaglossa — issued 30/06/2026. Date: 23 Oct 1915.' },
@@ -2411,6 +2467,10 @@ export const initialPeople: Person[] = [
     spouses: ['gregorio-emmi'],
     parents: ['rosario-patane-sr', 'venera-vecchio'],
     children: ['venera-buatti', 'angie-mcwilliams-extended', 'connie-emmi-extended', 'john-emmi-extended', 'greg-emmi-extended', 'ross-emmi-extended'],
+    notes: [
+      'Parentage (Rosario Patanè + late Venera) corroborated in civil hand by Sindaco certificate, Fiumefreddo 29-5-1950 (NAA J25 1950/8776).',
+      '1950 landing-permit description (26y, 5ft 4in, brown hair/eyes, Nil peculiarities) matches held physical description.'
+    ],
     occupations: ['Tailor (sartora) — trained by her brother Sebastiano', 'Home duties (in Australia)'],
     physicalDescription: {
       height: '5\'4" (1.56m)',
@@ -2434,14 +2494,21 @@ export const initialPeople: Person[] = [
     },
     records: [
       { type: 'Birth (Civil)', status: 'Found', notes: 'Numero 71, Fiumefreddo di Sicilia 1924 — FS DGS 7851867. Born 23 May 1924 at 6:33 AM, Sezione Castello. Declared 25 May 1924 by father Rosario Patanè (34, bracciante). Mother: Venera Vecchio (casalinga). Witnesses: Francesco Ferrara (25, calzolaio), Leotta Luigi (29, barbiere). Officer: Continella Luigi. Father literate (signed).' },
-      { type: 'Baptismal Record', status: 'Searching', notes: 'FS DGS 5429284 restricted — emails sent to Diocesi di Acireale & parish 28 Jun 2026' },
+      { type: 'Baptismal Record', status: 'Requested', notes: 'FS DGS 5429284 restricted -- outreach 28 Jun 2026; CHASE sent 10/11/2026 to Diocesi + Maria Immacolata parish (dead gmail never existed, see log). Waiting.' },
       { type: 'Death Record', status: 'Found', notes: '30 Mar 1994 — burial confirmed' },
       { type: 'Burial Record', status: 'Found', notes: 'Cheltenham Memorial Cemetery, Plot 27*377*N' },
-      { type: 'Marriage Record', status: 'Found', notes: 'To Gregorio Emmi, 7 Jul 1948, Fiumefreddo di Sicilia — atto n. 34, part 2, series A. Per Gregorio\'s civil birth extract margin annotation.' },
-      { type: 'Immigration File (NAA)', status: 'Found', notes: 'J25, 1950/8776 — 15+ pages, already digitised' },
+      { type: 'Marriage Record', status: 'Requested', notes: 'To Gregorio Emmi, 7 Jul 1948, Fiumefreddo di Sicilia -- atto n. 34, part 2, series A (margin annotation only, no copy held). REQUESTED 10/11/2026 from Comune di Fiumefreddo -- waiting.' },
+      { type: 'Immigration File (NAA)', status: 'Found', notes: 'J25, 1950/8776 (Item 1622646, Brisbane, Open) — Landing Permit C60302 issued 3 Oct 1950 (Rosaria 26y + Concetta 1y, valid to 3 Oct 1952); arrived Brisbane 24 Mar 1951 per Surriento; Ingham police report 8 Sep 1950; relative-admission application 17 Jul 1950 + accommodation guarantee; Sindaco photo certificate Fiumefreddo 29-5-1950; two photos of Rosaria + infant Concetta. Filed as 1950_Brisbane_immigration-file_Emmi-Rosaria_J25-1950-8776 (visual pass 10/11/2026, full transcription pending).' },
       { type: 'Passport', status: 'Found', notes: 'No. 3187826, issued 2 Dec 1950, Linguaglossa' },
       { type: 'Passenger List', status: 'Found', notes: 'SS Surriento, Mar 1951 — Messina to Brisbane via Sydney' },
       { type: 'Medical Record', status: 'Found', notes: 'Medical examination, Messina 5-6 Dec 1950, Dott. Francesco Siracusano' }
+    ],
+    lifeEvents: [
+      { type: 'birth', status: 'known_no_record', note: 'Born 23 May 1924, Fiumefreddo di Sicilia (Numero 71, 1924, FS DGS 7851867 — declared 25 May 1924 by father Rosario Patanè). No extract held.' },
+      { type: 'marriage', status: 'known_no_record', note: 'Married Gregorio Emmi 7 Jul 1948, Fiumefreddo di Sicilia — atto n. 34, part 2, series A (copy requested from Comune di Fiumefreddo; see Gregorio marriage request).' },
+      { type: 'migration_naturalisation', recordId: '1950_Brisbane_immigration-file_Emmi-Rosaria_J25-1950-8776', status: 'linked', note: 'Arrived Brisbane 24 Mar 1951 per Surriento with daughter Concetta — NAA J25 1950/8776 (filed, transcription pending Gemini quota reset).' },
+      { type: 'death', status: 'known_no_record', note: 'Died 30 Mar 1994 — burial confirmed Cheltenham Memorial Cemetery, Plot 27*377*N. No death document held.' },
+      { type: 'burial', status: 'known_no_record', note: 'Cheltenham Memorial Cemetery, Plot 27*377*N. Resided in Highett, Victoria at time of death. No burial document held.' }
     ],
     researchStatus: {
       status: 'In Progress',
@@ -2494,7 +2561,11 @@ export const initialPeople: Person[] = [
     spouses: ['venera-buatti'],
     parents: ['ezio-buatti', 'bruna-lilia-chiappini'],
     children: ['daniele-buatti', 'roberto-buatti', 'stefano-buatti', 'marco-buatti'],
+    residences: ['98 Nurten Parade, Aspendale VIC 3195 (Dec 1990 — informant address on birth certificate of son Daniele, reg 62805/1990)'],
+    occupations: ['Computer Researcher/Developer (1990 — per birth certificate of son Daniele, reg 62805/1990)'],
     notes: [
+      'Full name Alfred Charles Ezio Buatti — per birth certificate of son Daniele (1990, reg 62805/1990).',
+      'Married Venera Emmi 06 Dec 1980, Highett VIC — per birth certificate of son Daniele (1990, reg 62805/1990).',
       'Returned to Italy with father Ezio and brother John per Neptunia Sep 1963 — intended as 6-month visit to dying grandfather Alfredo Sr. (colon cancer). Stayed 12 years after Ezio decided not to uproot Ida. Lived in Ascoli Piceno area. Returned to Australia 1975 (age 18). Brother John returned 1976.',
       'Provided various correspondence and recollections that formed the basis of this research.',
       'Father Ezio went bankrupt Oct 1957 running a café/milk bar in Broadford (Trove, Commonwealth Gazette).'
@@ -2518,17 +2589,21 @@ export const initialPeople: Person[] = [
     gender: 'F',
     isLiving: true,
     birthDate: '1952 (exact date TBC)',
+    birthPlace: 'Melbourne, Victoria, Australia',
     spouses: ['alfred-buatti'],
     parents: ['gregorio-emmi', 'rosaria-patane'],
     children: ['daniele-buatti', 'roberto-buatti', 'stefano-buatti', 'marco-buatti'],
     siblings: ['Angie McWilliams', 'Concetta ("Connie") Emmi', 'John Emmi', 'Greg Emmi', 'Ross Emmi'],
+    occupations: ['Housewife (1990 — per birth certificate of son Daniele, reg 62805/1990)'],
     notes: [
+      'Born Melbourne VIC; age 38 at Nov 1990 — per birth certificate of son Daniele (1990, reg 62805/1990).',
+      'Married Alfred Buatti 06 Dec 1980, Highett VIC — per birth certificate of son Daniele (1990, reg 62805/1990).',
       'Living.',
       'Born 1952 per self-report.',
       'Named after her grandmother Venera Vecchio, following Italian naming traditions.'
     ],
     records: [
-      { type: 'Birth Record', status: 'Searching', notes: 'Born 1952 — ask for exact date and place' }
+      { type: 'Birth Record', status: 'Searching', notes: 'Born 1952, exact date/place TBC (Daniele birth cert 1990 gives mother age 38, consistent with ~1952; ask Venera or family). No extract held.' }
     ],
     researchStatus: {
       status: 'In Progress',
@@ -2559,7 +2634,7 @@ export const initialPeople: Person[] = [
       { type: 'Birth Record', status: 'Found', notes: '20 Nov 1990, Mordialloc VIC — Victorian birth certificate 62805/1990, verified 10/11/2026' }
     ],
     lifeEvents: [
-      { type: 'birth', status: 'known_no_record', note: 'Birth 20 Nov 1990, Parkdale, Victoria, Australia — confirmed by individual. No certificate held.' }
+      { type: 'birth', status: 'linked', recordId: '1990_Victoria_birth_Buatti-Daniele_reg62805', note: 'Birth 20 Nov 1990, Mordialloc, Victoria, Australia — Victorian birth certificate 62805/1990, verified 10/11/2026.' }
     ],
     researchStatus: { status: 'Confirmed' }
   },
@@ -2573,6 +2648,7 @@ export const initialPeople: Person[] = [
     parents: ['alfred-buatti', 'venera-buatti'],
     children: [],
     isLiving: true,
+    notes: ['Age 9 at Nov 1990 — per birth certificate of brother Daniele (1990, reg 62805/1990).'],
     researchStatus: { status: 'Confirmed' }
   },
   {
@@ -2585,6 +2661,7 @@ export const initialPeople: Person[] = [
     parents: ['alfred-buatti', 'venera-buatti'],
     children: [],
     isLiving: true,
+    notes: ['Age 7 at Nov 1990 — per birth certificate of brother Daniele (1990, reg 62805/1990).'],
     researchStatus: { status: 'Confirmed' }
   },
   {
@@ -2597,6 +2674,7 @@ export const initialPeople: Person[] = [
     parents: ['alfred-buatti', 'venera-buatti'],
     children: [],
     isLiving: true,
+    notes: ['Age 2 at Nov 1990 — per birth certificate of brother Daniele (1990, reg 62805/1990).'],
     researchStatus: { status: 'Confirmed' }
   },
 
@@ -2648,6 +2726,7 @@ export const initialPeople: Person[] = [
     notes: [
       'Sister of Venera Buatti.',
       'Named on Rosaria\'s 1950 passport as a child travelling with her mother.',
+      'DOB 25-4-1949 Linguaglossa and parentage (Gregorio × Rosaria Patanè) corroborated by NAA J25 1950/8776 (Landing Permit C60302 + Sindaco certificate, Fiumefreddo 29-5-1950).',
       'Living. Divorced; surname remains Emmi.'
     ],
     researchStatus: {
@@ -2706,6 +2785,7 @@ export const initialPeople: Person[] = [
     deathPlace: 'Ingham, Queensland, Australia',
     burialPlace: 'New Ingham Cemetery, Ingham, Queensland',
     burialDetails: 'Roman Catholic Sect: 31, Plot: 12. Cause of death: chronic renal failure.',
+    burialLink: 'https://www.findagrave.com/memorial/202990788/pietro-patane',
     spouses: ['maria-ragonesi-patane'],
     parents: [],
     children: ['filadelfo-patane', 'sam-patane'],
@@ -2719,6 +2799,7 @@ export const initialPeople: Person[] = [
       'Guaranteed accommodation for Rosaria Patanè Emmi and daughter Concetta (1950).',
       'Likely a close relative of Rosario Patanè (Rosaria\'s father) — same surname, same region (Milo is ~10km from Linguaglossa, ~15km from Fiumefreddo). POW record Special Observations list "PATANE, Rosario" — potentially the first direct link.',
       'Naturalised 26 September 1938 (A714 4/1530) and again 18 April 1947 (A714 66/21033).',
+      'Find a Grave memorial 202990788 (RC 31, Plot: 12). Hinchinbrook burial register confirms birthplace MILO, SICILY, died 06/02/1994 aged 82, chronic renal failure — matches tree.',
       'Physical description (1947): 5 ft 7 in, dark brown eyes, black hair, slight scar on centre of forehead.',
       'Wife: Maria Patane (listed on naturalisation). Maiden name unknown.',
       'Birth date discrepancy: D4028 alien card says 22 Jul 1911; A714 66/21033 naturalisation (signed by him) says 21 Jul 1911. Using 21 Jul as canonical.',
@@ -2746,14 +2827,22 @@ export const initialPeople: Person[] = [
     line: 'Patanè',
     gender: 'F',
     birthDate: 'Unknown',
-    deathDate: '1980',
+    deathDate: '30 October 1980',
+    deathPlace: 'Ingham, Queensland, Australia',
+    burialPlace: 'New Ingham Cemetery, Ingham, Queensland',
+    burialDetails: 'Roman Catholic Sect: 31, Plot: 13.',
+    burialLink: 'https://www.findagrave.com/memorial/202990785/maria-patane',
     spouses: ['pietro-patane'],
     parents: [],
     children: ['filadelfo-patane', 'sam-patane'],
-    notes: ['Wife of Pietro Patanè. Listed as "Maria Patane" on his 1947 naturalisation (married surname). Maiden name unknown. Married before 1939 (Pietro listed as married on 1939 alien registration).'],
+    notes: [
+      'Wife of Pietro Patanè. Listed as "Maria Patane" on his 1947 naturalisation (married surname). Married before 1939 (Pietro listed as married on 1939 alien registration).',
+      'Death: Hinchinbrook burial register RC 31/13, 30/10/1980, 59F, Italy, cause not stated. Find a Grave memorial 202990785 titles her "Maria Ragonesi Patane" and dates death 28 Oct 1980 — Ragonesi is BACK as an unverified lead (was removed as conjectural), and 28-vs-30 Oct is parked until a death certificate is seen.',
+      'Maiden name unknown; "Ragonesi" was conjectural — removed, now revived only as a Find a Grave lead.'
+    ],
     researchStatus: {
       status: 'In Progress',
-      details: 'Maiden name unknown. "Ragonesi" was conjectural — removed.'
+      details: 'Maiden name unknown. "Ragonesi" was removed as conjectural, revived only as an unverified Find a Grave memorial-title lead (28-vs-30 Oct 1980 death date also parked).'
     }
   },
   {
@@ -2768,10 +2857,14 @@ export const initialPeople: Person[] = [
     deathPlace: 'Ingham, Queensland, Australia',
     burialPlace: 'New Ingham Cemetery, Ingham, Queensland',
     burialDetails: 'Roman Catholic Sect: 38, Plot: 56. Cause: Coroner\'s order.',
+    burialLink: 'https://www.findagrave.com/memorial/202990783/filadelfo-antonio-patane',
     parents: ['pietro-patane', 'maria-ragonesi-patane'],
     spouses: [],
     children: [],
-    notes: ['Son of Pietro Patanè and Maria Patane.'],
+    notes: [
+      'Son of Pietro Patanè and Maria Patane.',
+      'Hinchinbrook burial register spells him FILODELFO A, 37, RC 38/56, died 29/05/1989 Ingham, cause Coroner\'s order — confirms tree. Find a Grave memorial 202990783 gives full name "Filadelfo Antonio \'Phil\' Patane".'
+    ],
     researchStatus: { status: 'Confirmed' }
   },
   {
@@ -3330,6 +3423,13 @@ export const initialOpenQuestions: OpenQuestion[] = [
     category: 'Emmi/Patanè',
     status: 'In Progress',
     notes: 'PARTIALLY RESOLVED 20 Jul 2026: Rosaria D\'Agata found — Morti 1916, atto 11 (DGS 7851868), died 3 Mar 1916. Parents confirmed: Salvatore D\'Agata + Venera Maccarrone (Generation -2). Sebastiano NOT found on free film (DGS 7851868, Morti 1911–1928). Last alive 21 Nov 1928 (domiciliato per atto 60 — son Mariano\'s death act). Likely died 1929+, under comune embargo. Comune email sent (annotazione on birth act atto 15/1850 covers all scenarios).'
+  },
+  {
+    id: 'q-rosario-patane-ingham-1969',
+    question: 'Is the Rosario Patanè buried at New Ingham (d. 21/11/1969, 77, RC 19/1078) our Rosario Patanè (b. 8 Feb 1889)?',
+    category: 'Emmi/Patanè',
+    status: 'In Progress',
+    notes: 'Hinchinbrook burial register: ROSARIO Patanè, RC 19, plot 1078, died 21/11/1969 aged 77, birthplace SICILY, cause not stated. Ours (b. 8 Feb 1889 Calatabiano) would be 80 — 3 years off, close enough to check (ages round; informant error), different enough not to assume. If ours died 1969 Ingham, Pietro\'s Milo kinship story gains a Queensland anchor. Next: Hinchinbrook deceased search / QLD BDM death index for Rosario Patanè 1969 (parents Sebastiano × Rosaria D\'Agata would confirm).'
   },
   {
     id: 'q-vincenzo-vecchio-parents',
