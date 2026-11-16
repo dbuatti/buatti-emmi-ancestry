@@ -1,5 +1,46 @@
 {
-  "addedPeople": [],
+  "addedPeople": [
+    {
+      "id": "giuseppe-pirri",
+      "name": "Giuseppe Pirri",
+      "generation": 0,
+      "line": "Chiappini",
+      "gender": "M",
+      "spouses": [],
+      "parents": [],
+      "children": [
+        "irma-pirri"
+      ],
+      "notes": [
+        "Proposed from record 1935_Teramo_death_Pirri-Irma_P2SB-n10 (“Padre: di Giuseppe”) — verify before linking."
+      ],
+      "records": [],
+      "researchStatus": {
+        "status": "Outstanding",
+        "details": ""
+      }
+    },
+    {
+      "id": "vincenza-talamonti",
+      "name": "Vincenza Talamonti",
+      "generation": 0,
+      "line": "Chiappini",
+      "gender": "F",
+      "spouses": [],
+      "parents": [],
+      "children": [
+        "irma-pirri"
+      ],
+      "notes": [
+        "Proposed from record 1935_Teramo_death_Pirri-Irma_P2SB-n10 (“Madre: e di Talamonti Vincenza [lettura provvisoria di Daniele 11/11/2026 dal crop 2x: iniziale a cappio ambigua G/C/T, \"ala\" + \"mm/mn\" chiari, lettere compresse pre-margine illeggibili a 400 dpi, \"ti\" puntato a capo; da ricontrollare a pieno zoom su FamilySearch]”) — verify before linking."
+      ],
+      "records": [],
+      "researchStatus": {
+        "status": "Outstanding",
+        "details": ""
+      }
+    }
+  ],
   "deletedPersonIds": [],
   "addedLeads": [],
   "leadStatus": {},

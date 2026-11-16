@@ -23,7 +23,7 @@ filed: true
 transcribed: true
 verified: true
 in_app: true
-on_familysearch: false
+on_familysearch: true
 original_filename: CHIAPPINI .pdf
 original_sha256: 92e4c2d7c746bba4667705a02f0ddabf8fc94c97dcc151915e0fbc2986c33ca2
 ---
@@ -91,3 +91,4 @@ Name, Marriage
 
 ### 8. Add Source to My Source Box
 Yes — reusable for both spouses' pages.
+

@@ -465,7 +465,9 @@ export function personTextSources(people: Person[]): TextSource[] {
   for (const p of people) {
     const add = (label: string, text?: string) => { if (text) out.push({ personId: p.id, label: `${p.name}'s ${label}`, text }); };
     for (const n of p.notes ?? []) add('notes', n);
-    for (const r of p.records ?? []) add(`${r.type} entry`, r.notes);
+    // Sparse arrays (a stray comma in familyData) yield undefined here — never let
+    // one bad entry take the page down.
+    for (const r of p.records ?? []) if (r) add(`${r.type} entry`, r.notes);
     add('research status', p.researchStatus?.details);
     for (const s of p.researchStatus?.nextSteps ?? []) add('next steps', s);
   }

@@ -79,3 +79,18 @@ Yes — the record also names Rosaria Patanè and the 1948 marriage, so the sour
 ## Discrepancies
 - Birth date: 23/10/1915 per civil estratto (atto 202, issued 30/06/2026); 27/10/1915 per parish baptism record (Linguaglossa, DGS 5455112, n. 251, folio 80, baptised 05/12/1915). Both kept; not resolved. The full civil act (Nati 1915 n. 202) would show the declaration date and may explain the gap.
 - Mother's first name: Nemotron read "CONGETTA"; document (PDF text layer via Preview) reads "CONCETTA" — corrected to CONCETTA.
+
+## Second source — reissue 12/11/2026
+
+A second extract of the same act, issued **12/11/2026** by the same office (Foti Maria Angela), received as `doc04822120261112130807.pdf` and filed here as `1915_Linguaglossa_birth_Emmi-Gregorio_atto202_reissue-2026-11-p1-2.pdf` (2 pp: p1 = Formula A multilingual extract; p2 = Vienna Convention 1976 certification sheet).
+
+Identical on every field — atto 202, 23/10/1915 Linguaglossa, EMMI Gregorio, padre EMMI EGIDIO, madre SGROI CONCETTA — so it corroborates the June extract rather than adding to it.
+
+Its **margin annotations** are the operative content (both already held, now re-confirmed by a fresh comune issue):
+
+1. Marriage to **Patanè Rosaria, 07/07/1948, Fiumefreddo di Sicilia** — transcribed Fiumefreddo, Matrimoni **1948, parte 2ª, serie A, n. 34**.
+2. **Loss of Italian citizenship** — naturalisation certificate **EM(2)28650 of 26/01/1961**, Australian citizenship acquired, transcribed Linguaglossa **registri di cittadinanza 1961, atto n. 32, parte I**.
+
+Why it matters: this is the answer to the 10/11/2026 request (D16) in practice — the office supplied the birth extract carrying the citizenship annotation instead of a separate extract of the 1961 citizenship act. The act itself (1961, n. 32, parte I) is still not held; the core facts (certificate number, date, act reference) are on this extract.
+
+Provenance: received 12/11/2026 as a PEC/document attachment from `anagrafe@comune.linguaglossa.ct.it`; original archived to `~/Downloads/FAMILY TREE/_processed/1915_Linguaglossa_birth_Emmi-Gregorio_atto202/`.

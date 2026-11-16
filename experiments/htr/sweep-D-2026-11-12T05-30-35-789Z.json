@@ -1,0 +1,106 @@
+{
+  "stage": "D",
+  "when": "2026-11-12T05:30:35.803Z",
+  "results": [
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "structured",
+      "imageMode": "graybin",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1930",
+      "sample": 1,
+      "ok": false,
+      "error": "429"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "structured",
+      "imageMode": "graybin",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1930",
+      "sample": 2,
+      "ok": false,
+      "error": "429"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "structured",
+      "imageMode": "graybin",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1930",
+      "sample": 3,
+      "ok": true,
+      "fieldScore": 0.6,
+      "criticalScore": 0.6666666666666666,
+      "dice": 0.6012422360248447,
+      "chars": 1968,
+      "missed": [
+        "ora",
+        "madre",
+        "coniuge",
+        "luogo"
+      ],
+      "text": "Here's the analysis of the provided image:\n\n**STEP 1 — Describe the page layout in 2 lines (how many acts, where the margins are).**\nThe page contains one civil act. The margins are clearly defined by a thick black line on the left and right, and a thinner line at the top and bottom.\n\n**STEP 2 — List EVERY act as `- Atto <n>: <deceased name>`. Never guess a number you cannot see.**\n- Atto 84: Emmi Girolamo\n\n**STEP 3 — For EACH act transcribe line by line with labels Atto n., Anno, Data, Ora, Ufficiale, Denunzianti, Deceduto (name, eta, professione, residenza, nato), Padre, Madre, Coniuge, Testimoni, Annotazioni.**\n\n- **Atto 84**\n  - **Anno**: L'anno millenovecento trenta\n  - **Data**: addì ventitre di ottobre\n  - **Ora**: a ore undici e minuti dieci, nella Casa Comunale.\n  - **Ufficiale**: Avanti a me Emmi dottor Rosario Segretario delegato da\n    Ufficiale dello Stato Civile del Comune di Linguaglossa\n  - **Denunzianti**: sono comparsi Gangemi Giovanni di anni trentotto, *falegname* do-\n    miciliato in Linguaglossa, e Pagano Giovanni\n    di anni cinquantadue, *guardia* domiciliato in Linguaglossa, quali mi\n    han dichiarato che a ore ventitre e minuti di ieri nella casa\n    posta in Via Giotto al numero è morto Emmi Girolamo\n  - **Deceduto**:\n    - **name**: Emmi Girolamo\n    - **eta**: di anni sessanta, *bracciante* residente in\n    - **professione**: bracciante\n    - **residenza**: Linguaglossa\n    - **nato**: nato in Linguaglossa\n  - **Padre**: da fu Antonino\n  - **Madre**: e da fu Marti Rosaria\n  - **Coniuge**: *celibe*\n  - **Testimoni**: A quest'atto sono stati presenti quali testimoni Ragonese Girolamo\n    di anni ventuno, *becchino*, e Catania Antonino\n    quarantasei, *becchino* ambi residenti in questo Comune. Letto il presente atto a tutti\n  - **Annotazioni**: gli intervenuti e da me e dai denunzianti sottoscritti, avendo dichia-\n    rato i testimoni essere analfabeti.\n    Gangemi Giovanni Pagano Giovanni\n    Emmi Rosario"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "structured",
+      "imageMode": "graybin",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1934",
+      "sample": 1,
+      "ok": false,
+      "error": "429"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "structured",
+      "imageMode": "graybin",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1934",
+      "sample": 2,
+      "ok": false,
+      "error": "429"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "structured",
+      "imageMode": "graybin",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1934",
+      "sample": 3,
+      "ok": false,
+      "error": "429"
+    }
+  ]
+}

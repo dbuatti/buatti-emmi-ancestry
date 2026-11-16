@@ -1,6 +1,6 @@
 # Buatti — Emmi Family Tree Export
 
-- **Export date:** 10/11/2026
+- **Export date:** 11/11/2026
 - **Total people:** 84 — 82 in the main tree, 2 excluded candidates
 - **Research leads stored:** 36 (27 open, 2 ruled out)
 - **Open questions stored:** 19 (14 unresolved, 5 resolved)
@@ -196,7 +196,7 @@ _28 people, generations -6 to 0._
 - Parents: unknown
 - Spouse(s):
   - Ignazio Galanti — marriage date/place: unknown (no marriage record in data)
-- Children: unknown (id ida-galanti-1904-candidate not in dataset); Alessandro Galanti
+- Children: Alessandro Galanti
 - Occupation / residences: unknown
 - Sources:
   - Population Register — Found (indirect) — Named in son Alessandro's WWI death record (an_ua8575, 6-Div 2) as "Clementina" with surname variant Curcozzi/Curiozzi/Furcozzi.
@@ -255,7 +255,7 @@ _28 people, generations -6 to 0._
 - Parents: unknown
 - Spouse(s):
   - Clementina Curcozzi — marriage date/place: unknown (no marriage record in data)
-- Children: unknown (id ida-galanti-1904-candidate not in dataset); Alessandro Galanti
+- Children: Alessandro Galanti
 - Occupation / residences: occupations: Barber (barbiere)
 - Sources:
   - Population Register — Found (indirect) — Named in son Alessandro's WWI death record (an_ua8575, 6-Div 2) and in foglio 5545 as father of Ida (b. 1904).
@@ -1204,7 +1204,7 @@ _33 people, generations -5 to -1._
 - Parents: unknown
 - Spouse(s):
   - Leonarda Buonaventura — Marriage Record [Not Found]: To Leonarda Buonaventura — not yet located | Marriage Record [Not Found]: To Mariano Patanè — not yet located
-- Children: Sebastiano Patanè; Giuseppa Patanè
+- Children: Sebastiano Patanè (Sr., b. 1850); Giuseppa Patanè
 - Occupation / residences: unknown
 - Sources:
   - Birth Record — Not Found — Pre-1866 Borbonic — Fiumefreddo not yet searched
@@ -1227,7 +1227,7 @@ _33 people, generations -5 to -1._
 - Parents: unknown
 - Spouse(s):
   - Venera Maccarrone — Marriage Record [Not Found]: To Venera Maccarrone — not yet located | Marriage Record [Not Found]: To Salvatore D'Agata — not yet located
-- Children: Rosaria D'Agata
+- Children: Rosaria D'Agata; Giovanni D'Agata
 - Occupation / residences: unknown
 - Sources:
   - Birth Record — Not Found — Pre-1866 Borbonic — search Fiumefreddo
@@ -1250,7 +1250,7 @@ _33 people, generations -5 to -1._
 - Parents: unknown
 - Spouse(s):
   - Salvatore D'Agata — Marriage Record [Not Found]: To Salvatore D'Agata — not yet located | Marriage Record [Not Found]: To Venera Maccarrone — not yet located
-- Children: Rosaria D'Agata
+- Children: Rosaria D'Agata; Giovanni D'Agata
 - Occupation / residences: unknown
 - Sources:
   - Birth Record — Not Found — Not yet located
@@ -1271,7 +1271,7 @@ _33 people, generations -5 to -1._
 - Parents: unknown
 - Spouse(s):
   - Mariano Patanè — Marriage Record [Not Found]: To Mariano Patanè — not yet located | Marriage Record [Not Found]: To Leonarda Buonaventura — not yet located
-- Children: Sebastiano Patanè; Giuseppa Patanè
+- Children: Sebastiano Patanè (Sr., b. 1850); Giuseppa Patanè
 - Occupation / residences: unknown
 - Sources:
   - Birth Record — Not Found — Not yet located
@@ -1385,7 +1385,7 @@ _33 people, generations -5 to -1._
   - Research status: In Progress — Probable brother of Rosaria D'Agata per naming convention (son Salvatore 1879). Needs confirmation via birth or marriage act naming Salvatore + Venera as parents.
 
 ### PATANÈ, Giuseppa  — ID: giuseppa-patane-sibling
-- Relationship to Daniele: daughter of 3× great-grandfather Mariano Patanè × 3× great-grandmother Leonarda Buonaventura, maternal line; sibling of great-great-grandfather (trisnonno) Sebastiano Patanè
+- Relationship to Daniele: daughter of 3× great-grandfather Mariano Patanè × 3× great-grandmother Leonarda Buonaventura, maternal line; sibling of great-great-grandfather (trisnonno) Sebastiano Patanè (Sr., b. 1850)
 - Generation: -4
 - Born: Unknown — likely ~1850s, Fiumefreddo di Sicilia, Province of Catania, Sicily, Italy
 - Died: 17/02/1919, place unknown
@@ -1407,7 +1407,7 @@ _33 people, generations -5 to -1._
   - Research status: Confirmed — Confirmed as sister of Sebastiano Patanè via pubblicazioni Dec 1880. Marriage and death confirmed. Died 17 Feb 1919. Patanè-Vecchio connection traced two generations deep.
 - Siblings (as stored): sebastiano-patane-sr
 
-### PATANÈ, Sebastiano  — ID: sebastiano-patane-sr
+### PATANÈ, Sebastiano (Sr., b. 1850)  — ID: sebastiano-patane-sr
 - Relationship to Daniele: great-great-grandfather (trisnonno), maternal line
 - Generation: -4
 - Born: 13/03/1850, Fiumefreddo di Sicilia, Province of Catania, Sicily, Italy
@@ -1432,6 +1432,7 @@ _33 people, generations -5 to -1._
   - Son Mariano's death act (atto 60, 21 Nov 1928, Fiumefreddo Morti 1928) confirms Sebastiano was still alive at age ~78, domiciliato in Fiumefreddo.
   - Occupation: bracciante → castaldo (by 1885). The Calatabiano years (~1884–1893) were a temporary posting at Contrada Trifilippi.
   - Sibling: Giuseppa Patanè × Alfio Vecchio (1880).
+  - NOT the same person as Sebastiano Patanè (son of Rosario + Venera, Rosaria's brother) — that is his grandson, named after him. See that page for the 1936 NAA lead.
   - The 1877–1880 witness Salvatore Raiti at three of Sebastiano's children's births may be a maternal-side connection — the Raiti surname is now confirmed as Venera Vecchio's mother's maiden name (Rosaria Raiti, corrected from Raciti per two 1911 acts).
   - Research status: Confirmed — All Fiumefreddo and Calatabiano records exhausted. 8 known children. Five of six surviving children have documented marriages. Alive through at least Nov 1928 (on son Mariano's death act, atto 60). Rosaria died 3 Mar 1916; Sebastiano survived her by 12+ years. Not found on free Morti film — likely died 1929+ (under 100-year embargo at comune).
   - Next step: Await comune reply for Sebastiano's death date or annotazione on birth act.
@@ -1445,7 +1446,7 @@ _33 people, generations -5 to -1._
 - Died: 03/03/1916, place unknown
 - Parents: Salvatore D'Agata; Venera Maccarrone
 - Spouse(s):
-  - Sebastiano Patanè — Marriage Record [Found]: 3 May 1876, Fiumefreddo — atto 5. Pubblicazioni atto 4 (13 Apr 1876). Groom: 26, bracciante. Bride: Rosaria D'Agata (21, industriosa). | Marriage Allegati [Found]: Fascicolo n. 5, 5 documents: banns, poverty certs (×2), birth extracts of both spouses (21 Apr 1876).
+  - Sebastiano Patanè (Sr., b. 1850) — Marriage Record [Found]: 3 May 1876, Fiumefreddo — atto 5. Pubblicazioni atto 4 (13 Apr 1876). Groom: 26, bracciante. Bride: Rosaria D'Agata (21, industriosa). | Marriage Allegati [Found]: Fascicolo n. 5, 5 documents: banns, poverty certs (×2), birth extracts of both spouses (21 Apr 1876).
 - Children: Leonarda Patanè; Venera Patanè (first, died in infancy); Mariano Patanè; Salvatore Patanè; Venera Patanè (second, died in infancy); Giuseppe Patanè; Rosario Patanè; Venera Patanè (third, married Pagano)
 - Occupation / residences: unknown
 - Sources:
@@ -1539,11 +1540,11 @@ _33 people, generations -5 to -1._
 #### Generation -3
 
 ### PATANÈ, Leonarda  — ID: leonarda-patane-fiumefreddo
-- Relationship to Daniele: daughter of great-great-grandfather (trisnonno) Sebastiano Patanè × great-great-grandmother (trisnonna) Rosaria D'Agata, maternal line; sibling of great-grandfather (bisnonno) Rosario Patanè
+- Relationship to Daniele: daughter of great-great-grandfather (trisnonno) Sebastiano Patanè (Sr., b. 1850) × great-great-grandmother (trisnonna) Rosaria D'Agata, maternal line; sibling of great-grandfather (bisnonno) Rosario Patanè
 - Generation: -3
 - Born: 25/05/1877, Fiumefreddo di Sicilia, Province of Catania, Sicily, Italy
 - Died: unknown, place unknown
-- Parents: Sebastiano Patanè; Rosaria D'Agata
+- Parents: Sebastiano Patanè (Sr., b. 1850); Rosaria D'Agata
 - Spouse(s): unknown
 - Children: unknown (none recorded in data)
 - Occupation / residences: unknown
@@ -1557,11 +1558,11 @@ _33 people, generations -5 to -1._
   - Research status: Confirmed — Birth confirmed Fiumefreddo Nati 1877 atto 40. Firstborn, named for paternal grandmother.
 
 ### PATANÈ, Venera (first, died in infancy)  — ID: venera-patane-infant
-- Relationship to Daniele: daughter of great-great-grandfather (trisnonno) Sebastiano Patanè × great-great-grandmother (trisnonna) Rosaria D'Agata, maternal line; sibling of great-grandfather (bisnonno) Rosario Patanè
+- Relationship to Daniele: daughter of great-great-grandfather (trisnonno) Sebastiano Patanè (Sr., b. 1850) × great-great-grandmother (trisnonna) Rosaria D'Agata, maternal line; sibling of great-grandfather (bisnonno) Rosario Patanè
 - Generation: -3
 - Born: 13/03/1879, Fiumefreddo di Sicilia, Province of Catania, Sicily, Italy
 - Died: 13/12/1879, Sezione Feudogrande, Fiumefreddo di Sicilia
-- Parents: Sebastiano Patanè; Rosaria D'Agata
+- Parents: Sebastiano Patanè (Sr., b. 1850); Rosaria D'Agata
 - Spouse(s): unknown
 - Children: unknown (none recorded in data)
 - Occupation / residences: unknown
@@ -1576,11 +1577,11 @@ _33 people, generations -5 to -1._
   - Research status: Confirmed — Birth and death both confirmed in Fiumefreddo records. Name reused twice: Venera II (1885, died age 3) and Venera III (1891, married Pagano).
 
 ### PATANÈ, Mariano  — ID: mariano-patane-jr
-- Relationship to Daniele: son of great-great-grandfather (trisnonno) Sebastiano Patanè × great-great-grandmother (trisnonna) Rosaria D'Agata, maternal line; sibling of great-grandfather (bisnonno) Rosario Patanè
+- Relationship to Daniele: son of great-great-grandfather (trisnonno) Sebastiano Patanè (Sr., b. 1850) × great-great-grandmother (trisnonna) Rosaria D'Agata, maternal line; sibling of great-grandfather (bisnonno) Rosario Patanè
 - Generation: -3
 - Born: 20/09/1880, Fiumefreddo di Sicilia, Province of Catania, Sicily, Italy
 - Died: 21/11/1928, place unknown
-- Parents: Sebastiano Patanè; Rosaria D'Agata
+- Parents: Sebastiano Patanè (Sr., b. 1850); Rosaria D'Agata
 - Spouse(s): unknown
 - Children: unknown (none recorded in data)
 - Occupation / residences: unknown
@@ -1596,11 +1597,11 @@ _33 people, generations -5 to -1._
   - Research status: Confirmed — Birth (atto 62/1880), marriage (atto 2/1905 to Stefana Andolaro), and death (atto 60/1928) all found. Death act confirms father Sebastiano still alive, domiciliato in Fiumefreddo.
 
 ### PATANÈ, Salvatore  — ID: salvatore-patane-fiumefreddo
-- Relationship to Daniele: son of great-great-grandfather (trisnonno) Sebastiano Patanè × great-great-grandmother (trisnonna) Rosaria D'Agata, maternal line; sibling of great-grandfather (bisnonno) Rosario Patanè
+- Relationship to Daniele: son of great-great-grandfather (trisnonno) Sebastiano Patanè (Sr., b. 1850) × great-great-grandmother (trisnonna) Rosaria D'Agata, maternal line; sibling of great-grandfather (bisnonno) Rosario Patanè
 - Generation: -3
 - Born: 12/10/1883, Fiumefreddo di Sicilia, Province of Catania, Sicily, Italy
 - Died: unknown, place unknown
-- Parents: Sebastiano Patanè; Rosaria D'Agata
+- Parents: Sebastiano Patanè (Sr., b. 1850); Rosaria D'Agata
 - Spouse(s): unknown
 - Children: unknown (none recorded in data)
 - Occupation / residences: unknown
@@ -1616,11 +1617,11 @@ _33 people, generations -5 to -1._
   - Research status: Confirmed — Birth confirmed Fiumefreddo Nati 1883. Married 1906 to Rosa Bottaro. Last Fiumefreddo-born child before the Calatabiano move.
 
 ### PATANÈ, Venera (second, died in infancy)  — ID: venera-patane-sibling
-- Relationship to Daniele: daughter of great-great-grandfather (trisnonno) Sebastiano Patanè × great-great-grandmother (trisnonna) Rosaria D'Agata, maternal line; sibling of great-grandfather (bisnonno) Rosario Patanè
+- Relationship to Daniele: daughter of great-great-grandfather (trisnonno) Sebastiano Patanè (Sr., b. 1850) × great-great-grandmother (trisnonna) Rosaria D'Agata, maternal line; sibling of great-grandfather (bisnonno) Rosario Patanè
 - Generation: -3
 - Born: 22/10/1885, Contrada Trifilippi, Calatabiano, Province of Catania, Sicily, Italy
 - Died: 06/03/1889, Calatabiano, Province of Catania, Sicily, Italy
-- Parents: Sebastiano Patanè; Rosaria D'Agata
+- Parents: Sebastiano Patanè (Sr., b. 1850); Rosaria D'Agata
 - Spouse(s): unknown
 - Children: unknown (none recorded in data)
 - Occupation / residences: unknown
@@ -1661,11 +1662,11 @@ _33 people, generations -5 to -1._
   - Next step: Search Acireale records for his birth (~1886).
 
 ### PATANÈ, Giuseppe  — ID: giuseppe-patane-sibling
-- Relationship to Daniele: son of great-great-grandfather (trisnonno) Sebastiano Patanè × great-great-grandmother (trisnonna) Rosaria D'Agata, maternal line; sibling of great-grandfather (bisnonno) Rosario Patanè
+- Relationship to Daniele: son of great-great-grandfather (trisnonno) Sebastiano Patanè (Sr., b. 1850) × great-great-grandmother (trisnonna) Rosaria D'Agata, maternal line; sibling of great-grandfather (bisnonno) Rosario Patanè
 - Generation: -3
 - Born: 04/02/1887, Contrada Trifilippi, Calatabiano, Province of Catania, Sicily, Italy
 - Died: unknown, place unknown
-- Parents: Sebastiano Patanè; Rosaria D'Agata
+- Parents: Sebastiano Patanè (Sr., b. 1850); Rosaria D'Agata
 - Spouse(s):
   - Sebastiana Guglielmino — Marriage Record (Civil) [Found]: Atto 8, 19 Feb 1911, 9:10 AM, Fiumefreddo Matrimoni 1911 Parte I. Bride: Gugliandolo Sebastiana (20, casalinga, daughter of the late Michele & Caterina Mangano). Publications 5 & 12 Feb. Groom's parents and bride's mother consented at banns. Giuseppe signed (literate); bride could not. Witnesses: Rosario Menardello (22, insegnante), Giuseppe Ligresti (47, muratore). | Marriage Record (Church) [Found]: 20 Feb 1911, Fiumefreddo (parish). Groom: Giuseppe Patanè. Bride: Sebastiana Guglielmino. | Marriage Record [Found]: Atto 5, Fiumefreddo Matrimoni 1911 Parte I (~early Feb 1911). Married Giuseppe Patanè (23). Publications 5 & 12 Feb.
 - Children: unknown (none recorded in data)
@@ -1695,7 +1696,7 @@ _33 people, generations -5 to -1._
 - Parents: Vincenzo Vecchio; Rosaria Raiti
 - Spouse(s):
   - Rosario Patanè — Marriage Record (Civil) [Found]: Atto 12, 23 Apr 1911, Fiumefreddo Matrimoni 1911 Parte I. Groom: Rosario Patanè (22, bracciante, born Calatabiano). Bride: Venera Vecchio (23, casalinga, born Fiumefreddo). Parents: Vincenzo Vecchio (47, bracciante) & Rosaria Raiti (casalinga) — bride's parents; Sebastiano Patanè (61, bracciante) & Rosaria D'Agata (casalinga) — groom's parents. Witnesses: Giuseppe Cardone (27, calzolaio), Rosario Pagano (23, bracciante). Officer: Luigi Continella. | Marriage Record (Church) [Found]: 24 Apr 1911, Fiumefreddo. Liber Matrimoniorum N.18. Witnesses: Ascenzio Giuliano & Rosario Pagano. Celebrated by Fr. Eutichio Scarcella. | Marriage Banns (Civil) [Found]: Atto 8, 2 Apr 1911, Fiumefreddo Matrimoni 1911 Parte I. Confirms Rosario born Calatabiano, age 22, bracciante. Bride's mother: Rosaria Raiti. Publications affixed 9 & 16 Apr, completed 19 Apr. | Marriage Record (Civil) [Found]: Atto 12, 23 Apr 1911, Fiumefreddo Matrimoni 1911 Parte I. Married Venera Vecchio (23). Officer: Luigi Continella. Witnesses: Giuseppe Cardone (27, calzolaio), Rosario Pagano (23, bracciante). Groom signed (literate). Bride, second witness, and parents could not write.
-- Children: Rosaria Patanè (married Emmi); Sebastiano Patanè
+- Children: Rosaria Patanè (married Emmi); Sebastiano Patanè (son of Rosario + Venera)
 - Occupation / residences: occupations: Casalinga (housewife); Tailor (sartora) | residences: Sezione Castello, Fiumefreddo di Sicilia
 - Sources:
   - Birth Record — Found — 6 Jan 1888, atto 6, Fiumefreddo Nati 1888 (DGS 7836468). Father: Vincenzo Vecchio (24, bracciante). Mother: Rosaria Raiti (raciti in this act — variant of Raiti). Margin note: marriage 23 Apr 1911.
@@ -1733,10 +1734,10 @@ _33 people, generations -5 to -1._
 - Generation: -3
 - Born: 08/02/1889, Contrada Trifilippi, Calatabiano, Province of Catania, Sicily, Italy
 - Died: Unknown / to be confirmed, place unknown
-- Parents: Sebastiano Patanè; Rosaria D'Agata
+- Parents: Sebastiano Patanè (Sr., b. 1850); Rosaria D'Agata
 - Spouse(s):
   - Venera Vecchio — Marriage Banns (Civil) [Found]: Atto 8, 2 Apr 1911, Fiumefreddo Matrimoni 1911 Parte I. Confirms Rosario born Calatabiano, age 22, bracciante. Bride's mother: Rosaria Raiti. Publications affixed 9 & 16 Apr, completed 19 Apr. | Marriage Record (Civil) [Found]: Atto 12, 23 Apr 1911, Fiumefreddo Matrimoni 1911 Parte I. Married Venera Vecchio (23). Officer: Luigi Continella. Witnesses: Giuseppe Cardone (27, calzolaio), Rosario Pagano (23, bracciante). Groom signed (literate). Bride, second witness, and parents could not write. | Marriage Record (Church) [Found]: 24 Apr 1911, Fiumefreddo. Liber Matrimoniorum N.18. Witnesses: Ascenzio Giuliano & Rosario Pagano. Celebrated by Fr. Eutichio Scarcella. | Marriage Record (Civil) [Found]: Atto 12, 23 Apr 1911, Fiumefreddo Matrimoni 1911 Parte I. Groom: Rosario Patanè (22, bracciante, born Calatabiano). Bride: Venera Vecchio (23, casalinga, born Fiumefreddo). Parents: Vincenzo Vecchio (47, bracciante) & Rosaria Raiti (casalinga) — bride's parents; Sebastiano Patanè (61, bracciante) & Rosaria D'Agata (casalinga) — groom's parents. Witnesses: Giuseppe Cardone (27, calzolaio), Rosario Pagano (23, bracciante). Officer: Luigi Continella.
-- Children: Rosaria Patanè (married Emmi); Sebastiano Patanè
+- Children: Rosaria Patanè (married Emmi); Sebastiano Patanè (son of Rosario + Venera)
 - Occupation / residences: occupations: Castaldo (farm manager); Bracciante (day labourer) | residences: Contrada Trappitelli, Calatabiano; Sezione Castello, Fiumefreddo di Sicilia
 - Sources:
   - Birth Record — Found — 8 Feb 1889, Calatabiano — atto n. 28, Antenati. Born at 4:15 AM in Contrada Trifilippi. Father: Sebastiano Patanè (39, castaldo). Mother: Rosaria D'Agata.
@@ -1795,11 +1796,11 @@ _33 people, generations -5 to -1._
   - Next step: Search Fiumefreddo records for her birth.
 
 ### PATANÈ, Venera (third, married Pagano)  — ID: venera-patane-pagano
-- Relationship to Daniele: daughter of great-great-grandfather (trisnonno) Sebastiano Patanè × great-great-grandmother (trisnonna) Rosaria D'Agata, maternal line; sibling of great-grandfather (bisnonno) Rosario Patanè
+- Relationship to Daniele: daughter of great-great-grandfather (trisnonno) Sebastiano Patanè (Sr., b. 1850) × great-great-grandmother (trisnonna) Rosaria D'Agata, maternal line; sibling of great-grandfather (bisnonno) Rosario Patanè
 - Generation: -3
 - Born: 14/02/1891, Calatabiano, Province of Catania, Sicily, Italy
 - Died: unknown, place unknown
-- Parents: Sebastiano Patanè; Rosaria D'Agata
+- Parents: Sebastiano Patanè (Sr., b. 1850); Rosaria D'Agata
 - Spouse(s):
   - Orazio Pagano — Marriage Banns (Civil) [Found]: Atto 21, Sep 1911, Fiumefreddo Matrimoni 1911 Parte I. Publications 24 Sep & 1 Oct, completed 4 Oct. | Marriage Record (Civil) [Found]: Atto 26, 8 Oct 1911, Fiumefreddo Matrimoni 1911 Parte I. Celebrated 6:20 PM at Casa Comunale, Fiumefreddo, before Luigi Continella. Groom: Pagano Orazio (25, bracciante, born Acireale, son of Santo & fu Rosaria Leonardi). Bride: Patanè Venera (20, casalinga, born Calatabiano). Bride's father Sebastiano (61) present, consenting. Witnesses: Angelo Calì (26, bracciante), Giuseppe Grioli (23, industrioso). Neither spouse could sign. | Marriage Banns (Civil) [Found]: Atto 21, Sep 1911, Fiumefreddo Matrimoni 1911 Parte I. Groom born Acireale. Publications 24 Sep & 1 Oct, completed 4 Oct.
 - Children: unknown (none recorded in data)
@@ -1931,7 +1932,7 @@ _33 people, generations -5 to -1._
   - Research status: In Progress — Maiden name unknown. "Ragonesi" was removed as conjectural, revived only as an unverified Find a Grave memorial-title lead (28-vs-30 Oct 1980 death date also parked).
 - Burial: New Ingham Cemetery, Ingham, Queensland — Roman Catholic Sect: 31, Plot: 13. — https://www.findagrave.com/memorial/202990785/maria-patane
 
-### PATANÈ, Sebastiano  — ID: sebastiano-patane
+### PATANÈ, Sebastiano (son of Rosario + Venera)  — ID: sebastiano-patane
 - Relationship to Daniele: son of great-grandfather (bisnonno) Rosario Patanè × great-grandmother (bisnonna) Venera Vecchio, maternal line; sibling of grandmother (nonna) Rosaria Patanè (married Emmi)
 - Generation: -2
 - Born: Unknown / to be confirmed, place unknown
@@ -1943,11 +1944,11 @@ _33 people, generations -5 to -1._
 - Sources:
   - Birth Record — Not Found — No records found in Fiumefreddo — likely born c. 1920s-1930s
   - Death Record — Not Found — No records found
-  - NAA File (A446 1967/39646) — Searching — Requested 28 Jun 2026 — due 2 Nov 2026. Includes a Sebastiano Patanè b. 18 Feb 1936
+  - NAA File (A446 1967/39646) — Searching — Requested 28 Jun 2026 — 90-day deadline PASSED 02/11/2026; NAA still processing. Includes a Sebastiano Patanè b. 18 Feb 1936 — candidate match for this person.
 - Notes:
   - Brother of Rosaria Patanè.
   - Trained his sister Rosaria in tailoring.
-  - Named after his paternal grandfather Sebastiano Patanè (Sr.).
+  - Named after his paternal grandfather Sebastiano Patanè (Sr.) — a different person (grandfather, b. 1850); do not merge.
   - NAA file A446, 1967/39646 (Item ID 7775953) includes a Sebastiano Patanè b. 18 Feb 1936 — could be this person or another Sebastiano. Access application submitted.
   - Per Connie Emmi (28 Jun 2026): his mother Venera Vecchio had a nickname "Ni Ni Na" (Nenina?).
   - Research status: Outstanding — Relationship and occupation confirmed. Birth/death dates unknown.

@@ -1,0 +1,565 @@
+{
+  "stage": "A",
+  "when": "2026-11-12T04:46:00.283Z",
+  "results": [
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "structured",
+      "imageMode": "full",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1930",
+      "sample": 1,
+      "ok": true,
+      "fieldScore": 0.7,
+      "criticalScore": 0.6666666666666666,
+      "dice": 0.6394019349164468,
+      "chars": 1678,
+      "missed": [
+        "eta",
+        "professione",
+        "madre"
+      ],
+      "text": "Here's the transcription and description of the civil death register page:\n\n**STEP 1: Page Layout**\nThis page contains one civil death act. The act is contained within the left margin of the page, with the right margin containing only the act number and the name of the deceased.\n\n**STEP 2: List of Acts**\n- Atto 84: Emmi Egidio\n\n**STEP 3: Transcription of Act 84**\n\n- **Atto n.:** 84\n- **Anno:** L'anno millenovecento trenta tre\n- **Data:** , addì ventitre di ottobre\n- **Ora:** a ore undici e minuti dieci, nella Casa Comunale.\n- **Ufficiale:** Avanti a me Emmi dottor Calogero Segretario delegato dal Commissario Prefettizio atto di stato civile millenovecento trenta tre Ufficiale dello Stato Civile del Comune di Linguaglossa sono comparsi\n- **Denunzianti:** Gangemi Giovanni, di anni trentotto, * falegname domiciliato in Linguaglossa, e Alfano Giovanni di anni cinquantadue, * guardia domiciliato in Linguaglossa, quali mi han dichiarato che a ore ventidue e minuti dieci nella casa posta in Via Sciotto al numero è morto\n- **Deceduto:** Emmi Egidio, di anni quaranta, * commerciante residente in Linguaglossa nato in Linguaglossa\n- **Padre:** , da fu Antonino\n- **Madre:** e da fu Marti Rosaria\n- **Coniuge:** * Marito di Gioi Concetta\n- **Testimoni:** A quest'atto sono stati presenti quali testimoni Ragonese Egidio di anni quarantuno, * becchino, e Catalano Antonino di anni quarantasei, * becchino ambi residenti in questo Comune. Letto il presente atto a tutti gli intervenuti si è da me e dai denunzianti sottoscritto avendo dichiarato i testimoni essere analfabeti.\n- **Annotazioni:** Gangemi Giovanni Ragonese Egidio Alfano Giovanni Catalano Antonino Emmi Egidio"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "structured",
+      "imageMode": "full",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1930",
+      "sample": 2,
+      "ok": true,
+      "fieldScore": 0.6,
+      "criticalScore": 0.5,
+      "dice": 0.6535008976660682,
+      "chars": 1676,
+      "missed": [
+        "eta",
+        "professione",
+        "madre",
+        "coniuge"
+      ],
+      "text": "Here's the transcription and description of the civil death register page:\n\n**STEP 1: Page Layout**\nThis page contains one civil death act. The act is contained within the main body of the page, with a right margin for additional notes or a second act, which is blank in this instance.\n\n**STEP 2: List of Acts**\n- Atto 84: Emmi Egidio\n\n**STEP 3: Transcription of Act 84**\n\n- **Atto n.:** 84\n- **Anno:** L'anno millenovecento trenta\n- **Data:** , addì ventitre di ottobre\n- **Ora:** a ore undici e minuti dieci, nella Casa Comunale.\n- **Ufficiale:** Avanti a me Emmi dottor Calogero Segretario delegato dal Commissario Prefettizio atto di stato civile millenovecento trenta Ufficiale dello Stato Civile del Comune di Linguaglossa\n- **Denunzianti:** sono comparsi Gangemi Giovanni, di anni trentotto, falegname domiciliato in Linguaglossa, e Stefano Giovanni di anni cinquantadue, guardia domiciliato in Linguaglossa, quali mi han dichiarato che a ore ventidue e minuti di ieri nella casa posta in Via Sciotto al numero è morto Emmi Egidio\n- **Deceduto:**\n    - **nome:** Emmi Egidio\n    - **età:** di anni quaranta\n    - **professione:** manovale\n    - **residenza:** residente in Linguaglossa\n    - **nato:** nato in Linguaglossa\n- **Padre:** da fu Antonino\n- **Madre:** e da fu Marti Rosaria\n- **Coniuge:** (assente)\n- **Testimoni:** A quest'atto sono stati presenti quali testimoni Ragonese Egidio di anni quarantuno, becchino, e Catalano Antonino di anni quarantasei, becchino ambi residenti in questo Comune. Letto il presente atto a tutti gli intervenuti e da me e dai denunzianti sottoscritto avendo dichiarato i testimoni essere analfabeti.\n- **Annotazioni:** (assente)"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "dyn",
+        "budget": -1
+      },
+      "promptKey": "structured",
+      "imageMode": "full",
+      "thinkingLabel": "dyn",
+      "budget": -1,
+      "caseKey": "1930",
+      "sample": 1,
+      "ok": true,
+      "fieldScore": 0.5,
+      "criticalScore": 0.5,
+      "dice": 0.6357673808482729,
+      "chars": 1691,
+      "missed": [
+        "anno",
+        "ora",
+        "professione",
+        "madre",
+        "coniuge"
+      ],
+      "text": "Here is the transcription of the image:\n\n**STEP 1 — Describe the page layout in 2 lines**\nThe page contains one complete act. The main text is on the left side, with a right margin containing the act number and the deceased's name.\n\n**STEP 2 — List EVERY act**\n- Atto 84: Emmi Giuseppa\n\n**STEP 3 — For EACH act transcribe line by line with labels**\n\n**Atto n.:** 84\n**Anno:** L'anno millenovecento settanta otto\n**Data:** , addì ventitre di ottobre\n**Ora:** a ore undici e minuti dieci , nella Casa Comunale.\n**Ufficiale:** Avanti a me Emmi dottor Antonino Segretario delegato dal Commissario Prefettizio con atto di ottore millenovecento settanta otto Ufficiale dello Stato Civile del Comune di Linguaglossa sono comparsi\n**Denunzianti:** Gangeri Giovanni , di anni trentotto , falegname domiciliato in Linguaglossa , e Pagano Giovanni , di anni cinquantadue , muratore domiciliato in Linguaglossa , quali mi han dichiarato che a ore ventitre e minuti dieci di ieri nella casa posta in Via Sciotto al numero è morto Emmi Giuseppa\n**Deceduto name:** Emmi Giuseppa\n**Deceduto eta:** di anni sessanta\n**Deceduto professione:** casalinga\n**Deceduto residenza:** residente in Linguaglossa\n**Deceduto nato:** nata in Linguaglossa\n**Padre:** da fu Emmi Antonino\n**Madre:** e da fu Marti Rosaria\n**Coniuge:** *** Marito di Gioi Colletta\n**Testimoni:** A quest'atto sono stati presenti quali testimoni Ragonese Gridio di anni cinquantuno , becchino , e Catalano Antonino di anni quarantasei , becchino ambi residenti in questo Comune. Letto il presente atto a tutti gli intervenuti si è da me e dai denunzianti sottoscritto avendo dichiarato i testimoni essere analfabeti.\n**Annotazioni:** (assente)"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "dyn",
+        "budget": -1
+      },
+      "promptKey": "structured",
+      "imageMode": "full",
+      "thinkingLabel": "dyn",
+      "budget": -1,
+      "caseKey": "1930",
+      "sample": 2,
+      "ok": true,
+      "fieldScore": 0.3,
+      "criticalScore": 0.3333333333333333,
+      "dice": 0.7265836491608013,
+      "chars": 1315,
+      "missed": [
+        "anno",
+        "ora",
+        "eta",
+        "professione",
+        "madre",
+        "coniuge",
+        "luogo"
+      ],
+      "text": "Here is the transcription of the civil death register page:\n\n**STEP 1 — Describe the page layout in 2 lines.**\nThis page contains a single civil death act. The main body of the act is on the left, with the act number and a summary name in the right margin.\n\n**STEP 2 — List EVERY act.**\n- Atto 84: Omm' Giuseppina\n\n**STEP 3 — For EACH act transcribe line by line with labels.**\n\n**Atto 84**\n- **Anno**: L'anno millenovecento settanta tre\n- **Data**: addì ventitre di ottobre\n- **Ora**: a ore undici e minuti dieci\n- **Ufficiale**: Avanti a me Omm' dottor Vitale Segretario delegato dal Commissario Prefettizio, ufficiale dello stato civile del Comune di Linguaglossa\n- **Denunzianti**:\n    - Gangemi Giovanni, di anni trentotto, falegname domiciliato in Linguaglossa\n    - Stefano Giovanni, di anni cinquantadue, giardiniere domiciliato in Linguaglossa\n- **Deceduto**:\n    - **name**: Omm' Giuseppina\n    - **eta**: di anni quaranta\n    - **professione**: casalinga\n    - **residenza**: residente in Linguaglossa\n    - **nato**: nata in Linguaglossa\n- **Padre**: da fu Antonino\n- **Madre**: e da Marti Rosaria\n- **Coniuge**: Marito di Gioi Colletta\n- **Testimoni**:\n    - Ragonese Gioia, di anni quarantuno, becchino\n    - Catarro Antonino, di anni quarantasei, becchino\n- **Annotazioni**: Numero 84 Omm' Giuseppina"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "1k",
+        "budget": 1024
+      },
+      "promptKey": "structured",
+      "imageMode": "full",
+      "thinkingLabel": "1k",
+      "budget": 1024,
+      "caseKey": "1930",
+      "sample": 1,
+      "ok": true,
+      "fieldScore": 0.4,
+      "criticalScore": 0.3333333333333333,
+      "dice": 0.6418109187749668,
+      "chars": 1623,
+      "missed": [
+        "anno",
+        "ora",
+        "eta",
+        "professione",
+        "madre",
+        "coniuge"
+      ],
+      "text": "Here is the transcription of the civil death register page:\n\n**STEP 1 — Describe the page layout in 2 lines:**\nThis page contains a single civil death act on the left side. The right margin includes the act number and the deceased's name, serving as an index entry for the main act.\n\n**STEP 2 — List EVERY act:**\n- Atto 84: Emmi Egidio\n\n**STEP 3 — For EACH act transcribe line by line:**\n\n**Atto 84**\n- Anno: L'anno millenovecento settanta otto\n- Data: , addì ventitre di ottobre\n- Ora: a ore undici e minuti dieci\n- Ufficiale: Avanti a me Emmi dottor Sebastiano Segretario delegato dal Commissario Prefettizio atto di Ufficiale dello Stato Civile del Comune di Linguaglossa\n- Denunzianti: Gangemi Giovanni di anni trentotto, falegname domiciliato in Linguaglossa, e Alfano Giovanni di anni cinquantadue, guardia municipale domiciliato in Linguaglossa, quali mi han dichiarato che a ore ventitre e minuti di ieri nella casa posta in Via Sciotto al numero (assente) è morto\n- Deceduto (name): Emmi Egidio\n- Deceduto (eta): di anni quaranta\n- Deceduto (professione): manovale\n- Deceduto (residenza): residente in Linguaglossa\n- Deceduto (nato): nato in Linguaglossa\n- Padre: da fu Antonino\n- Madre: e da fu Marti Rosaria\n- Coniuge: (assente)\n- Testimoni: A quest'atto sono stati presenti quali testimoni Ragonese Egidio di anni sessantuno, becchino, e Catarro Antonino di anni quarantasei, becchino ambi residenti in questo Comune.\n- Annotazioni: Letto il presente atto a tutti gli intervenuti e da me e dai denunzianti sottoscritto avendo dichiarato i testimoni essere analfabeti. Gangemi Giovanni D. Ragonese Giovanni Melle"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "1k",
+        "budget": 1024
+      },
+      "promptKey": "structured",
+      "imageMode": "full",
+      "thinkingLabel": "1k",
+      "budget": 1024,
+      "caseKey": "1930",
+      "sample": 2,
+      "ok": true,
+      "fieldScore": 0.5,
+      "criticalScore": 0.5,
+      "dice": 0.6976062530532486,
+      "chars": 1546,
+      "missed": [
+        "anno",
+        "ora",
+        "eta",
+        "professione",
+        "madre"
+      ],
+      "text": "Here is the transcription of the page:\n\n**STEP 1 — Describe the page layout:**\nThis page contains a single civil death act. The main act is on the left side of the page, with a summary entry for the act number and deceased's name on the right margin.\n\n**STEP 2 — List EVERY act:**\n- Atto 84: Anni Grido\n\n**STEP 3 — For EACH act transcribe line by line:**\n\n**Atto 84**\n- **Anno**: millenovecento settanta otto\n- **Data**: addì ventitre di ottobre\n- **Ora**: a ore undici e minuti dieci\n- **Ufficiale**: Emmi dottor Sebastiano Segretario delegato dal Commissario Prefettizio\n- **Denunzianti**:\n    - Gangemi Giovanni, di anni trentotto, falegname, domiciliato in Linguaglossa\n    - Alfano Giovanni, di anni cinquantadue, guardia, domiciliato in Linguaglossa\n- **Deceduto**:\n    - **Nome**: Anni Grido\n    - **Eta**: di anni novanta\n    - **Professione**: (assente)\n    - **Residenza**: residente in Linguaglossa\n    - **Nato**: nato in Linguaglossa\n- **Padre**: fu Antonino\n- **Madre**: fu Marti Rosaria\n- **Coniuge**: fu coniugato con Calinga Concetta\n- **Testimoni**:\n    - Ragonese Gridio, di anni sessantuno, becchino, residente in questo Comune\n    - Catarinotto Antonino, di anni quarantasei, becchino, residente in questo Comune\n- **Annotazioni**:\n    - han dichiarato che a ore ventitre e minuti di ieri nella casa posta in Via Sciotto al numero è morto Anni Grido\n    - gli intervenuti e da me e dai denunzianti sottoscritti avendo dichiarato i testimoni essere analfabeti\n    - Gangemi Giovanni\n    - Alfano Giovanni\n    - Emmi Sebastiano"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "8k",
+        "budget": 8192
+      },
+      "promptKey": "structured",
+      "imageMode": "full",
+      "thinkingLabel": "8k",
+      "budget": 8192,
+      "caseKey": "1930",
+      "sample": 1,
+      "ok": true,
+      "fieldScore": 0.2,
+      "criticalScore": 0.16666666666666666,
+      "dice": 0.5482315112540193,
+      "chars": 573,
+      "missed": [
+        "anno",
+        "ora",
+        "eta",
+        "professione",
+        "padre",
+        "madre",
+        "coniuge",
+        "luogo"
+      ],
+      "text": "Here is the transcription of the civil death register page:\n\n**STEP 1 — Describe the page layout:**\nThe page contains a single act. The main details of the act are on the left page, while the right page provides the act number and the deceased's name as a summary entry.\n\n**STEP 2 — List EVERY act:**\n- Atto 84: Emmi Egidio\n\n**STEP 3 — For EACH act transcribe line by line:**\n\n**Atto 84:**\n- **Anno**: millenovecento settanta tre\n- **Data**: ventitre ottobre\n- **Ora**: undici e minuti dieci\n- **Ufficiale**: Emmi dottor Baldassare, Segretario delegato dal Commissario Pref"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "8k",
+        "budget": 8192
+      },
+      "promptKey": "structured",
+      "imageMode": "full",
+      "thinkingLabel": "8k",
+      "budget": 8192,
+      "caseKey": "1930",
+      "sample": 2,
+      "ok": true,
+      "fieldScore": 0.2,
+      "criticalScore": 0.16666666666666666,
+      "dice": 0.56,
+      "chars": 558,
+      "missed": [
+        "anno",
+        "ora",
+        "eta",
+        "professione",
+        "padre",
+        "madre",
+        "coniuge",
+        "luogo"
+      ],
+      "text": "Here is the transcription of the image:\n\n**STEP 1 — Describe the page layout in 2 lines**\nThis page contains one civil death act. The main content of the act is on the left page, while the act number and the deceased's name are noted in the right margin.\n\n**STEP 2 — List EVERY act**\n- Atto 84: Emmi Gridio\n\n**STEP 3 — For EACH act transcribe line by line with labels**\n\n**Atto 84**\n- Anno: millenovecento settanta otto\n- Data: ventitre di ottobre\n- Ora: undici e minuti dieci\n- Ufficiale: Emmi dottor Calogero Segretario delegato dal Commissario Prefettizio"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "24k",
+        "budget": 24576
+      },
+      "promptKey": "structured",
+      "imageMode": "full",
+      "thinkingLabel": "24k",
+      "budget": 24576,
+      "caseKey": "1930",
+      "sample": 1,
+      "ok": true,
+      "fieldScore": 0.2,
+      "criticalScore": 0.16666666666666666,
+      "dice": 0.5609756097560976,
+      "chars": 558,
+      "missed": [
+        "anno",
+        "ora",
+        "eta",
+        "professione",
+        "padre",
+        "madre",
+        "coniuge",
+        "luogo"
+      ],
+      "text": "Here is the transcription of the image:\n\n**STEP 1 — Describe the page layout:**\nThe page displays one main civil death act on the left side. The right side serves as a margin, containing an index entry with the act number and the deceased's name.\n\n**STEP 2 — List EVERY act:**\n- Atto 84: Emmi Egidio\n\n**STEP 3 — For EACH act transcribe line by line:**\n\n**Atto 84:**\n- **Anno:** L'anno millenovecento settanta otto\n- **Data:** addì ventitre di ottobre\n- **Ora:** a ore undici e minuti dieci\n- **Ufficiale:** Avanti a me Emmi dottor Sebastiano Segretario deleg"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "24k",
+        "budget": 24576
+      },
+      "promptKey": "structured",
+      "imageMode": "full",
+      "thinkingLabel": "24k",
+      "budget": 24576,
+      "caseKey": "1930",
+      "sample": 2,
+      "ok": true,
+      "fieldScore": 0.2,
+      "criticalScore": 0.16666666666666666,
+      "dice": 0.5636363636363636,
+      "chars": 547,
+      "missed": [
+        "anno",
+        "ora",
+        "eta",
+        "professione",
+        "padre",
+        "madre",
+        "coniuge",
+        "luogo"
+      ],
+      "text": "Here is the transcription of the civil death register page:\n\n---\n\n**STEP 1 — Describe the page layout**\nThe page contains one civil death act on the left side, with a right margin providing a summary header for the act.\n\n**STEP 2 — List EVERY act**\n- Atto 84: Emmi Egidio\n\n**STEP 3 — For EACH act transcribe line by line**\n\n**Atto 84:**\n*   **Anno:** L'anno millenovecento settanta otto\n*   **Data:** addì ventitre di ottobre\n*   **Ora:** a ore undici e minuti dieci\n*   **Ufficiale:** Avanti a me Emmi dottor Sebastiano Segretario delegato dell'U"
+    },
+    {
+      "model": "gemini-2.5-flash-lite",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "structured",
+      "imageMode": "full",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1930",
+      "sample": 1,
+      "ok": true,
+      "fieldScore": 0.4,
+      "criticalScore": 0.5,
+      "dice": 0.7256965944272445,
+      "chars": 927,
+      "missed": [
+        "ora",
+        "eta",
+        "professione",
+        "padre",
+        "madre",
+        "luogo"
+      ],
+      "text": "STEP 1\nThe page contains one act. The left margin is wide and contains the details of the act, while the right margin is narrow and contains annotations.\n\nSTEP 2\n- Atto 1: Ragonese Gioia\n\nSTEP 3\nAtto 1:\nAnno: L'anno millenovecento trenta tre\nData: ventitre di Ottobre\nOra: a ore undici e minuti dien\nUfficiale: Uffiziale dello Stato Civile del Comune di Linguaglossa sono comparsi\nDenunzianti:\nDeceduto:\nname: Ragonese Gioia\neta: di anni trentotto\nprofessione:\nresidenza: domiciliato in Linguaglossa\nnato:\nPadre:\nMadre:\nConiuge: Marito di Gioia Concetta\nTestimoni:\ndi anni quarantotto, * berchire\ndi anni quarantotto, * berchire\ngli intervenuti ne è da me e da\nrator testimoni essere\nGaugeni Gioianta\nR. Ragano Gioia\nMille\nAnnotazioni:\nNumero 84\n* S'indicherà la professione o la condizione.\n** Si scriverà: anni, mesi, giorni o ore a seconda della età del defunto.\n*** Se vedovo o marito, se vedova o moglie, ovvero se celibe."
+    },
+    {
+      "model": "gemini-2.5-flash-lite",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "structured",
+      "imageMode": "full",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1930",
+      "sample": 2,
+      "ok": true,
+      "fieldScore": 0.4,
+      "criticalScore": 0.3333333333333333,
+      "dice": 0.682664054848188,
+      "chars": 1387,
+      "missed": [
+        "atto",
+        "ora",
+        "eta",
+        "professione",
+        "padre",
+        "madre"
+      ],
+      "text": "STEP 1\nThe page contains one act. The left margin is a single vertical line, and the right margin is a double vertical line.\n\nSTEP 2\n- Atto 1: Ragonese Gioia\n\nSTEP 3\nAtto 1:\nAnno: L'anno millenovecento trenta\nData: ventitre di Ottobre\nOra: a ore undici e minuti dien\nUfficiale: Uffiziale dello Stato Civile del Comune di Linguaglossa sono comparsi\nDenunzianti:\nDeceduto:\nnome: Ragonese Gioia\neta: di anni trentotto\nprofessione:\nresidenza: in Linguaglossa\nnato:\nPadre:\nMadre:\nConiuge: Marito di Gioia Concetta\nTestimoni:\n- Ragonese Gioia\n- Catalano Antonio\ndi anni quarantasei, * vecchierini, e Catalano Antonio di anni quarantasei, * vecchierini, ambi residenti in questo Comune. Letto il presente atto a tutti gli intervenuti e dame dai congiunti, sottoscritti, avendo dichiarato\nAnnotazioni:\n- Nella Casa Comunale.\n- Avanti a me Imm. Dottor. Segretario delegato dal Commissario.\n- miciliato in Linguaglossa, e piano Giovanni\n- di anni cinquantadue, * zia\n- domiciliate in Linguaglossa, quali mi han dichiarato che a ore ventitré e minuti di ieri nella casa posta in Via Sciotto al numero è morta Giovanni F.\n- di anni quaranta, residente in Linguaglossa nato in Linguaglossa, da Giovanni\n- * Bartiante domiciliato in Via Linguaglossa, e da Barti Rosaria\n- * casaalinga domiciliata in Vita Linguaglossa\n- vator testimoni essere analfabeta\n- Gangemi Giovanni\n- D. Ragano Giovanni\n- Mille"
+    },
+    {
+      "model": "gemini-2.5-flash-lite",
+      "thinking": {
+        "label": "dyn",
+        "budget": -1
+      },
+      "promptKey": "structured",
+      "imageMode": "full",
+      "thinkingLabel": "dyn",
+      "budget": -1,
+      "caseKey": "1930",
+      "sample": 1,
+      "ok": true,
+      "fieldScore": 0.1,
+      "criticalScore": 0.16666666666666666,
+      "dice": 0.4878048780487805,
+      "chars": 548,
+      "missed": [
+        "anno",
+        "giorno",
+        "ora",
+        "eta",
+        "professione",
+        "padre",
+        "madre",
+        "coniuge",
+        "luogo"
+      ],
+      "text": "**STEP 1 — Describe the page layout in 2 lines (how many acts, where the margins are).**\nThe page has a main column for acts on the left and a narrower margin on the right with notes. There is one complete act visible on this page.\n\n**STEP 2 — List EVERY act as `- Atto <n>: <deceased name>`. Never guess a number you cannot see.**\n- Atto 84: Ragonese Gioia\n\n**STEP 3 — For EACH act transcribe line by line with labels Atto n., Anno, Data, Ora, Ufficiale, Denunzianti, Deceduto (name, eta, professione, residenza, nato), Padre, Madre, Coniuge, Test"
+    },
+    {
+      "model": "gemini-2.5-flash-lite",
+      "thinking": {
+        "label": "dyn",
+        "budget": -1
+      },
+      "promptKey": "structured",
+      "imageMode": "full",
+      "thinkingLabel": "dyn",
+      "budget": -1,
+      "caseKey": "1930",
+      "sample": 2,
+      "ok": true,
+      "fieldScore": 0,
+      "criticalScore": 0,
+      "dice": 0.5003971405877681,
+      "chars": 565,
+      "missed": [
+        "atto",
+        "anno",
+        "giorno",
+        "ora",
+        "eta",
+        "professione",
+        "padre",
+        "madre",
+        "coniuge",
+        "luogo"
+      ],
+      "text": "STEP 1: Describe the page layout in 2 lines (how many acts, where the margins are).\nThe page is divided vertically into two columns. The left column contains the main act details, and the right column has a header and notes. There is one main act on this page.\n\nSTEP 2: List EVERY act as `- Atto <n>: <deceased name>`. Never guess a number you cannot see.\n- Atto 1: Ragonese Giovanni\n\nSTEP 3: For EACH act transcribe line by line with labels Atto n., Anno, Data, Ora, Ufficiale, Denunzianti, Deceduto (name, eta, professione, residenza, nato), Padre, Madre, Coniuge"
+    },
+    {
+      "model": "gemini-2.5-flash-lite",
+      "thinking": {
+        "label": "1k",
+        "budget": 1024
+      },
+      "promptKey": "structured",
+      "imageMode": "full",
+      "thinkingLabel": "1k",
+      "budget": 1024,
+      "caseKey": "1930",
+      "sample": 1,
+      "ok": true,
+      "fieldScore": 0.3,
+      "criticalScore": 0.3333333333333333,
+      "dice": 0.6663168940188877,
+      "chars": 1454,
+      "missed": [
+        "anno",
+        "ora",
+        "eta",
+        "professione",
+        "padre",
+        "madre",
+        "luogo"
+      ],
+      "text": "**STEP 1 — Page Layout**\nThe page is divided by a vertical line into two columns. The left column contains the civil acts, and the right column has a registration number and notes. There is one main act described on this page.\n\n**STEP 2 — List Acts**\n- Atto 1: Ragonese Gioia\n\n**STEP 3 — Transcribe Acts**\n\n- Atto 1:\n    - Anno: millenovecento settanta [?]\n    - Data: ventitre di Ottobre\n    - Ora: undici e minuti dien [?]\n    - Ufficiale: Imm. Dottor. Repettigiovanni, Segretario delegato dal Commissario.\n    - Denunzianti: (assente)\n    - Deceduto:\n        - name: Ragonese Gioia\n        - eta: trentotto\n        - professione: (assente)\n        - residenza: Linguaglossa\n        - nato: Linguaglossa\n    - Padre: (assente)\n    - Madre: (assente)\n    - Coniuge: Marito di Gioia Concetta\n    - Testimoni:\n        - di anni: quarantotto, * vecchire\n        - di anni: quarantasei, * vecchire\n        - nome: Ragonese Gioia, e Catarrino Antonio\n        - residenza: entrambi residenti in questo Comune.\n    - Annotazioni: Letto il presente atto a tutti gli intervenuti e dame dai congiunti sottoscritti avendo dichiarato di voler testimoniare essere vero.\n        - Firma: Gangeri Giovanni, D. Ragonese Giovanni, [?] Mille\n\n**Notes on the right side:**\n- Numero 84\n- * S'indicherà la professione o la condizione.\n- ** Si scriverà: anni, mesi, giorni o ore a seconda della età del defunto.\n- *** Se vedovo o marito, se vedova o moglie, ovvero se celibe."
+    },
+    {
+      "model": "gemini-2.5-flash-lite",
+      "thinking": {
+        "label": "1k",
+        "budget": 1024
+      },
+      "promptKey": "structured",
+      "imageMode": "full",
+      "thinkingLabel": "1k",
+      "budget": 1024,
+      "caseKey": "1930",
+      "sample": 2,
+      "ok": true,
+      "fieldScore": 0.3,
+      "criticalScore": 0.3333333333333333,
+      "dice": 0.6964102564102564,
+      "chars": 1480,
+      "missed": [
+        "anno",
+        "ora",
+        "eta",
+        "professione",
+        "padre",
+        "madre",
+        "luogo"
+      ],
+      "text": "**STEP 1 — Page Layout**\nThe page is divided into two main vertical columns. The left column details the civil act, and the right column contains a registration number and notes. There is one primary act detailed on the left.\n\n**STEP 2 — List Acts**\n- Atto 1: Gaietta\n\n**STEP 3 — Transcribe Act 1**\n\n*   **Atto n.**: 84\n*   **Anno**: millenovecento settanta\n*   **Data**: ventitre di ottobre\n*   **Ora**: undici e minuti dien\n*   **Ufficiale**: Avanti a me Imm. Dottor. Segretario delegato dal Commissario Emmi Epifio\n*   **Denunzianti**: Uffiziale dello Stato Civile del Comune di Linguaglossa sono comparsi:\n    *   Gangemi Giovanni, di anni trentotto, e Alfano Giovanni,\n    *   miciliato in Linguaglossa, e Ripano Giovanni,\n*   **Deceduto**:\n    *   name: Gaietta\n    *   eta: di anni quarantatre, * ziarra\n    *   professione: (assente)\n    *   residenza: domiciliato in Linguaglossa, quali mi\n    *   nato: han dichiarato che a ore ventitré\n*   **Padre**: (assente)\n*   **Madre**: (assente)\n*   **Coniuge**: *** Marito di Gioi Concetta\n*   **Testimoni**: A quest'atto sono stati presenti quali testimoni Ragone Gidio\n    *   di anni quarantuno, * Bucchino, e Catarro Antonio, di anni quarantasei, * Bucchino, ambi residenti in questo Comune. Letto il presente atto a tutti\n*   **Annotazioni**: gli intervenuti e da me e dai denunzianti sottoscritto, avendo dichiarato\n    *   rator i testimoni essere quali fabeti.\n    *   Gangemi Giovanni, D. Ragone Giovanni,\n    *   Mille"
+    },
+    {
+      "model": "gemini-2.5-flash-lite",
+      "thinking": {
+        "label": "8k",
+        "budget": 8192
+      },
+      "promptKey": "structured",
+      "imageMode": "full",
+      "thinkingLabel": "8k",
+      "budget": 8192,
+      "caseKey": "1930",
+      "sample": 1,
+      "ok": true,
+      "fieldScore": 0,
+      "criticalScore": 0,
+      "dice": 0.50625,
+      "chars": 596,
+      "missed": [
+        "atto",
+        "anno",
+        "giorno",
+        "ora",
+        "eta",
+        "professione",
+        "padre",
+        "madre",
+        "coniuge",
+        "luogo"
+      ],
+      "text": "**STEP 1 — Describe the page layout in 2 lines (how many acts, where the margins are).**\nThe page is divided into two main columns, with the left column containing the act details and the right column containing the act number and annotations. There is one main act detailed on this page.\n\n**STEP 2 — List EVERY act as - Atto <n>: <deceased name>. Never guess a number you cannot see.**\n- Atto 1: Ragonese Gioachino\n\n**STEP 3 — For EACH act transcribe line by line with labels Atto n., Anno, Data, Ora, Ufficiale, Denunzianti, Deceduto (name, eta, professione, residenza, nato), Padre, Madre, Con"
+    },
+    {
+      "model": "gemini-2.5-flash-lite",
+      "thinking": {
+        "label": "8k",
+        "budget": 8192
+      },
+      "promptKey": "structured",
+      "imageMode": "full",
+      "thinkingLabel": "8k",
+      "budget": 8192,
+      "caseKey": "1930",
+      "sample": 2,
+      "ok": true,
+      "fieldScore": 0.3,
+      "criticalScore": 0.3333333333333333,
+      "dice": 0.4886731391585761,
+      "chars": 564,
+      "missed": [
+        "ora",
+        "eta",
+        "professione",
+        "padre",
+        "madre",
+        "coniuge",
+        "luogo"
+      ],
+      "text": "**STEP 1 — Describe the page layout in 2 lines (how many acts, where the margins are).**\nThe page is divided into two main columns. The left column contains the civil registration act, and the right column has a header and instructions. There is one main act visible on this page.\n\n**STEP 2 — List EVERY act as - Atto <n>: <deceased name>. Never guess a number you cannot see.**\n- Atto 84: Raganese Gioacchino\n\n**STEP 3 — For EACH act transcribe line by line with labels.**\n\n- Atto 84:\n    - Anno: millenovecento trenta 80\n    - Data: ventitre di ottobre\n    - Ora"
+    },
+    {
+      "model": "gemini-2.5-flash-lite",
+      "thinking": {
+        "label": "24k",
+        "budget": 24576
+      },
+      "promptKey": "structured",
+      "imageMode": "full",
+      "thinkingLabel": "24k",
+      "budget": 24576,
+      "caseKey": "1930",
+      "sample": 1,
+      "ok": true,
+      "fieldScore": 0.4,
+      "criticalScore": 0.5,
+      "dice": 0.5,
+      "chars": 582,
+      "missed": [
+        "ora",
+        "eta",
+        "professione",
+        "padre",
+        "madre",
+        "luogo"
+      ],
+      "text": "**STEP 1 — Describe the page layout in 2 lines (how many acts, where the margins are).**\nThe page is divided into two main columns, with the left column containing the act details and the right column containing the act number and notes. There is one main act described on this page.\n\n**STEP 2 — List EVERY act as - Atto <n>: <deceased name>. Never guess a number you cannot see.**\n- Atto 84: Fiori Concetta\n\n**STEP 3 — For EACH act transcribe line by line with labels**\n\n**Atto 84**\n*   **Anno**: millenovecento trenta\n*   **Data**: ventitre di ottobre\n*   **Ora**: undici e minuti"
+    },
+    {
+      "model": "gemini-2.5-flash-lite",
+      "thinking": {
+        "label": "24k",
+        "budget": 24576
+      },
+      "promptKey": "structured",
+      "imageMode": "full",
+      "thinkingLabel": "24k",
+      "budget": 24576,
+      "caseKey": "1930",
+      "sample": 2,
+      "ok": true,
+      "fieldScore": 0.1,
+      "criticalScore": 0.16666666666666666,
+      "dice": 0.5167074164629177,
+      "chars": 546,
+      "missed": [
+        "anno",
+        "giorno",
+        "ora",
+        "eta",
+        "professione",
+        "padre",
+        "madre",
+        "coniuge",
+        "luogo"
+      ],
+      "text": "**STEP 1 — Describe the page layout in 2 lines (how many acts, where the margins are).**\nThe page contains one main act, with a vertical margin on the right side for supplementary information and the act number.\n\n**STEP 2 — List EVERY act as `- Atto <n>: <deceased name>`. Never guess a number you cannot see.**\n- Atto 84: Raganene Gioia\n\n**STEP 3 — For EACH act transcribe line by line with labels Atto n., Anno, Data, Ora, Ufficiale, Denunzianti, Deceduto (name, eta, professione, residenza, nato), Padre, Madre, Coniuge, Testimoni, Annotazioni"
+    }
+  ]
+}

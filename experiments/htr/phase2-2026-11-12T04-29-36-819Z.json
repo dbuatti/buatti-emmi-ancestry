@@ -1,0 +1,219 @@
+{
+  "started": "2026-11-12T04:28:36.791Z",
+  "phase": "2",
+  "matrix": 2,
+  "results": [
+    {
+      "phase": 2,
+      "model": "gemini-2.5-flash",
+      "thinking": false,
+      "promptKey": "structured",
+      "imageMode": "full",
+      "caseKey": "1930",
+      "ok": true,
+      "fieldScore": 0.5,
+      "fields": [
+        {
+          "field": "atto",
+          "hit": true
+        },
+        {
+          "field": "anno",
+          "hit": false
+        },
+        {
+          "field": "morte_data",
+          "hit": true
+        },
+        {
+          "field": "ora",
+          "hit": true
+        },
+        {
+          "field": "eta",
+          "hit": false
+        },
+        {
+          "field": "professione",
+          "hit": false
+        },
+        {
+          "field": "padre",
+          "hit": true
+        },
+        {
+          "field": "madre",
+          "hit": false
+        },
+        {
+          "field": "coniuge",
+          "hit": false
+        },
+        {
+          "field": "luogo",
+          "hit": true
+        }
+      ],
+      "dice": 0.5608628659476117,
+      "chars": 2011,
+      "text": "Here's the transcription and analysis of the provided civil death register page:\n\n**STEP 1 — Describe the page layout in 2 lines (how many acts, where the margins are).**\nThe page contains a single act, clearly delineated by a vertical line on the right separating the main text from a column for annotations. The act is structured with pre-printed labels and handwritten entries.\n\n**STEP 2 — List EVERY act on the page as: `- Atto <n>: <deceased name>`. Do not guess numbers you cannot see.**\n- Atto 84: Emmi Egidio\n\n**STEP 3 — For EACH act, transcribe line by line: `- <label>: <exact reading>`, with labels Atto n., Anno, Data, Ora, Casa Comunale, Ufficiale, Denunzianti, Deceduto (name, eta, professione, residenza, nato), Padre, Madre, Coniuge, Testimoni, Annotazioni.**\n\n- Atto n.: 84\n- Anno: L'anno millenovecento trenta\n- Data: , addì ventitre di ottobre\n- Ora: a ore undici e minuti dieci, nella Casa Comunale.\n- Ufficiale: Avanti a me Emmi dottor Calogero Segretario delegato dal Commissario Prefettizio con atto di millenovecento trenta Ufficiale dello Stato Civile del Comune di Linguaglossa sono comparsi\n- Denunzianti: Gangemi Giovanni, di anni trentotto, falegname domiciliato in Linguaglossa, e Stefano Giovanni di anni cinquantadue, guardia domiciliato in Linguaglossa, quali mi han dichiarato che a ore ventidue e minuti di ieri nella casa posta in Via Sciotto al numero è morto\n- Deceduto (name): Emmi Egidio\n- Deceduto (eta): di anni quaranta\n- Deceduto (professione): manovale\n- Deceduto (residenza): residente in Linguaglossa\n- Deceduto (nato): nato in Linguaglossa\n- Padre: da fu Antonino\n- Madre: e da fu Marti Rosaria\n- Coniuge: celibe\n- Testimoni: A quest'atto sono stati presenti quali testimoni Ragonese Egidio di anni quarantuno, becchino, e Catalano Antonino di anni quarantasei, becchino ambi residenti in questo Comune. Letto il presente atto a tutti gli intervenuti e da me e dai denunzianti sottoscritto avendo dichiarato i testimoni essere analfabeti.\n- Annotazioni: (assente)"
+    },
+    {
+      "phase": 2,
+      "model": "gemini-2.5-flash",
+      "thinking": false,
+      "promptKey": "structured",
+      "imageMode": "full",
+      "caseKey": "1934",
+      "ok": true,
+      "fieldScore": 0.1111111111111111,
+      "fields": [
+        {
+          "field": "atto",
+          "hit": true
+        },
+        {
+          "field": "anno",
+          "hit": false
+        },
+        {
+          "field": "comune_origine",
+          "hit": false
+        },
+        {
+          "field": "morte_data",
+          "hit": false
+        },
+        {
+          "field": "eta",
+          "hit": false
+        },
+        {
+          "field": "professione",
+          "hit": false
+        },
+        {
+          "field": "padre",
+          "hit": false
+        },
+        {
+          "field": "madre",
+          "hit": false
+        },
+        {
+          "field": "luogo",
+          "hit": false
+        }
+      ],
+      "dice": 0.5797004991680532,
+      "chars": 2455,
+      "text": "Here's the transcription of the provided page from the Italian civil death register:\n\n**STEP 1 — Describe the page layout in 2 lines (how many acts, where the margins are).**\nThe page contains two acts, with a wide left margin for act numbers and a narrow right margin for annotations.\n\n**STEP 2 — List EVERY act on the page as: `- Atto <n>: <deceased name>`.**\n- Atto 194: Giuseppa Epifanio\n- Atto 195: Giuseppina Giglio\n\n**STEP 3 — For EACH act, transcribe line by line: `- <label>: <exact reading>`, with labels Atto n., Anno, Data, Ora, Casa Comunale, Ufficiale, Denunzianti, Deceduto (name, eta, professione, residenza, nato), Padre, Madre, Coniuge, Testimoni, Annotazioni.**\n\n- **Atto n.:** 194\n- **Anno:** Millenovecentotrentaquattro\n- **Data:** addì ventotto di novembre\n- **Ora:** alle ore nove, nella Casa Comunale\n- **Ufficiale:** Io La Rosa Michele delegato dal Podestà con atto dodiciagosto millenovecentotrentaquattro, approvato dall'Ufficiale dello Stato Civile del Comune di Linguaglossa, avendo ricevuto il foglio ufficiale dello Stato Civile del Comune di S. Pier Niceto, d'apparente copia autentica di atto di morte di Giuseppa Epifanio, ho per intero ed esattamente trascritto\n- **Denunzianti:** (assente)\n- **Deceduto (name):** Giuseppa Epifanio\n- **Deceduto (eta):** (assente)\n- **Deceduto (professione):** (assente)\n- **Deceduto (residenza):** (assente)\n- **Deceduto (nato):** (assente)\n- **Padre:** (assente)\n- **Madre:** (assente)\n- **Coniuge:** (assente)\n- **Testimoni:** (assente)\n- **Annotazioni:** N° 4\n  Comune di S. Pier Niceto\n\n- **Atto n.:** 195\n- **Anno:** Millenovecentotrentaquattro\n- **Data:** addì ventotto di novembre\n- **Ora:** alle ore dieci e minuti quaranta, nella Casa Comunale\n- **Ufficiale:** Io La Rosa Michele delegato dal Podestà con atto dodiciagosto millenovecentotrentaquattro, approvato dall'Ufficiale dello Stato Civile del Comune di Linguaglossa, avendo ricevuto il foglio ufficiale dello Stato Civile del Comune di S. Pier Niceto, d'apparente copia autentica di atto di morte di Giuseppina Giglio, ho per intero ed esattamente trascritto\n- **Denunzianti:** (assente)\n- **Deceduto (name):** Giuseppina Giglio\n- **Deceduto (eta):** (assente)\n- **Deceduto (professione):** (assente)\n- **Deceduto (residenza):** (assente)\n- **Deceduto (nato):** (assente)\n- **Padre:** (assente)\n- **Madre:** (assente)\n- **Coniuge:** (assente)\n- **Testimoni:** (assente)\n- **Annotazioni:** N° 5\n  Comune di S. Pier Niceto"
+    },
+    {
+      "phase": 2,
+      "model": "gemini-2.5-flash",
+      "thinking": false,
+      "promptKey": "structured",
+      "imageMode": "tiles",
+      "caseKey": "1930",
+      "ok": true,
+      "fieldScore": 0.5,
+      "fields": [
+        {
+          "field": "atto",
+          "hit": true
+        },
+        {
+          "field": "anno",
+          "hit": false
+        },
+        {
+          "field": "morte_data",
+          "hit": false
+        },
+        {
+          "field": "ora",
+          "hit": true
+        },
+        {
+          "field": "eta",
+          "hit": false
+        },
+        {
+          "field": "professione",
+          "hit": false
+        },
+        {
+          "field": "padre",
+          "hit": true
+        },
+        {
+          "field": "madre",
+          "hit": true
+        },
+        {
+          "field": "coniuge",
+          "hit": true
+        },
+        {
+          "field": "luogo",
+          "hit": false
+        }
+      ],
+      "dice": 0.6364037020713971,
+      "chars": 1666,
+      "text": "Here's the transcription and description of the page:\n\n**STEP 1 — Describe the page layout in 2 lines (how many acts, where the margins are).**\nThe page contains one act, Act 84. The margins are on the left and right sides of the page, with a header at the top and a footer at the bottom.\n\n**STEP 2 — List EVERY act on the page as: `- Atto <n>: <deceased name>`.**\n- Atto 84: Gummi Egidio\n\n**STEP 3 — For EACH act, transcribe line by line:**\n- Atto n.: 84\n- Anno: L'anno millenovecento trentotto\n- Data: , addì ventuno\n- Ora: a ore undici e minuti dieci\n- Casa Comunale: , nella Casa Comunale.\n- Ufficiale: Avanti a me Gummi dottor Antonino, Segretario delegato dal Sindaco, Ufficiale dello Stato Civile del Comune di Linguaglossa\n- Denunzianti: Gangemi Giovanni, di anni trentotto, * falegname domiciliato in Linguaglossa, e Pagano Giovanni, di anni cinquantadue, * giardiniere domiciliato in Linguaglossa, quali mi\n- Deceduto (name, eta, professione, residenza, nato): han dichiarato che a ore ventidue e minuti di ieri nella casa posta in Via Giotto al numero è morto Gummi Egidio di anni quaranta, * falegname residente in Linguaglossa, nato in Linguaglossa\n- Padre: da fu Antonino\n- Madre: e da fu Raiti Rosaria domiciliata in vita in Linguaglossa\n- Coniuge: *** Marito di Ignoi [?] Concetta\n- Testimoni: A quest'atto sono stati presenti quali testimoni Pagano Egidio di anni quarantuno, * becchino, e Catania Antonino di anni quarantasei, * becchino, ambi residenti in questo Comune. Letto il presente atto a tutti gli intervenuti che da me e dai testimoni è stato letto e sottoscritto, avendo dichiarato i testimoni essere analfabeti.\n- Annotazioni: (assente)"
+    },
+    {
+      "phase": 2,
+      "model": "gemini-2.5-flash",
+      "thinking": false,
+      "promptKey": "structured",
+      "imageMode": "tiles",
+      "caseKey": "1934",
+      "ok": true,
+      "fieldScore": 0.1111111111111111,
+      "fields": [
+        {
+          "field": "atto",
+          "hit": true
+        },
+        {
+          "field": "anno",
+          "hit": false
+        },
+        {
+          "field": "comune_origine",
+          "hit": false
+        },
+        {
+          "field": "morte_data",
+          "hit": false
+        },
+        {
+          "field": "eta",
+          "hit": false
+        },
+        {
+          "field": "professione",
+          "hit": false
+        },
+        {
+          "field": "padre",
+          "hit": false
+        },
+        {
+          "field": "madre",
+          "hit": false
+        },
+        {
+          "field": "luogo",
+          "hit": false
+        }
+      ],
+      "dice": 0.11979504943349932,
+      "chars": 13542,
+      "text": "Here's the transcription and analysis of the provided page from the Italian civil death register:\n\n**STEP 1 — Describe the page layout in 2 lines (how many acts, where the margins are).**\nThe page contains two acts, each occupying a full column. The left and right margins are clearly defined by vertical lines, separating the two acts.\n\n**STEP 2 — List EVERY act on the page as: `- Atto <n>: <deceased name>`. Do not guess numbers you cannot see.**\n- Atto 24: Summa Egidio\n- Atto 25: Guliscano Angelo\n\n**STEP 3 — For EACH act, transcribe line by line: `- <label>: <exact reading>`, with labels Atto n., Anno, Data, Ora, Casa Comunale, Ufficiale, Denunzianti, Deceduto (name, eta, professione, residenza, nato), Padre, Madre, Coniuge, Testimoni, Annotazioni.**\n\n**Atto 24:**\n- Atto n.: 24\n- Anno: L'anno millenovecentotrentadue,\n- Data: addì ventitre del mese di novembre,\n- Ora: alle ore nove, nella\n- Casa Comunale: Casa Comunale.\n- Ufficiale: Io Leo Rosa Michele, delegato dal Podestà con atto dodici agosto\n  millenovecentotrentadue X, approvato Ufficiale dello\n  Stato Civile del Comune di Linguaglossa, avendo ricevuto\n  dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecentotrentadue X,\n  approvato Ufficiale dello Stato Civile del Comune di Linguaglossa,\n  avendo ricevuto dal Podestà con atto dodici agosto millenovecent"
+    }
+  ]
+}

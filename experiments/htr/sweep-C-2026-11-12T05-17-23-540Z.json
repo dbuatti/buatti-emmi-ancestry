@@ -1,0 +1,622 @@
+{
+  "stage": "C",
+  "when": "2026-11-12T05:17:23.553Z",
+  "results": [
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "structured",
+      "imageMode": "full",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1930",
+      "sample": 1,
+      "ok": true,
+      "fieldScore": 0.5,
+      "criticalScore": 0.3333333333333333,
+      "dice": 0.66421681212678,
+      "chars": 1521,
+      "missed": [
+        "anno",
+        "eta",
+        "professione",
+        "madre",
+        "coniuge"
+      ],
+      "text": "Here's the transcription and description of the civil death register page:\n\n**STEP 1: Page Layout**\nThis page contains one civil death act. The act is contained within the left margin of the page, with the right margin reserved for the act number and a blank space.\n\n**STEP 2: List of Acts**\n- Atto 84: Emmi Egidio\n\n**STEP 3: Transcription of Act 84**\n\n- Atto n.: 84\n- Anno: L'anno millenovecento settanta tre\n- Data: addì ventitre di ottobre\n- Ora: a ore undici e minuti dieci, nella Casa Comunale.\n- Ufficiale: Avanti a me Emmi dottor Notario Segretario delegato dal Commissario Prefettizio con atto di nomina millenovecento settanta\n- Denunzianti: Ufficiale dello Stato Civile del Comune di Linguaglossa sono comparsi Gangemi Giovanni, di anni trentotto, falegname domiciliato in Linguaglossa, e Stefano Giovanni, di anni cinquantadue, guardia domiciliato in Linguaglossa, quali mi han dichiarato che a ore ventidue e minuti di ieri nella casa posta in Via Sciotto al numero è morto Emmi Egidio\n- Deceduto: Emmi Egidio, di anni quaranta, manovale residente in Linguaglossa nato in Linguaglossa\n- Padre: da fu Antonino\n- Madre: e da fu Marti Rosaria\n- Coniuge: celibe\n- Testimoni: A quest'atto sono stati presenti quali testimoni Ragonese Egidio di anni quarantuno, becchino, e Catalano Antonino di anni quarantasei, becchino, ambi residenti in questo Comune. Letto il presente atto a tutti gli intervenuti e da me e dai denunzianti sottoscritto avendo dichiarato i testimoni essere analfabeti.\n- Annotazioni: (assente)"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "structured",
+      "imageMode": "full",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1930",
+      "sample": 2,
+      "ok": true,
+      "fieldScore": 0.5,
+      "criticalScore": 0.3333333333333333,
+      "dice": 0.66421681212678,
+      "chars": 1521,
+      "missed": [
+        "anno",
+        "eta",
+        "professione",
+        "madre",
+        "coniuge"
+      ],
+      "text": "Here's the transcription and description of the civil death register page:\n\n**STEP 1: Page Layout**\nThis page contains one civil death act. The act is contained within the left margin of the page, with the right margin reserved for the act number and a blank space.\n\n**STEP 2: List of Acts**\n- Atto 84: Emmi Egidio\n\n**STEP 3: Transcription of Act 84**\n\n- Atto n.: 84\n- Anno: L'anno millenovecento settanta tre\n- Data: addì ventitre di ottobre\n- Ora: a ore undici e minuti dieci, nella Casa Comunale.\n- Ufficiale: Avanti a me Emmi dottor Notario Segretario delegato dal Commissario Prefettizio con atto di nomina millenovecento settanta\n- Denunzianti: Ufficiale dello Stato Civile del Comune di Linguaglossa sono comparsi Gangemi Giovanni, di anni trentotto, falegname domiciliato in Linguaglossa, e Stefano Giovanni, di anni cinquantadue, guardia domiciliato in Linguaglossa, quali mi han dichiarato che a ore ventidue e minuti di ieri nella casa posta in Via Sciotto al numero è morto Emmi Egidio\n- Deceduto: Emmi Egidio, di anni quaranta, manovale residente in Linguaglossa nato in Linguaglossa\n- Padre: da fu Antonino\n- Madre: e da fu Marti Rosaria\n- Coniuge: celibe\n- Testimoni: A quest'atto sono stati presenti quali testimoni Ragonese Egidio di anni quarantuno, becchino, e Catalano Antonino di anni quarantasei, becchino, ambi residenti in questo Comune. Letto il presente atto a tutti gli intervenuti e da me e dai denunzianti sottoscritto avendo dichiarato i testimoni essere analfabeti.\n- Annotazioni: (assente)"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "structured",
+      "imageMode": "full",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1934",
+      "sample": 1,
+      "ok": true,
+      "fieldScore": 0.1111111111111111,
+      "criticalScore": 0.2,
+      "dice": 0.08100299809212319,
+      "chars": 17875,
+      "missed": [
+        "atto",
+        "comune_origine",
+        "morte_data",
+        "eta",
+        "professione",
+        "padre",
+        "madre",
+        "luogo"
+      ],
+      "text": "Here's the transcription of the Italian civil death register page:\n\n**STEP 1 — Page Layout**\nThe page contains two acts, each occupying a separate column. The left column is for the main act, and the right column is for annotations or additional information.\n\n**STEP 2 — List of Acts**\n- Atto 1: Giuseppa Epifanio\n- Atto 2: Giuseppina Giglio\n\n**STEP 3 — Transcription of Acts**\n\n**Atto 1**\n- Atto 1: (assente)\n- Anno: Millenovecentotrentaquattro\n- Data: il giorno tredici del mese di novembre\n- Ora: alle ore nove, nella Casa Comunale\n- Ufficiale: Io La Rosa Michele delegato dal Podestà\n- Denunzianti: atto dichiarante millenovecentotrentaquattro, approvato, Ufficiale dello Stato Civile del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La Rosa Michele del Comune di Linguaglossa, avendo ricevuto la dichiarazione del Sig. La"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "structured",
+      "imageMode": "full",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1934",
+      "sample": 2,
+      "ok": true,
+      "fieldScore": 0.1111111111111111,
+      "criticalScore": 0.2,
+      "dice": 0.6741393114491593,
+      "chars": 1726,
+      "missed": [
+        "atto",
+        "comune_origine",
+        "morte_data",
+        "eta",
+        "professione",
+        "padre",
+        "madre",
+        "luogo"
+      ],
+      "text": "Here's the transcription of the Italian civil death register page:\n\n**STEP 1 — Page Layout**\nThe page contains two acts, each occupying a separate column. The left column is for the main act, and the right column is for annotations or additional information.\n\n**STEP 2 — List of Acts**\n- Atto 1: Giuseppa Epifanio\n- Atto 2: Giuseppina Giglio\n\n**STEP 3 — Transcription of Acts**\n\n**Atto 1**\n- Atto 1:\n- Anno: Millenovecentotrentaquattro\n- Data: il giorno tredici del mese di novembre\n- Ora: alle ore nove, nella Casa Comunale\n- Ufficiale: Io La Rosa Michele delegato dal Podestà\n- Denunzianti: atto dodici millenovecentotrentaquattro, approvato, Ufficiale dello Stato Civile del comune di Linguaglossa, avendo ricevuto la fede dell'Ufficiale dello Stato Civile del comune di S. Pier\n- Deceduto: Giuseppa Epifanio, d'anni sessanta, casalinga, residente in questo comune, nata in S. Pietro Clarenza\n- Padre: di Giuseppe Epifanio, (assente)\n- Madre: di Carmela Giglio, (assente)\n- Coniuge: (assente)\n- Testimoni: (assente)\n- Annotazioni: (assente)\n\n**Atto 2**\n- Atto 2:\n- Anno: Millenovecentotrentaquattro\n- Data: il giorno tredici del mese di novembre\n- Ora: alle ore dieci e minuti quindici, nella Casa Comunale\n- Ufficiale: Io La Rosa Michele delegato dal Podestà\n- Denunzianti: atto dodici millenovecentotrentaquattro, approvato, Ufficiale dello Stato Civile del comune di Linguaglossa, avendo ricevuto la fede dell'Ufficiale dello Stato Civile del comune di S. Pier\n- Deceduto: Giuseppina Giglio, d'anni sessanta, casalinga, residente in questo comune, nata in S. Pietro Clarenza\n- Padre: di Giuseppe Giglio, (assente)\n- Madre: di Carmela Giglio, (assente)\n- Coniuge: (assente)\n- Testimoni: (assente)\n- Annotazioni: (assente)"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "structured",
+      "imageMode": "tiles2",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1930",
+      "sample": 1,
+      "ok": true,
+      "fieldScore": 0.8,
+      "criticalScore": 0.8333333333333334,
+      "dice": 0.6948402948402949,
+      "chars": 1420,
+      "missed": [
+        "madre",
+        "luogo"
+      ],
+      "text": "Here's the transcription and description of the page:\n\n**STEP 1 — Page Layout**\nThis page contains one act. The margins are on the left and right sides, with pre-printed text and blank spaces for handwritten entries.\n\n**STEP 2 — List of Acts**\n- Atto 84: Emmi Spiridio\n\n**STEP 3 — Transcription of Act**\n\n**Atto 84**\n- Anno: L'anno millenovecento trenta otto\n- Data: addì ventitre di ottobre\n- Ora: a ore undici e minuti dieci\n- Ufficiale: Avanti a me Emmi dottor Vittorio Segretario delegato dall'Ufficiale dello Stato Civile del Comune di Linguaglossa\n- Denunzianti: sono comparsi Gangemi Giovanni di anni trentotto, *falegname domiciliato in Linguaglossa, e Sapiano Giovanni di anni cinquantadue, *guardia domiciliato in Linguaglossa, quali mi han dichiarato che a ore ventidue e minuti\n- Deceduto:\n    - nome: Emmi Spiridio\n    - età: di anni sessanta\n    - professione: *bracciante\n    - residenza: domiciliato in Linguaglossa\n    - nato: nato in Linguaglossa\n- Padre: da fu Emmi Antonino\n- Madre: e da fu Mariti Rosaria\n- Coniuge: ***Marito di Saroi Concetta\n- Testimoni: A quest'atto sono stati presenti quali testimoni Ragonese Gioia di anni trentuno, *berchiro, e Catalano Antonino di anni quarantasei, *berchiro, entrambi residenti in questo Comune. Letto il presente atto a tutti gli intervenuti e da me e dai denunzianti sottoscritti, avendo dichiarato i testimoni essere analfabeti.\n- Annotazioni: (assente)"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "structured",
+      "imageMode": "tiles2",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1930",
+      "sample": 2,
+      "ok": true,
+      "fieldScore": 0.4,
+      "criticalScore": 0.3333333333333333,
+      "dice": 0.7422566371681416,
+      "chars": 8471,
+      "missed": [
+        "anno",
+        "eta",
+        "professione",
+        "madre",
+        "coniuge",
+        "luogo"
+      ],
+      "text": "Here's the transcription and description of the page:\n\n**STEP 1 — Page Layout**\nThis page contains one act. The margins are on the left, right, and bottom, with a header at the top.\n\n**STEP 2 — List of Acts**\n- Atto 84: Gummi Spidio\n\n**STEP 3 — Transcription of Act 84**\n\n- Atto 84:\n- Anno: L'anno millenovecento settanta otto\n- Data: addì ventitre di ottobre\n- Ora: a ore undici e minuti dieci\n- Ufficiale: Avanti a me Gummi dottor [?] segretario delegato Ufficiale dello Stato Civile del Comune di Linguaglossa\n- Denunzianti: sono comparsi Gangemi Giovanni di anni trentotto, [?] domiciliato in Linguaglossa, e Papano Giovanni di anni cinquantadue, *guardia domiciliato in Linguaglossa, quali mi han dichiarato che a ore ventidue e minuti dieci\n- Deceduto:\n    - nome: Gummi Spidio\n    - età: di anni [?]\n    - professione: (assente)\n    - residenza: residente in Linguaglossa\n    - nato: nato in Linguaglossa\n- Padre: da [?]\n- Madre: e da [?]\n- Coniuge: ***Marito di [?]\n- Testimoni: A quest'atto sono stati presenti quali testimoni Ragonese Gioia di anni [?], *berchiro, e Catalano Antonino di anni quarantasei, *berchiro, entrambi residenti in questo Comune. Letto il presente atto a tutti gli intervenuti [?] e da [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?] [?]"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "structured",
+      "imageMode": "tiles2",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1934",
+      "sample": 1,
+      "ok": true,
+      "fieldScore": 0.1111111111111111,
+      "criticalScore": 0.2,
+      "dice": 0.2008581700104372,
+      "chars": 7876,
+      "missed": [
+        "anno",
+        "comune_origine",
+        "morte_data",
+        "eta",
+        "professione",
+        "padre",
+        "madre",
+        "luogo"
+      ],
+      "text": "Here's the transcription and description of the page layout:\n\n**STEP 1 — Page Layout**\nThe page is divided into two columns by a vertical line. Each column contains one act, with the left column having a wider margin.\n\n**STEP 2 — List of Acts**\n- Atto 25: Gulizano Angelo\n- Atto 26: Summa Egidia\n\n**STEP 3 — Transcription of Acts**\n\n**Atto 25: Gulizano Angelo**\n- Atto n.: N° 25\n- Anno: L’anno mille novecento trenta quattro\n- Data: il giorno undici del mese di dicembre\n- Ora: alle ore nove e minuti quindici\n- Ufficiale: (assente)\n- Denunzianti: (assente)\n- Deceduto:\n    - nome: Gulizano Angelo\n    - età: (assente)\n    - professione: (assente)\n    - residenza: (assente)\n    - nato: (assente)\n- Padre: (assente)\n- Madre: (assente)\n- Coniuge: (assente)\n- Testimoni: (assente)\n- Annotazioni:\n    - avendovi 1 ricevuto 2 dal 3 Sig. 4 Custode 5 l’Ufficiale 6 dello 7 Stato 8 Civile 9 del 10 Comune 11 di 12 Linguaglossa, 13 Parte 14 2^ 15 Serie 16 C 17 l’anno 18 mille 19 novecento 20 trenta 21 quattro 22 il 23 giorno 24 undici 25 di 26 ottobre, 27 alle 28 ore 29 quindici 30 nella 31 Casa 32 Comunale 33 da 34 La 35 Rosa 36 Michele 37 delegato 38 dal 39 Podestà 40 con 41 atto 42 sottoscritto 43 il 44 giorno 45 undici 46 di 47 ottobre 48 mille 49 novecento 50 trenta 51 quattro 52 approvato 53 allo 54 Stato 55 Civile 56 del 57 Comune 58 di 59 Linguaglossa, 60 avendo 61 ricevuto 62 dal 63 Sig. 64 Custode 65 l’Ufficiale 66 dello 67 Stato 68 Civile 69 del 70 Comune 71 di 72 Linguaglossa 73 Parte 74 2^ 75 Serie 76 C 77 l’anno 78 mille 79 novecento 80 trenta 81 quattro 82 il 83 giorno 84 undici 85 di 86 ottobre, 87 alle 88 ore 89 quindici 90 nella 91 Casa 92 Comunale 93 da 94 La 95 Rosa 96 Michele 97 delegato 98 dal 99 Podestà 100 con 101 atto 102 sottoscritto 103 il 104 giorno 105 undici 106 di 107 ottobre 108 mille 109 novecento 110 trenta 111 quattro 112 approvato 113 allo 114 Stato 115 Civile 116 del 117 Comune 118 di 119 Linguaglossa, 120 avendo 121 ricevuto 122 dal 123 Sig. 124 Custode 125 l’Ufficiale 126 dello 127 Stato 128 Civile 129 del 130 Comune 131 di 132 Linguaglossa 133 Parte 134 2^ 135 Serie 136 C 137 l’anno 138 mille 139 novecento 140 trenta 141 quattro 142 il 143 giorno 144 undici 145 di 146 ottobre, 147 alle 148 ore 149 quindici 150 nella 151 Casa 152 Comunale 153 da 154 La 155 Rosa 156 Michele 157 delegato 158 dal 159 Podestà 160 con 161 atto 162 sottoscritto 163 il 164 giorno 165 undici 166 di 167 ottobre 168 mille 169 novecento 170 trenta 171 quattro 172 approvato 173 allo 174 Stato 175 Civile 176 del 177 Comune 178 di 179 Linguaglossa, 180 avendo 181 ricevuto 182 dal 183 Sig. 184 Custode 185 l’Ufficiale 186 dello 187 Stato 188 Civile 189 del 190 Comune 191 di 192 Linguaglossa 193 Parte 194 2^ 195 Serie 196 C 197 l’anno 198 mille 199 novecento 200 trenta 201 quattro 202 il 203 giorno 204 undici 205 di 206 ottobre, 207 alle 208 ore 209 quindici 210 nella 211 Casa 212 Comunale 213 da 214 La 215 Rosa 216 Michele 217 delegato 218 dal 219 Podestà 220 con 221 atto 222 sottoscritto 223 il 224 giorno 225 undici 226 di 227 ottobre 228 mille 229 novecento 230 trenta 231 quattro 232 approvato 233 allo 234 Stato 235 Civile 236 del 237 Comune 238 di 239 Linguaglossa, 240 avendo 241 ricevuto 242 dal 243 Sig. 244 Custode 245 l’Ufficiale 246 dello 247 Stato 248 Civile 249 del 250 Comune 251 di 252 Linguaglossa 253 Parte 254 2^ 255 Serie 256 C 257 l’anno 258 mille 259 novecento 260 trenta 261 quattro 262 il 263 giorno 264 undici 265 di 266 ottobre, 267 alle 268 ore 269 quindici 270 nella 271 Casa 272 Comunale 273 da 274 La 275 Rosa 276 Michele 277 delegato 278 dal 279 Podestà 280 con 281 atto 282 sottoscritto 283 il 284 giorno 285 undici 286 di 287 ottobre 288 mille 289 novecento 290 trenta 291 quattro 292 approvato 293 allo 294 Stato 295 Civile 296 del 297 Comune 298 di 299 Linguaglossa, 300 avendo 301 ricevuto 302 dal 303 Sig. 304 Custode 305 l’Ufficiale 306 dello 307 Stato 308 Civile 309 del 310 Comune 311 di 312 Linguaglossa 313 Parte 314 2^ 315 Serie 316 C 317 l’anno 318 mille 319 novecento 320 trenta 321 quattro 322 il 323 giorno 324 undici 325 di 326 ottobre, 327 alle 328 ore 329 quindici 330 nella 331 Casa 332 Comunale 333 da 334 La 335 Rosa 336 Michele 337 delegato 338 dal 339 Podestà 340 con 341 atto 342 sottoscritto 343 il 344 giorno 345 undici 346 di 347 ottobre 348 mille 349 novecento 350 trenta 351 quattro 352 approvato 353 allo 354 Stato 355 Civile 356 del 357 Comune 358 di 359 Linguaglossa, 360 avendo 361 ricevuto 362 dal 363 Sig. 364 Custode 365 l’Ufficiale 366 dello 367 Stato 368 Civile 369 del 370 Comune 371 di 372 Linguaglossa 373 Parte 374 2^ 375 Serie 376 C 377 l’anno 378 mille 379 novecento 380 trenta 381 quattro 382 il 383 giorno 384 undici 385 di 386 ottobre, 387 alle 388 ore 389 quindici 390 nella 391 Casa 392 Comunale 393 da 394 La 395 Rosa 396 Michele 397 delegato 398 dal 399 Podestà 400 con 401 atto 402 sottoscritto 403 il 404 giorno 405 undici 406 di 407 ottobre 408 mille 409 novecento 410 trenta 411 quattro 412 approvato 413 allo 414 Stato 415 Civile 416 del 417 Comune 418 di 419 Linguaglossa, 420 avendo 421 ricevuto 422 dal 423 Sig. 424 Custode 425 l’Ufficiale 426 dello 427 Stato 428 Civile 429 del 430 Comune 431 di 432 Linguaglossa 433 Parte 434 2^ 435 Serie 436 C 437 l’anno 438 mille 439 novecento 440 trenta 441 quattro 442 il 443 giorno 444 undici 445 di 446 ottobre, 447 alle 448 ore 449 quindici 450 nella 451 Casa 452 Comunale 453 da 454 La 455 Rosa 456 Michele 457 delegato 458 dal 459 Podestà 460 con 461 atto 462 sottoscritto 463 il 464 giorno 465 undici 466 di 467 ottobre 468 mille 469 novecento 470 trenta 471 quattro 472 approvato 473 allo 474 Stato 475 Civile 476 del 477 Comune 478 di 479 Linguaglossa, 480 avendo 481 ricevuto 482 dal 483 Sig. 484 Custode 485 l’Ufficiale 486 dello 487 Stato 488 Civile 489 del 490 Comune 491 di 492 Linguaglossa 493 Parte 494 2^ 495 Serie 496 C 497 l’anno 498 mille 499 novecento 500 trenta 501 quattro 502 il 503 giorno 504 undici 505 di 506 ottobre, 507 alle 508 ore 509 quindici 510 nella 511 Casa 512 Comunale 513 da 514 La 515 Rosa 516 Michele 517 delegato 518 dal 519 Podestà 520 con 521 atto 522 sottoscritto 523 il 524 giorno 525 undici 526 di 527 ottobre 528 mille 529 novecento 530 trenta 531 quattro 532 approvato 533 allo 534 Stato 535 Civile 536 del 537 Comune 538 di 539 Linguaglossa, 540 avendo 541 ricevuto 542 dal 543 Sig. 544 Custode 545 l’Ufficiale 546 dello 547 Stato 548 Civile 549 del 550 Comune 551 di 552 Linguaglossa 553 Parte 554 2^ 555 Serie 556 C 557 l’anno 558 mille 559 novecento 560 trenta 561 quattro 562 il 563 giorno 564 undici 565 di 566 ottobre, 567 alle 568 ore 569 quindici 570 nella 571 Casa 572 Comunale 573 da 574 La 575 Rosa 576 Michele 577 delegato 578 dal 579 Podestà 580 con 581 atto 582 sottoscritto 583 il 584 giorno 585 undici 586 di 587 ottobre 588 mille 589 novecento 590 trenta 591 quattro 592 approvato 593 allo 594 Stato 595 Civile 596 del 597 Comune 598 di 599 Linguaglossa, 600 avendo 601 ricevuto 602 dal 603 Sig. 604 Custode 605 l’Ufficiale 606 dello 607 Stato 608 Civile 609 del 610 Comune 611 di 612 Linguaglossa 613 Parte 614 2^ 615 Serie 616 C 617 l’anno 618 mille 619 novecento 620 trenta 621 quattro 622 il 623 giorno 624 undici 625 di 626 ottobre, 627 alle 628 ore 629 quindici 630 nella 631 Casa 632 Comunale 633 da 634 La 635 Rosa 636 Michele 637 delegato 638 dal 639 Podestà 640 con 641 atto 642 sottoscritto 643 il 644 giorno 645 undici 646 di 647 ottobre 648 mille 649 novecento 650 trenta 651 quattro 652 approvato 653 allo 654 Stato 655 Civile 656 del 657 Comune 658 di 659 Linguaglossa, 660 avendo 661 ricevuto 662 dal 663 Sig. 664 Custode 665 l’Ufficiale 666 dello 667 Stato 668 Civile 669 del 670 Comune 671 di 672 Linguaglossa 673 Parte 674 2^ 675 Serie 676 C 677 l’anno 678 mille 679 novecento 680 trenta 681 quattro 682 il 683 giorno 684"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "structured",
+      "imageMode": "tiles2",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1934",
+      "sample": 2,
+      "ok": true,
+      "fieldScore": 0,
+      "criticalScore": 0,
+      "dice": 0.6228197674418605,
+      "chars": 2066,
+      "missed": [
+        "atto",
+        "anno",
+        "comune_origine",
+        "morte_data",
+        "eta",
+        "professione",
+        "padre",
+        "madre",
+        "luogo"
+      ],
+      "text": "Here's the analysis of the provided page from the Italian civil death register:\n\n**STEP 1 — Page Layout:**\nThe page is divided into two columns by a vertical line. Each column contains one act, with the left column holding the first act and the right column holding the second act.\n\n**STEP 2 — List of Acts:**\n- Atto 25: Gulizano Angelo\n- Atto 26: Summa Egidia\n\n**STEP 3 — Transcription of Acts:**\n\n**Atto 25: Gulizano Angelo**\n- Atto n.: N° 25\n- Anno: L'anno mille novecento trenta quattro\n- Data: il giorno undici del mese di novembre\n- Ora: alle ore nove e minuti quindici\n- Ufficiale: Il La Rosa Michele delegato dal Podestà con atto dodici agosto mille novecento trenta quattro, approvato dallo Stato Civile del Comune di Linguaglossa, avendo ricevuto dal Ufficiale dello Stato Civile del Comune di Catania copia autentica di atto di morte di Gulizano Angelo\n- Denunzianti: (assente)\n- Deceduto:\n    - nome: Gulizano Angelo\n    - età: (assente)\n    - professione: (assente)\n    - residenza: (assente)\n    - nato: (assente)\n- Padre: (assente)\n- Madre: (assente)\n- Coniuge: (assente)\n- Testimoni: (assente)\n- Annotazioni: la copia predetta, che è del tenore seguente: - Catania - Ufficio dello Stato Civile - estratto dal registro degli atti di morte dell'anno mille novecento trenta quattro\n\n**Atto 26: Summa Egidia**\n- Atto n.: N° 26\n- Anno: L'anno mille novecento trenta quattro\n- Data: il giorno tredici del mese di novembre\n- Ora: alle ore nove, nella Casa Comunale\n- Ufficiale: Il La Rosa Michele delegato dal Podestà con atto dodici agosto mille novecento trenta quattro, approvato dallo Stato Civile del Comune di Linguaglossa, avendo ricevuto dal Ufficiale dello Stato Civile del Comune di Linguaglossa copia autentica di atto di morte di Summa Egidia, la copia in intero ed esattamente\n- Denunzianti: (assente)\n- Deceduto:\n    - nome: Summa Egidia\n    - età: (assente)\n    - professione: (assente)\n    - residenza: (assente)\n    - nato: (assente)\n- Padre: (assente)\n- Madre: (assente)\n- Coniuge: (assente)\n- Testimoni: (assente)\n- Annotazioni: (assente)"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "structured",
+      "imageMode": "tiles3",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1930",
+      "sample": 1,
+      "ok": true,
+      "fieldScore": 0.5,
+      "criticalScore": 0.6666666666666666,
+      "dice": 0.7141434262948207,
+      "chars": 1376,
+      "missed": [
+        "anno",
+        "giorno",
+        "eta",
+        "professione",
+        "luogo"
+      ],
+      "text": "Here's the transcription and description of the page:\n\n**STEP 1 — Page Layout**\nThis page contains one act, Act 84. The margins are on the left and right sides of the page.\n\n**STEP 2 — List of Acts**\n- Atto 84: Gummi Egidio\n\n**STEP 3 — Transcription of Act 84**\n\n- Atto 84:\n- Anno: L'anno millenovecento trentotto\n- Data: , addì ventuno di Ottobre\n- Ora: a ore undici e minuti dieci , nella Casa Comunale.\n- Ufficiale: Avanti a me Gummi dottor Antonino Segretario delegato dal Sindaco Ufficiale dello Stato Civile del Comune di Linguaglossa\n- Denunzianti: Gangemi Giovanni , di anni trentotto , * falegname domiciliato in Linguaglossa , e Pagano Giovanni di anni cinquantadue , * giardiniere domiciliato in Linguaglossa , quali mi\n- Deceduto: han dichiarato che a ore ventidue e minuti di ieri nella casa posta in Via Giotto al numero è morto Gummi Egidio di anni quaranta , * falegname residente in Linguaglossa\n- Padre: nato in Linguaglossa da fu Antonino\n- Madre: e da fu Raiti Rosaria domiciliata in vita in Linguaglossa\n- Coniuge: *** Marito di Ignoi Concetta\n- Testimoni: A quest'atto sono stati presenti quali testimoni Gangemi Egidio di anni quarantuno , * becchino , e Catania Antonino di anni quarantasei , * becchino ambi residenti in questo Comune. Letto il presente atto a tutti gli intervenuti né da me e dai testimoni essendo analfabeti\n- Annotazioni: (assente)"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "structured",
+      "imageMode": "tiles3",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1930",
+      "sample": 2,
+      "ok": true,
+      "fieldScore": 0.5,
+      "criticalScore": 0.6666666666666666,
+      "dice": 0.7042957042957043,
+      "chars": 1375,
+      "missed": [
+        "anno",
+        "giorno",
+        "eta",
+        "professione",
+        "luogo"
+      ],
+      "text": "Here's the transcription and description of the page:\n\n**STEP 1 — Page Layout**\nThis page contains one act, numbered 84. The margins are on the right side of the page.\n\n**STEP 2 — List of Acts**\n- Atto 84: Gummi Egidio\n\n**STEP 3 — Transcription of Act 84**\n\n- Atto 84:\n- Anno: L'anno millenovecento trentotto\n- Data: , addì venti\n- Ora: a ore undici e minuti dieci\n- Ufficiale: Avanti a me Gummi dottor Antonino, Segretario delegato dal Sindaco, Ufficiale dello Stato Civile del Comune di Linguaglossa\n- Denunzianti: Gangeri Giovanni, di anni trentotto, falegname domiciliato in Linguaglossa, e Pagano Giovanni, di anni cinquantadue, giardiniere domiciliato in Linguaglossa, quali mi\n- Deceduto:\n  - nome: hanno dichiarato che a ore ventidue e minuti di ieri nella casa posta in Via Giotto al numero è morto Gummi Egidio\n  - età: di anni quaranta\n  - professione: falegname\n  - residenza: residente in Linguaglossa\n  - nato: nato in Linguaglossa\n- Padre: da fu Antonino\n- Madre: e da fu Raiti Rosaria domiciliata in vita in Linguaglossa\n- Coniuge: Marito di Ignoto [?] Concetta\n- Testimoni: A quest'atto sono stati presenti quali testimoni Mangano Egidio di anni cinquantuno, becchino, e Catania Antonino di anni quarantasei, becchino, ambi residenti in questo Comune.\n- Annotazioni: Letto il presente atto a tutti gli intervenuti né da me e dai testimoni essendo analfabeti."
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "structured",
+      "imageMode": "tiles3",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1934",
+      "sample": 1,
+      "ok": true,
+      "fieldScore": 0.4444444444444444,
+      "criticalScore": 0.2,
+      "dice": 0.5682888540031397,
+      "chars": 2507,
+      "missed": [
+        "anno",
+        "eta",
+        "professione",
+        "padre",
+        "madre"
+      ],
+      "text": "Here's the transcription and analysis of the provided page from the Italian civil death register:\n\n**STEP 1 — Describe the page layout:**\nThis page contains two death acts, each occupying a full column. The left margin is visible on the left side of the first column, and the right margin is visible on the right side of the second column.\n\n**STEP 2 — List EVERY act:**\n- Atto 24: Summa Egidio\n- Atto 25: Gulizano Angelo\n\n**STEP 3 — For EACH act transcribe line by line:**\n\n**Atto 24:**\n- Atto n.: 24\n- Anno: L'anno millenovecentotrenta\n- Data: addì ventitre del mese di novembre\n- Ora: alle ore nove, nella Casa Comunale\n- Ufficiale: Io Leo Rosa Michele delegato dal Podestà con atto dodici agosto millenovecentotrenta X, approvato Ufficiale dello Stato Civile del Comune di Linguaglossa, avendo ricevuto dal\n- Denunzianti: (assente)\n- Deceduto:\n  - name: Summa Egidio\n  - età: (assente)\n  - professione: (assente)\n  - residenza: (assente)\n  - nato: (assente)\n- Padre: (assente)\n- Madre: (assente)\n- Coniuge: (assente)\n- Testimoni: (assente)\n- Annotazioni: autentica di atto di morte di Summa Egidio, ho qui intero ed esattamente ha\n\n**Atto 25:**\n- Atto n.: 25\n- Anno: L'anno millenovecentotrenta\n- Data: addì ventitre del mese di ottobre, a ore quindici e minuti cinquantacinque nella Casa Comunale\n- Ora: (assente)\n- Ufficiale: Io Carrozza Vincenzo Segretario, delegato dal Podestà in data due ottobre millenovecentotrenta, per talmente approvato Ufficiale dello Stato Civile del Comune di Santa Cristina, avendo ricevuto dal Sanatorio Vittoria Emanuele [?] un avviso in data ventuno ottobre millenovecentotrenta alla morte di cui viso [?]\n- Denunzianti: (assente)\n- Deceduto:\n  - name: Gulizano Angelo\n  - età: (assente)\n  - professione: (assente)\n  - residenza: (assente)\n  - nato: (assente)\n- Padre: (assente)\n- Madre: (assente)\n- Coniuge: (assente)\n- Testimoni: (assente)\n- Annotazioni: scritto la copia predetta che è del tenore seguente: Municipio di S. Cristina d'Aspromonte - Ufficio dello Stato Civile - Estratto dai registri di morte - Parte 2^ Serie B - Numero 20 - L'anno millenovecentotrenta addì ventidue di ottobre, a ore quindici e minuti cinquantacinque nella Casa Comunale - Il Carrozza Vincenzo Segretario, delegato dal Podestà in data due ottobre millenovecentotrenta, per talmente approvato Ufficiale dello Stato Civile del Comune di Santa Cristina, avendo ricevuto dal Sanatorio Vittoria Emanuele [?] un avviso in data ventuno ottobre millenovecentotrenta alla morte di cui viso [?]"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "structured",
+      "imageMode": "tiles3",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1934",
+      "sample": 2,
+      "ok": true,
+      "fieldScore": 0.3333333333333333,
+      "criticalScore": 0.2,
+      "dice": 0.6530612244897959,
+      "chars": 1918,
+      "missed": [
+        "anno",
+        "comune_origine",
+        "eta",
+        "professione",
+        "padre",
+        "madre"
+      ],
+      "text": "Here's the transcription and analysis of the provided page from the Italian civil death register:\n\n**STEP 1 — Describe the page layout:**\nThe page contains two acts, each occupying a full column. The left margin is visible on the left side of the left column, and the right margin is visible on the right side of the right column.\n\n**STEP 2 — List EVERY act:**\n- Atto 24: Summa Egidio\n- Atto 25: Gulizano Angelo\n\n**STEP 3 — For EACH act transcribe line by line:**\n\n**Atto 24:**\n- Atto n.: 24\n- Anno: L'anno millenovecentotrenta\n- Data: tre del mese di novembre,\n- Ora: alle ore nove, nella\n- Ufficiale: In Leo Rosa Michele, delegato dal Podestà con atto dodici agosto\n  millenovecentotrenta X, approvato Ufficiale dello\n  Stato Civile del Comune di Linguaglossa, avendo ricevuto\n  dal Sanatorio Vittoria di Linguaglossa, avviso in data\n  ventuno ottobre millenovecentotrenta X, che è del tenore\n  seguente:\n- Denunzianti: (assente)\n- Deceduto:\n  - nome: Summa Egidio\n  - età: (assente)\n  - professione: (assente)\n  - residenza: (assente)\n  - nato: (assente)\n- Padre: (assente)\n- Madre: (assente)\n- Coniuge: (assente)\n- Testimoni: (assente)\n- Annotazioni: (assente)\n\n**Atto 25:**\n- Atto n.: 25\n- Anno: L'anno millenovecentotrenta\n- Data: tre del mese di novembre, alle ore dieci\n  e minuti quindici,\n- Ora: nella Casa Comunale –\n- Ufficiale: Io Leo Rosa Michele, delegato dal Podestà con atto dodici agosto\n  millenovecentotrenta X, approvato Ufficiale dello Stato\n  Civile del Comune di Linguaglossa, avendo ricevuto dal\n  Comune di Catania copia autentica di atto di morte di\n  Gulizano Angelo, ho trascritto la copia\n  predetta, che è del tenore seguente:\n- Denunzianti: (assente)\n- Deceduto:\n  - nome: Gulizano Angelo\n  - età: (assente)\n  - professione: (assente)\n  - residenza: (assente)\n  - nato: (assente)\n- Padre: (assente)\n- Madre: (assente)\n- Coniuge: (assente)\n- Testimoni: (assente)\n- Annotazioni: (assente)"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "structured",
+      "imageMode": "tiles4",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1930",
+      "sample": 1,
+      "ok": true,
+      "fieldScore": 0.5,
+      "criticalScore": 0.5,
+      "dice": 0.6256499133448874,
+      "chars": 1693,
+      "missed": [
+        "anno",
+        "eta",
+        "professione",
+        "madre",
+        "luogo"
+      ],
+      "text": "Here's the transcription and description of the page:\n\n**STEP 1 — Describe the page layout:**\nThe page contains one act, numbered 84, with a vertical margin separating the act details from the act number and a column for additional annotations.\n\n**STEP 2 — List EVERY act:**\n- Atto 84: Spoi Concetta\n\n**STEP 3 — For EACH act transcribe line by line:**\n\n**Atto 84:**\n- Anno: L'anno millenovecento settanta otto\n- Data: , addì ventitre di ottobre\n- Ora: a ore undici e minuti dieci\n- Ufficiale: Avanti a me Zummi dott. Giuseppe, Segretario delegato Uffiziale dello Stato Civile del Comune di Linguaglossa, nella Casa Comunale.\n- Denunzianti: sono comparsi Zummi Egidio di anni cinquantadue, *giardiniere domiciliato in Linguaglossa, e Pagano Giovanni di anni cinquantadue, *contadino domiciliato in Linguaglossa, quali mi hanno dichiarato che a ore ventidue e minuti venti di ieri nella casa posta in Via Giotto al numero è morta Spoi Concetta di anni cinquanta, *casalinga residente in Linguaglossa\n- Deceduto (name): Spoi Concetta\n- Deceduto (età): cinquanta\n- Deceduto (professione): casalinga\n- Deceduto (residenza): Linguaglossa\n- Deceduto (nato): nata in Linguaglossa\n- Padre: da fu Spoi Antonio\n- Madre: e da fu Laitti Rosaria domiciliata in Linguaglossa\n- Coniuge: ***Marito di Spoi Concetta\n- Testimoni: A quest'atto sono stati presenti quali testimoni Ragonese Egidio di anni quarantasei, *berchiere, e Catalano Antonino di anni quarantasei, *berchiere, ambi residenti in questo Comune.\n- Annotazioni: Letto il presente atto a tutti gli intervenuti, e da me e dai denunzianti sottoscritti, avendo dichiarato i testimoni essere analfabeti. Zummi Egidio, Pagano Giovanni, Zummi Giuseppe."
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "structured",
+      "imageMode": "tiles4",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1930",
+      "sample": 2,
+      "ok": true,
+      "fieldScore": 0.5,
+      "criticalScore": 0.5,
+      "dice": 0.6425666516041573,
+      "chars": 1600,
+      "missed": [
+        "anno",
+        "eta",
+        "professione",
+        "madre",
+        "luogo"
+      ],
+      "text": "Here's the transcription and description of the page:\n\n**STEP 1 — Describe the page layout:**\nThe page contains one act, numbered 84, with a vertical margin separating the act details from the number. The act is structured with pre-printed labels and handwritten entries.\n\n**STEP 2 — List EVERY act:**\n- Atto 84: Spoi Concetta\n\n**STEP 3 — For EACH act transcribe line by line:**\n\n**Atto 84**\n- Anno: L'anno millenovecento settanta otto\n- Data: , addì ventitre di ottobre\n- Ora: a ore undici e minuti dieci\n- Ufficiale: Avanti a me Zummi dottor Giuseppe, Segretario, delegato Ufficiale dello Stato Civile del Comune di Linguaglossa, nella Casa Comunale.\n- Denunzianti: sono comparsi Zummi Egidio di anni cinquantadue, * falegname domiciliato in Linguaglossa, e Pagano Giovanni di anni quarantasei, * muratore domiciliato in Linguaglossa, quali mi\n- Deceduto (name): han dichiarato che a ore ventidue e minuti venti di ieri nella casa posta in Via Giotto al numero è morta Spoi Concetta\n- Deceduto (eta): di anni cinquanta\n- Deceduto (professione): * casalinga\n- Deceduto (residenza): residente in Linguaglossa\n- Deceduto (nato): nata in Linguaglossa\n- Padre: da fu Spoi Antonio\n- Madre: e da fu Laith Rosaria domiciliata in Linguaglossa\n- Coniuge: *** Marito di Spoi Concetta\n- Testimoni: A quest'atto sono stati presenti quali testimoni Ragonese Gioia di anni quarantuno, * becchino, e Catalano Antonino di anni quarantasei, * muratore, ambi residenti in questo Comune. Letto il presente atto a tutti gli intervenuti, né da me e dai denunzianti e testimoni essendo analfabeti\n- Annotazioni: (assente)"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "structured",
+      "imageMode": "tiles4",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1934",
+      "sample": 1,
+      "ok": true,
+      "fieldScore": 0.3333333333333333,
+      "criticalScore": 0.4,
+      "dice": 0.6193415637860082,
+      "chars": 2176,
+      "missed": [
+        "morte_data",
+        "eta",
+        "professione",
+        "padre",
+        "madre",
+        "luogo"
+      ],
+      "text": "Here's the transcription and analysis of the provided page from the Italian civil death register:\n\n**STEP 1 — Describe the page layout:**\nThe page contains two acts, separated by a vertical line in the middle. Each act has a left margin for the act number and a right margin for annotations.\n\n**STEP 2 — List EVERY act:**\n- Atto 10: Summi Egidio\n- Atto 11: La Rosa Michele\n\n**STEP 3 — For EACH act transcribe line by line:**\n\n**Atto 10**\n- Atto n.: 10\n- Anno: L'anno millenovecento trentaquattro\n- Data: il giorno ventidue del mese di ottobre, a ore quindici e minuti quaranta\n- Ora: (assente)\n- Ufficiale: Io Vincenzo Carrozza, Segretario, delegato dal Podestà con atto dodici agosto millenovecento trentaquattro, approvato, per l'Ufficiale dello Stato Civile del Comune di Linguaglossa, avendo ricevuto dal Comune di Santa Cristina d'Aspromonte (Reggio Calabria) copia autentica dell'atto di morte di Summi Egidio, trascritto in quel Comune di Santa Cristina d'Aspromonte, nel registro degli atti di morte, Parte II, Serie B, Numero 10, Anno 1934, e che è del tenore seguente:\n- Denunzianti: (assente)\n- Deceduto: Summi Egidio, di anni ventidue, di professione (assente), residente a Linguaglossa, nato a Linguaglossa\n- Padre: (assente)\n- Madre: (assente)\n- Coniuge: (assente)\n- Testimoni: (assente)\n- Annotazioni: (assente)\n\n**Atto 11**\n- Atto n.: 11\n- Anno: L'anno millenovecento trentaquattro\n- Data: il giorno undici del mese di novembre, alle ore dieci e minuti quindici\n- Ora: (assente)\n- Ufficiale: Io Vincenzo Carrozza, Segretario, delegato dal Podestà con atto dodici agosto millenovecento trentaquattro, approvato, per l'Ufficiale dello Stato Civile del Comune di Linguaglossa, avendo ricevuto dal Comune di Catania copia autentica dell'atto di morte di La Rosa Michele, trascritto in quel Comune di Catania, nel registro degli atti di morte, Parte II, Serie B, Numero 11, Anno 1934, e che è del tenore seguente:\n- Denunzianti: (assente)\n- Deceduto: La Rosa Michele, di anni (assente), di professione (assente), residente a Linguaglossa, nato a Linguaglossa\n- Padre: (assente)\n- Madre: (assente)\n- Coniuge: (assente)\n- Testimoni: (assente)\n- Annotazioni: (assente)"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "structured",
+      "imageMode": "tiles4",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1934",
+      "sample": 2,
+      "ok": true,
+      "fieldScore": 0.2222222222222222,
+      "criticalScore": 0.4,
+      "dice": 0.6897446992643878,
+      "chars": 1551,
+      "missed": [
+        "comune_origine",
+        "morte_data",
+        "eta",
+        "professione",
+        "padre",
+        "madre",
+        "luogo"
+      ],
+      "text": "Here's the transcription and analysis of the provided page from the Italian civil death register:\n\n**STEP 1 — Page Layout:**\nThe page contains two acts, separated by a vertical line in the middle. Each act has a left margin for the act number and a right margin for annotations.\n\n**STEP 2 — List of Acts:**\n- Atto 24: Summi Egidio\n- Atto 25: Gulizano Angelo\n\n**STEP 3 — Transcription of Acts:**\n\n**Atto 24: Summi Egidio**\n- Atto 24:\n- Anno: L'anno millenovecentotrentaquattro\n- Data: il giorno ventidue del mese di novembre\n- Ora: alle ore nove, nella Casa Comunale\n- Ufficiale: D. La Rosa Michele, delegato dal Podestà con atto dodici agosto millenovecentotrentaquattro, approvato, per copia intero ed esattamente ha\n- Denunzianti: (assente)\n- Deceduto: Summi Egidio, di anni ventidue, di professione (assente), residente in Linguaglossa, nato a Linguaglossa\n- Padre: (assente)\n- Madre: (assente)\n- Coniuge: (assente)\n- Testimoni: (assente)\n- Annotazioni: (assente)\n\n**Atto 25: Gulizano Angelo**\n- Atto 25:\n- Anno: L'anno millenovecentotrentaquattro\n- Data: il giorno undici del mese di dicembre\n- Ora: alle ore dieci e minuti quindici, nella Casa Comunale\n- Ufficiale: D. La Rosa Michele, delegato dal Podestà con atto dodici agosto millenovecentotrentaquattro, approvato, per copia intero ed esattamente ha\n- Denunzianti: (assente)\n- Deceduto: Gulizano Angelo, di anni (assente), di professione (assente), residente (assente), nato (assente)\n- Padre: (assente)\n- Madre: (assente)\n- Coniuge: (assente)\n- Testimoni: (assente)\n- Annotazioni: (assente)"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "structured",
+      "imageMode": "up2",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1930",
+      "sample": 1,
+      "ok": true,
+      "fieldScore": 0.6,
+      "criticalScore": 0.5,
+      "dice": 0.6611721611721612,
+      "chars": 1532,
+      "missed": [
+        "eta",
+        "professione",
+        "madre",
+        "coniuge"
+      ],
+      "text": "Here's the transcription and description of the civil death register page:\n\n**STEP 1: Page Layout**\nThis page contains a single act, Act 84. The main content is centered on the page, with a right margin containing notes about the transcription rules.\n\n**STEP 2: List of Acts**\n- Atto 84: Emmi Egidio\n\n**STEP 3: Transcription of Act 84**\n\n**Atto 84**\n- Anno: L'anno millenovecento trenta\n- Data: addì ventitre di ottobre\n- Ora: a ore undici e minuti dieci, nella Casa Comunale.\n- Ufficiale: Avanti a me Emmi dottor Antonino Segretario delegato dal Commissario Prefettizio atto che atto millenovecento trenta\n- Denunzianti: Uffiziale dello Stato Civile del Comune di Linguaglossa sono comparsi Gangemi Giovanni di anni trentotto, falegname domiciliato in Linguaglossa, e Pagano Giovanni di anni cinquantadue, guardia domiciliato in Linguaglossa, quali mi han dichiarato che a ore ventidue e minuti di ieri nella casa posta in Via Sciotto al numero è morto Emmi Egidio\n- Deceduto (name, eta, professione, residenza, nato): Emmi Egidio di anni quaranta, commerciante residente in Linguaglossa nato in Linguaglossa\n- Padre: da fu Antonino\n- Madre: e da fu Marianna\n- Coniuge: celibe\n- Testimoni: A quest'atto sono stati presenti quali testimoni Ragonese Egidio di anni quarantuno, becchino, e Catalano Antonino di anni quarantasei, becchino ambi residenti in questo Comune. Letto il presente atto a tutti gli intervenuti si è da me e dai denunzianti sottoscritto, avendo dichiarato i testimoni essere analfabeti.\n- Annotazioni: (assente)"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "structured",
+      "imageMode": "up2",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1930",
+      "sample": 2,
+      "ok": true,
+      "fieldScore": 0.6,
+      "criticalScore": 0.5,
+      "dice": 0.6459074733096085,
+      "chars": 1719,
+      "missed": [
+        "eta",
+        "professione",
+        "madre",
+        "coniuge"
+      ],
+      "text": "Here's the transcription and description of the civil death register page:\n\n**STEP 1: Page Layout**\nThis page contains a single act, Act 84. The main content is centered on the page, with a right margin for additional notes or stamps, and a left margin for the act number.\n\n**STEP 2: List of Acts**\n- Atto 84: Emmi Egidio\n\n**STEP 3: Transcription of Act 84**\n\n- **Atto 84**\n- **Anno**: L'anno millenovecento trenta\n- **Data**: addì ventitre di ottobre\n- **Ora**: a ore undici e minuti dieci, nella Casa Comunale.\n- **Ufficiale**: Avanti a me Emmi dottor Antonino Segretario delegato dal Commissario Prefettizio con atto di ottore millenovecento trenta\n- **Denunzianti**: Uffiziale dello Stato Civile del Comune di Linguaglossa sono comparsi Gangemi Giovanni di anni trentotto, falegname domiciliato in Linguaglossa, e Pagano Giovanni di anni cinquantadue, guardia domiciliato in Linguaglossa, quali mi han dichiarato che a ore ventidue e minuti di ieri nella casa posta in Via Sciotto al numero è morto Emmi Egidio\n- **Deceduto**:\n    - **name**: Emmi Egidio\n    - **età**: di anni venti\n    - **professione**: (assente)\n    - **residenza**: residente in Linguaglossa\n    - **nato**: nato in Linguaglossa\n- **Padre**: da fu Antonino\n- **Madre**: e da fu Patti Rosaria\n- **Coniuge**: (assente)\n- **Testimoni**: A quest'atto sono stati presenti quali testimoni Ragonese Egidio di anni quarantuno, becchino, e Catalano Antonino di anni quarantasei, becchino ambi residenti in questo Comune. Letto il presente atto a tutti gli intervenuti si è da me e dai denunzianti sottoscritto, avendo dichiarato i testimoni essere analfabeti.\n- **Annotazioni**:\n    - Gangemi Giovanni\n    - Pagano Giovanni\n    - Emmi\n    - (signature)"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "structured",
+      "imageMode": "up2",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1934",
+      "sample": 1,
+      "ok": false,
+      "error": "HTTP 503"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "structured",
+      "imageMode": "up2",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1934",
+      "sample": 2,
+      "ok": false,
+      "error": "429"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "structured",
+      "imageMode": "graybin",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1930",
+      "sample": 1,
+      "ok": true,
+      "fieldScore": 0.7,
+      "criticalScore": 0.6666666666666666,
+      "dice": 0.5890466531440163,
+      "chars": 1932,
+      "missed": [
+        "madre",
+        "coniuge",
+        "luogo"
+      ],
+      "text": "Here's the analysis of the provided image:\n\n**STEP 1 — Describe the page layout in 2 lines (how many acts, where the margins are).**\nThe page contains one complete act. The margins are clearly defined by a thick black line on the left and right, and a thinner line at the top and bottom.\n\n**STEP 2 — List EVERY act as `- Atto <n>: <deceased name>`. Never guess a number you cannot see.**\n- Atto 84: Emmi Girolamo\n\n**STEP 3 — For EACH act transcribe line by line with labels Atto n., Anno, Data, Ora, Ufficiale, Denunzianti, Deceduto (name, eta, professione, residenza, nato), Padre, Madre, Coniuge, Testimoni, Annotazioni.**\n\n- **Atto 84**\n  - **Numero**: 84\n  - **Anno**: L'anno millenovecento trenta\n  - **Data**: addì ventitre di ottobre\n  - **Ora**: a ore undici e minuti dieci, nella Casa Comunale.\n  - **Ufficiale**: Avanti a me Emmi Girolamo Segretario delegato dal Commissario Prefettizio con atto di nullenovecento trenta Ufficiale dello Stato Civile del Comune di Linguaglossa sono comparsi\n  - **Denunzianti**: Gangemi Giovanni di anni trentotto, falegname domiciliato in Linguaglossa, e Pagano Giovanni di anni cinquantadue, guardia domiciliata in Linguaglossa, quali mi han dichiarato che a ore ventidue e minuti dieci di ieri nella casa posta in Via Giotto al numero è morto Emmi Girolamo\n  - **Deceduto (name, eta, professione, residenza, nato)**: Emmi Girolamo di anni sessanta, bracciante residente in Linguaglossa nato in Linguaglossa\n  - **Padre**: Padre: da fu Antonio\n  - **Madre**: Madre: e da Mariti Rosaria\n  - **Coniuge**: Coniuge: (assente)\n  - **Testimoni**: A quest'atto sono stati presenti quali testimoni Ragonese Girolamo di anni sessantuno, becchino, e Catania Antonino di anni quarantasei, becchino, ambi residenti in questo Comune. Letto il presente atto a tutti gli intervenuti e da me e dai denunzianti sottoscritto, avendo dichiarato i testimoni essere analfabeti.\n  - **Annotazioni**: (assente)"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "structured",
+      "imageMode": "graybin",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1930",
+      "sample": 2,
+      "ok": true,
+      "fieldScore": 0.6,
+      "criticalScore": 0.6666666666666666,
+      "dice": 0.5796178343949044,
+      "chars": 1959,
+      "missed": [
+        "ora",
+        "madre",
+        "coniuge",
+        "luogo"
+      ],
+      "text": "Here's the transcription and analysis of the provided civil death register page:\n\n**STEP 1 — Describe the page layout in 2 lines (how many acts, where the margins are).**\nThis page contains one complete act. The main content is on the left side, with a narrow right margin containing the act number and a title.\n\n**STEP 2 — List EVERY act as `- Atto <n>: <deceased name>`. Never guess a number you cannot see.**\n- Atto 84: Emmi Girolamo\n\n**STEP 3 — For EACH act transcribe line by line with labels Atto n., Anno, Data, Ora, Ufficiale, Denunzianti, Deceduto (name, eta, professione, residenza, nato), Padre, Madre, Coniuge, Testimoni, Annotazioni.**\n\n- **Atto n.:** 84\n- **Anno:** L'anno millenovecento trentadue\n- **Data:** , addì ventitre di ottobre\n- **Ora:** a ore undici e minuti dieci , nella Casa Comunale.\n- **Ufficiale:** Avanti a me Emmi dottor. Notario Segretario delegato dal Commissario Prefettizio con atto di nomina del venti corrente\n- **Denunzianti:** Uffiziale dello Stato Civile del Comune di Linguaglossa sono comparsi Gangemi Giovanni di anni trentotto , falegname domiciliato in Linguaglossa , e Pagano Giovanni di anni cinquantadue, guardia domiciliata in Linguaglossa , quali mi han dichiarato che a ore ventitre e minuti dieci di ieri nella casa posta in Via Giotto al numero è morto Emmi Girolamo\n- **Deceduto (name, eta, professione, residenza, nato):** Emmi Girolamo di anni sessanta , bracciante residente in Linguaglossa nato in Linguaglossa\n- **Padre:** , da fu Antonio\n- **Madre:** , e da Marti Rosaria\n- **Coniuge:** , coniugata con Calinga domiciliata in Linguaglossa\n- **Testimoni:** A quest'atto sono stati presenti quali testimoni Ragonese Girolamo di anni ventuno, becchino , e Catania Antonino di anni quarantasei, becchino ambi residenti in questo Comune. Letto il presente atto a tutti gli intervenuti e da me e dai denunzianti sottoscritto, avendo dichiarato i testimoni essere analfabeti.\n- **Annotazioni:** (assente)"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "structured",
+      "imageMode": "graybin",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1934",
+      "sample": 1,
+      "ok": true,
+      "fieldScore": 0.2222222222222222,
+      "criticalScore": 0.4,
+      "dice": 0.564,
+      "chars": 1294,
+      "missed": [
+        "comune_origine",
+        "morte_data",
+        "eta",
+        "professione",
+        "padre",
+        "madre",
+        "luogo"
+      ],
+      "text": "Here's the transcription and description of the page:\n\n**STEP 1 — Page Layout Description:**\nThe page contains two acts, with the first act starting at the top and the second act beginning approximately halfway down the page. Both acts are structured with a left margin for act details and a wider right column for the main body of the text.\n\n**STEP 2 — List of Acts:**\n- Atto 1: Egidio Camillo\n- Atto 2: Giuseppe Angelo\n\n**STEP 3 — Transcription of Each Act:**\n\n**Atto 1:**\n- Atto n.: N° 4\n- Anno: (assente)\n- Data: L'anno millenovecento trentaquattro addì otto il giorno otto\n- Ora: (assente)\n- Ufficiale: (assente)\n- Denunzianti: (assente)\n- Deceduto:\n  - nome: Camillo Egidio\n  - età: (assente)\n  - professione: (assente)\n  - residenza: (assente)\n  - nato: (assente)\n- Padre: (assente)\n- Madre: (assente)\n- Coniuge: (assente)\n- Testimoni: (assente)\n- Annotazioni: (assente)\n\n**Atto 2:**\n- Atto n.: N° 5\n- Anno: (assente)\n- Data: L'anno millenovecento trentaquattro addì otto il giorno otto\n- Ora: (assente)\n- Ufficiale: (assente)\n- Denunzianti: (assente)\n- Deceduto:\n  - nome: Giuseppe Angelo\n  - età: (assente)\n  - professione: (assente)\n  - residenza: (assente)\n  - nato: (assente)\n- Padre: (assente)\n- Madre: (assente)\n- Coniuge: (assente)\n- Testimoni: (assente)\n- Annotazioni: (assente)"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "structured",
+      "imageMode": "graybin",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1934",
+      "sample": 2,
+      "ok": true,
+      "fieldScore": 0.2222222222222222,
+      "criticalScore": 0.4,
+      "dice": 0.609172482552343,
+      "chars": 1294,
+      "missed": [
+        "comune_origine",
+        "morte_data",
+        "eta",
+        "professione",
+        "padre",
+        "madre",
+        "luogo"
+      ],
+      "text": "Here's the transcription and description of the page:\n\n**STEP 1 — Page Layout**\nThe page contains two death acts, each occupying a distinct section. The left margin is used for act numbers and names of the deceased, while the right margin is used for the act number and the name of the official.\n\n**STEP 2 — List of Acts**\n- Atto N° 4: Egidio\n- Atto N° 5: Giuseppina Angiolo\n\n**STEP 3 — Transcription of Acts**\n\n**Atto N° 4**\n- Atto N°: 4\n- Anno: (assente)\n- Data: L'anno millenovecentotrentaquattro addì otto il giorno otto\n- Ora: (assente)\n- Ufficiale: Ufficiale dello Stato Civile del Comune\n- Denunzianti: (assente)\n- Deceduto:\n  - nome: Egidio\n  - età: (assente)\n  - professione: (assente)\n  - residenza: (assente)\n  - nato: (assente)\n- Padre: (assente)\n- Madre: (assente)\n- Coniuge: (assente)\n- Testimoni: (assente)\n- Annotazioni: (assente)\n\n**Atto N° 5**\n- Atto N°: 5\n- Anno: (assente)\n- Data: L'anno millenovecentotrentaquattro addì otto il giorno otto\n- Ora: (assente)\n- Ufficiale: Ufficiale dello Stato Civile del Comune\n- Denunzianti: (assente)\n- Deceduto:\n  - nome: Giuseppina Angiolo\n  - età: (assente)\n  - professione: (assente)\n  - residenza: (assente)\n  - nato: (assente)\n- Padre: (assente)\n- Madre: (assente)\n- Coniuge: (assente)\n- Testimoni: (assente)\n- Annotazioni: (assente)"
+    }
+  ]
+}

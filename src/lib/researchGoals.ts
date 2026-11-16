@@ -57,10 +57,15 @@ const nearbyTownsByLine: Record<string, string[]> = {
 
 const nearbyTownsAll = ['Linguaglossa', 'Fiumefreddo di Sicilia', 'Calatabiano', 'Castiglione di Sicilia', 'Randazzo', 'Piedimonte Etneo', 'Giarre', 'Ascoli Piceno', 'San Benedetto del Tronto'];
 
+const firstWord = (s: string): string => (s.split(/[\s(]/)[0] ?? '').toLowerCase();
+
 const recordStatus = (person: Person, typePrefix: string): 'Found' | 'Searching' | 'Not Found' | undefined => {
   if (!person.records) return undefined;
+  // Match loosely: "Birth (Civil)" and "Birth Record (Population Register)"
+  // are both birth records; "Baptismal Record" is a baptism record.
+  const want = firstWord(typePrefix);
   const found = person.records.find(
-    r => r.type.toLowerCase().startsWith(typePrefix.toLowerCase())
+    r => firstWord(r.type).startsWith(want) || want.startsWith(firstWord(r.type))
   );
   if (!found) return undefined;
   if (found.status === 'Requested' || found.status === 'Searching') return 'Searching';
@@ -83,8 +88,9 @@ const isNotFoundRecord = (person: Person, typePrefix: string): boolean =>
 
 const recordNote = (person: Person, typePrefix: string): string | undefined => {
   if (!person.records) return undefined;
+  const want = firstWord(typePrefix);
   const found = person.records.find(
-    r => r.type.toLowerCase().startsWith(typePrefix.toLowerCase())
+    r => firstWord(r.type).startsWith(want) || want.startsWith(firstWord(r.type))
   );
   return found?.notes;
 };
@@ -97,7 +103,8 @@ const goalStatus = (person: Person, typePrefix: string): 'Found' | 'Searching' |
 };
 
 const antenatiUrl = (comune: string, tipo: string, anno?: string): string => {
-  let url = `https://antenati.cultura.gov.it/search-registry/?comune=${encodeURIComponent(comune)}&tipologia=${tipo}`;
+  // NOTE: the portal's query param is `localita` (older `comune=` links return nothing).
+  let url = `https://antenati.cultura.gov.it/search-registry/?localita=${encodeURIComponent(comune)}&tipologia=${tipo}`;
   if (anno) url += `&anno=${anno}`;
   return url;
 };
@@ -213,16 +220,22 @@ export function generateGoals(person: Person): ResearchGoal[] {
       }
     }
     if (person.deathPlace?.toLowerCase().includes('australia')) {
+      const sweptText = [...(person.notes ?? []), ...(person.records ?? []).map((r) => r.notes ?? '')].join(' ').toLowerCase();
+      // Don't re-suggest sweeps already done and logged on the person.
+      if (!/ryerson/.test(sweptText)) {
       push(
         `1. Open Ryerson Index (link below)\n2. Search: ${person.name}\n3. Try variants: initials, maiden name for women\n4. Note the date, publication, and newspaper reference — then search Trove for the full notice`,
         `https://ryersonindex.net/search.php`,
         'Pending'
       );
+      }
+      if (!/trove/.test(sweptText)) {
       push(
         `1. Open Trove (link below)\n2. Search: "${person.name}"\n3. Filter: Australian newspapers only\n4. Try date range narrowing and name variants if too many results`,
         `https://trove.nla.gov.au/newspaper/search?adv_y=on&l-australian=y&l-word=${encodeURIComponent(person.name)}`,
         'Pending'
       );
+      }
     }
     push(
       `1. Search online cemetery database for ${comune || person.deathPlace || 'the person'}\n2. Try: Find a Grave, BillionGraves, or the comune's own cemetery portal\n3. ${comune ? `For Italian comuni, try the comune website's "Cimitero" or "Servizi al Cittadino" section` : 'Search by full name and death year if known'}`,
@@ -245,13 +258,14 @@ export function generateGoals(person: Person): ResearchGoal[] {
     const decadeStart = Math.floor((birthYear - 5) / 10) * 10;
     push(
       `1. On Antenati, find ${comune} > Indici Decennali (10-year indexes)\n2. Open the index covering ${decadeStart}-${decadeStart + 9}\n3. These aggregate all births in one alphabetical list — much faster than browsing year-by-year\n4. Find ${person.name.split(' ')[0]} and note the year + act number, then jump directly to that act`,
-      `https://antenati.cultura.gov.it/search-registry/?comune=${encodeURIComponent(comune)}&tipologia=indici_decennali`,
+      `https://antenati.cultura.gov.it/search-registry/?localita=${encodeURIComponent(comune)}&tipologia=indici_decennali`,
       'Pending'
     );
   }
 
   // --- NAA / TROVE (for anyone who migrated) ---
-  if (person.migration || person.migration?.voyages?.length) {
+  // Skip when the file is already in hand — the goal would be stale.
+  if ((person.migration || person.migration?.voyages?.length) && !hasFoundRecord(person, 'Immigration File')) {
     push(
       `1. Open NAA RecordSearch (link below)\n2. Search: "${person.name}"\n3. Try narrowing: add a filter for year range or record type (B78 = immigration files)\n4. Look for: passenger lists, alien registration, naturalisation, immigration case files`,
       `https://recordsearch.naa.gov.au`,
@@ -269,7 +283,8 @@ export function generateGoals(person: Person): ResearchGoal[] {
   }
 
   // --- SIBLING / WIDER NETWORK ---
-  if (person.parents.length > 0) {
+  // Only where Antenati actually holds the comune (e.g. NOT San Benedetto).
+  if (person.parents.length > 0 && ante?.available) {
     const parentNames = person.parents.map(id => id.replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase())).join(' + ');
     push(
       `1. On Antenati, browse ${comune || 'the comune'} Nati registers\n2. Search for other children with the SAME parents (${parentNames})\n3. Siblings help confirm parentage and may reveal migration patterns (e.g., one sibling sponsors another)\n4. Log every sibling found with year, act number, and any margin annotations`,
@@ -320,7 +335,7 @@ export function generateGoals(person: Person): ResearchGoal[] {
     });
     push(
       `Browse pre-1866 Borbonic Nati series for Linguaglossa on Antenati`,
-      `https://antenati.cultura.gov.it/search-registry/?comune=Linguaglossa&tipologia=nati`,
+      `https://antenati.cultura.gov.it/search-registry/?localita=Linguaglossa&tipologia=nati`,
       'Pending'
     );
     push(
@@ -344,7 +359,7 @@ export function generateGoals(person: Person): ResearchGoal[] {
   if (person.id === 'gregorio-sgroi' && !hasFoundRecord(person, 'Birth Record')) {
     push(
       `1. On Antenati, open Linguaglossa > Nati\n2. Search years 1847 through 1852 (age 27 at Concetta's birth, 10 Mar 1877)\n3. Start with the index at the back of each year — look for "Sgroi"\n4. When you find Gregorio Sgroi, check: father's name (to confirm right one)`,
-      `https://antenati.cultura.gov.it/search-registry/?comune=Linguaglossa&tipologia=nati`,
+      `https://antenati.cultura.gov.it/search-registry/?localita=Linguaglossa&tipologia=nati`,
       'Pending'
     );
   }
@@ -353,12 +368,12 @@ export function generateGoals(person: Person): ResearchGoal[] {
   if (person.id === 'santa-cali' && !hasFoundRecord(person, 'Birth Record')) {
     push(
       `1. On Antenati, open Linguaglossa > Nati\n2. Search for "Calì" or "Santa Calì" — estimate: born ~1850-1860 (was a mother in 1877)\n3. Check the yearly indexes (last pages of each register)\n4. Her marriage record to Gregorio Sgroi (below) will confirm her parentage`,
-      `https://antenati.cultura.gov.it/search-registry/?comune=Linguaglossa&tipologia=nati`,
+      `https://antenati.cultura.gov.it/search-registry/?localita=Linguaglossa&tipologia=nati`,
       'Pending'
     );
     push(
       `1. On Antenati, open Linguaglossa > Matrimoni\n2. Search ~1869-1876 for "Gregorio Sgroi" × "Santa Calì"\n3. They were married before Concetta was born (Mar 1877)\n4. The marriage act lists both sets of parents for both spouses`,
-      `https://antenati.cultura.gov.it/search-registry/?comune=Linguaglossa&tipologia=matrimoni`,
+      `https://antenati.cultura.gov.it/search-registry/?localita=Linguaglossa&tipologia=matrimoni`,
       'Pending'
     );
   }

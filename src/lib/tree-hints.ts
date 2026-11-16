@@ -113,8 +113,15 @@ function parseRoleName(
   value: string,
   subjectSurname: string
 ): { surname: string; given: string; inferred: boolean } | null {
+  // Strip bracketed/paren notes BEFORE splitting on commas — a note like
+  // "Talamonti Vincenza [provisional ... ambigua G/C/T, ...]" carries commas
+  // that would otherwise survive the split with an unclosed bracket and leak
+  // note words into the name.
+  const clean = (value || '')
+    .replace(/\[[^\]]*\]/g, ' ')
+    .replace(/\([^)]*\)/g, ' ');
   // First segment only — everything after a comma is residence/notes.
-  const head = (value || '').split(/[,;]/)[0];
+  const head = clean.split(/[,;]/)[0];
   const toks = tokensOf(head);
   if (toks.length === 0) return null;
   if (toks.length === 1) {

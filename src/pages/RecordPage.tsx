@@ -1,5 +1,6 @@
 import { useParams, useSearchParams, useNavigate } from 'react-router-dom';
 import { useState, useEffect } from 'react';
+import { parseFamilySearchSection } from '@/lib/record-loader';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
@@ -100,10 +101,18 @@ function FamilySearchPanel({ recordId, frontMatter, body, setStatus }: {
   };
 
   const pdfFile = files.find((f) => /\.pdf$/i.test(f.name))?.name ?? `${recordId}.pdf`;
-  const eventDate = [frontMatter.date, frontMatter.place].filter(Boolean).join(' — ') || '(fill from transcription)';
+  // Prefer the record's own ## FamilySearch block (written at step 4);
+  // fall back to front-matter derivations when the block is absent.
+  const fsBlock = parseFamilySearchSection(body);
+  const eventDate = fsBlock?.eventDate || [frontMatter.date, frontMatter.place].filter(Boolean).join(' — ') || '(fill from transcription)';
   const parteSerie = [frontMatter.parte ? `parte ${frontMatter.parte}` : '', frontMatter.serie ? `serie ${frontMatter.serie}` : ''].filter(Boolean).join(', ');
-  const sourceTitle = `Record — ${frontMatter.comune || ''} ${frontMatter.year || ''}${frontMatter.atto ? `, atto ${frontMatter.atto}` : ''}${parteSerie ? ` (${parteSerie})` : ''}`;
-  const citation = `${frontMatter.comune || ''} ${frontMatter.type || 'record'}${frontMatter.atto ? ` n. ${frontMatter.atto}` : ''}${parteSerie ? `, ${parteSerie}` : ''}${frontMatter.year ? ` (${frontMatter.year})` : ''}${frontMatter.source_office ? `, ${frontMatter.source_office}` : ''}.`;
+  const sourceTitle = fsBlock?.sourceTitle || `Record — ${frontMatter.comune || ''} ${frontMatter.year || ''}${frontMatter.atto ? `, atto ${frontMatter.atto}` : ''}${parteSerie ? ` (${parteSerie})` : ''}`;
+  const citation = fsBlock?.citation || `${frontMatter.comune || ''} ${frontMatter.type || 'record'}${frontMatter.atto ? ` n. ${frontMatter.atto}` : ''}${parteSerie ? `, ${parteSerie}` : ''}${frontMatter.year ? ` (${frontMatter.year})` : ''}${frontMatter.source_office ? `, ${frontMatter.source_office}` : ''}.`;
+  const sourceType = fsBlock?.sourceType || 'Add a Memory → Upload Memory (this file)';
+  const notes = fsBlock?.notes || '';
+  const reason = fsBlock?.reason || '';
+  const vitalTags = fsBlock?.vitalTags || '';
+  const sourceBox = fsBlock?.sourceBox || '';
 
   const markDone = async () => {
     setMarking(true);
@@ -204,19 +213,28 @@ function FamilySearchPanel({ recordId, frontMatter, body, setStatus }: {
         </div>
       </div>
       <div>
-        <div className="text-xs font-bold text-stone-700 mb-1">Step 3 — Fill the "Add Source" form</div>
+        <div className="text-xs font-bold text-stone-700 mb-1">Step 3 — Fill the "Add Source" form, top to bottom</div>
         <div className="space-y-1.5">
-          {[
-            ['Event Date', eventDate],
-            ['Source Title', sourceTitle],
-            ['Citation', citation],
-          ].map(([label, text]) => (
-            <div key={label} className="flex items-center gap-2 text-xs">
-              <span className="w-24 shrink-0 font-semibold text-stone-600">{label}:</span>
-              <code className="flex-1 bg-white border border-stone-200 rounded px-2 py-1 truncate">{text}</code>
-              <Button size="sm" variant="outline" className="text-xs h-7 px-2" onClick={() => copy(label, text)}>
-                {copied === label ? 'Copied \u2713' : 'Copy'}
-              </Button>
+          {(
+            [
+              ['Date', eventDate],
+              ['Title', sourceTitle],
+              ['Source Type', sourceType],
+              ['Where The Record Is Found (Citation)', citation],
+              ...(notes ? [['Describe The Record (Notes)', notes]] : []),
+              ...(reason ? [['Reason to Attach Source', reason]] : []),
+              ...(vitalTags ? [['Vital Tags — tick these', vitalTags]] : []),
+              ...(sourceBox ? [['Add Source to My Source Box', sourceBox]] : []),
+            ] as [string, string][]
+          ).map(([label, text]) => (
+            <div key={label}>
+              <div className="flex items-center gap-2 text-xs">
+                <span className="w-48 shrink-0 font-semibold text-stone-600">{label}:</span>
+                <Button size="sm" variant="outline" className="text-xs h-7 px-2 ml-auto" onClick={() => copy(label, text)}>
+                  {copied === label ? 'Copied \u2713' : 'Copy'}
+                </Button>
+              </div>
+              <pre className="mt-1 whitespace-pre-wrap bg-white border border-stone-200 rounded px-2 py-1 text-xs text-stone-800 font-sans max-h-40 overflow-auto">{text}</pre>
             </div>
           ))}
         </div>

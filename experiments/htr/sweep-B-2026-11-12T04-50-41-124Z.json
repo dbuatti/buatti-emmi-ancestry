@@ -1,0 +1,675 @@
+{
+  "stage": "B",
+  "when": "2026-11-12T04:50:41.140Z",
+  "results": [
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "naive",
+      "imageMode": "full",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1930",
+      "sample": 1,
+      "ok": true,
+      "fieldScore": 0.5,
+      "criticalScore": 0.16666666666666666,
+      "dice": 0.7367853290183387,
+      "chars": 1273,
+      "missed": [
+        "anno",
+        "eta",
+        "padre",
+        "madre",
+        "coniuge"
+      ],
+      "text": "Here's the transcription of the Italian civil registry act:\n\n- Numero: 84\n- L'anno millenovecentosettantaquattro, addì: ventitre\n- di: ottobre\n- a ore: undici\n- e minuti: dieci\n- nella Casa Comunale.\n- Avanti a me: Emmi Girolamo dottore\n- Uffiziale dello Stato Civile del Comune di: Girifalco\n- sono comparsi:\n- Gangemi Giovanni\n- di anni: trentotto\n- * falegname\n- domiciliato in: Girifalco\n- e: Stefano Giovanni\n- di anni: cinquantadue\n- * muratore\n- domiciliato in: Girifalco\n- quali mi\n- han dichiarato che a ore: ventidue\n- e minuti: dieci\n- di: ieri\n- nella casa\n- posta in: Via Sciotto\n- al numero: 19\n- è morto: Emmi G.\n- di sesso: maschio\n- di anni: quaranta\n- * bracciante\n- residente in: Girifalco\n- nato in: Girifalco\n- da: fu Antonio\n- e da: fu Patti Rosaria\n- * bracciante\n- domiciliato in: Girifalco\n- * casalinga\n- domiciliata in: Via Girifalco\n- *** Marito di: Gioi Colletta\n- A quest'atto sono stati presenti quali testimoni: Ragone Gioia\n- di anni: ventuno\n- * bracciante\n- e: Catarinaro Antonio\n- di anni: quarantasei\n- * bracciante\n- ambi residenti in questo Comune. Letto il presente atto a tutti\n- gli intervenuti: si è da me e dai denunzianti sottoscritto, avendo dichia\n- rato i testimoni essere analfabeti\n- Gangemi Giovanni\n- Ragone Gioia\n- Nullo"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "naive",
+      "imageMode": "full",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1930",
+      "sample": 2,
+      "ok": true,
+      "fieldScore": 0.4,
+      "criticalScore": 0.16666666666666666,
+      "dice": 0.7282266526757608,
+      "chars": 1329,
+      "missed": [
+        "anno",
+        "eta",
+        "professione",
+        "padre",
+        "madre",
+        "coniuge"
+      ],
+      "text": "Here's the transcription of the Italian civil registry act:\n\n- Numero: 84\n- L'anno millenovecento: settanta otto\n- addì: ventitre\n- di: ottobre\n- a ore: undici\n- e minuti: dieci\n- nella Casa Comunale.\n- Avanti a me: Emmi Girolamo dottore Segretario delegato dal Commissario\n- Straordinario atto che millenovecento settanta\n- Uffiziale dello Stato Civile del Comune di: Girapagna\n- sono comparsi:\n- Gangemi Giovanni\n- di anni: trentotto\n- * falegname\n- domiciliato in: Girapagna\n- e: Stefano Giovanni\n- di anni: cinquantadue\n- * giardiniere\n- domiciliato in: Girapagna\n- quali mi\n- han dichiarato che a ore: ventidue\n- e minuti: dieci\n- di: ieri\n- nella casa\n- posta in: Via Sciotto\n- al numero: [?]\n- è morto: Emmi Girolamo\n- di anni: novanta\n- * falegname\n- residente in:\n- Girapagna\n- nato in: Girapagna\n- da: fu Antonio\n- * falegname\n- e da: fu Patti Rosaria\n- * casalinga\n- domiciliata in: Via Girapagna\n- *** Marito di: Girolamo Colletta\n- A quest'atto sono stati presenti quali testimoni: Ragonese Girolamo\n- di anni: ventuno\n- * becchino\n- e: Catalano Antonio\n- di anni:\n- quarantasei\n- * becchino\n- ambi residenti in questo Comune. Letto il presente atto a tutti\n- gli intervenuti: si è da me e dai denunzianti sottoscritto avendo dichia\n- rato i testimoni essere analfabeti\n- Gangemi Giovanni\n- Ragonese Girolamo\n- Nullo"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "naive",
+      "imageMode": "full",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1934",
+      "sample": 1,
+      "ok": true,
+      "fieldScore": 0,
+      "criticalScore": 0,
+      "dice": 0.13125237913970308,
+      "chars": 13876,
+      "missed": [
+        "atto",
+        "anno",
+        "comune_origine",
+        "morte_data",
+        "eta",
+        "professione",
+        "padre",
+        "madre",
+        "luogo"
+      ],
+      "text": "- **Parte II. (Serie C)**\n- **Giuliano Sigillo**: L'anno milleottocento settantatre il giorno\n- **Giuliano Sigillo**: dieci di Gennaio, alle ore nove e minuti quindici, nella\n- **Giuliano Sigillo**: Casa Comunale.\n- **Giuliano Sigillo**: Avanti di me Pasquale Sigillo, delegato dal Sindaco con atto\n- **Giuliano Sigillo**: del ventotto Dicembre milleottocento settantadue, approvato\n- **Giuliano Sigillo**: dall'Ufficiale dello Stato Civile del Comune di S. Quirico\n- **Giuliano Sigillo**: d'Orcia, giusta la disposizione contenuta nell'articolo\n- **Giuliano Sigillo**: settantuno della legge sullo Stato Civile, sono comparsi\n- **Giuliano Sigillo**: Giuliano Sigillo, di anni venticinque, contadino, domiciliato\n- **Giuliano Sigillo**: in questo Comune, e che ha dichiarato di essere il padre\n- **Giuliano Sigillo**: del bambino che presento, e che è nato da lui e da\n- **Giuliano Sigillo**: Maria Sigillo, sua moglie, di anni venticinque, contadina\n- **Giuliano Sigillo**: domiciliata in questo Comune, nella casa posta in\n- **Giuliano Sigillo**: questo Comune, il giorno otto del corrente mese, alle\n- **Giuliano Sigillo**: ore otto e minuti trenta.\n- **Giuliano Sigillo**: Il medesimo ha inoltre dichiarato di dare al bambino\n- **Giuliano Sigillo**: il nome di Giuliano.\n- **Giuliano Sigillo**: A quanto sopra, sono stati presenti, quali testimoni,\n- **Giuliano Sigillo**: Giuseppe Sigillo, di anni cinquantacinque, contadino,\n- **Giuliano Sigillo**: domiciliato in questo Comune, e che ha dichiarato di\n- **Giuliano Sigillo**: essere il nonno del bambino, e Luigi Sigillo, di anni\n- **Giuliano Sigillo**: cinquantacinque, contadino, domiciliato in questo Comune.\n- **Giuliano Sigillo**: Il presente atto è stato letto ai comparenti ed ai\n- **Giuliano Sigillo**: testimoni, i quali, ad eccezione del padre, che ha\n- **Giuliano Sigillo**: dichiarato di non sapere scrivere, lo hanno sottoscritto\n- **Giuliano Sigillo**: con me.\n- **Giuliano Sigillo**: Pasquale Sigillo\n- **Giuliano Sigillo**: Luigi Sigillo\n- **Giuliano Sigillo**: Giuseppe Sigillo\n- **Giuliano Sigillo**: M. La Berg\n- **Giuliano Sigillo**: L'anno milleottocento settantatre il giorno undici\n- **Giuliano Sigillo**: di Gennaio, alle ore dieci e minuti quindici, nella\n- **Giuliano Sigillo**: Casa Comunale.\n- **Giuliano Sigillo**: Avanti di me Pasquale Sigillo, delegato dal Sindaco con atto\n- **Giuliano Sigillo**: del ventotto Dicembre milleottocento settantadue, approvato\n- **Giuliano Sigillo**: dall'Ufficiale dello Stato Civile del Comune di S. Quirico\n- **Giuliano Sigillo**: d'Orcia, giusta la disposizione contenuta nell'articolo\n- **Giuliano Sigillo**: settantuno della legge sullo Stato Civile, sono comparsi\n- **Giuliano Sigillo**: Giuliano Sigillo, di anni venticinque, contadino, domiciliato\n- **Giuliano Sigillo**: in questo Comune, e che ha dichiarato di essere il padre\n- **Giuliano Sigillo**: del bambino che presento, e che è nato da lui e da\n- **Giuliano Sigillo**: Maria Sigillo, sua moglie, di anni venticinque, contadina\n- **Giuliano Sigillo**: domiciliata in questo Comune, nella casa posta in\n- **Giuliano Sigillo**: questo Comune, il giorno otto del corrente mese, alle\n- **Giuliano Sigillo**: ore otto e minuti trenta.\n- **Giuliano Sigillo**: Il medesimo ha inoltre dichiarato di dare al bambino\n- **Giuliano Sigillo**: il nome di Giuliano.\n- **Giuliano Sigillo**: A quanto sopra, sono stati presenti, quali testimoni,\n- **Giuliano Sigillo**: Giuseppe Sigillo, di anni cinquantacinque, contadino,\n- **Giuliano Sigillo**: domiciliato in questo Comune, e che ha dichiarato di\n- **Giuliano Sigillo**: essere il nonno del bambino, e Luigi Sigillo, di anni\n- **Giuliano Sigillo**: cinquantacinque, contadino, domiciliato in questo Comune.\n- **Giuliano Sigillo**: Il presente atto è stato letto ai comparenti ed ai\n- **Giuliano Sigillo**: testimoni, i quali, ad eccezione del padre, che ha\n- **Giuliano Sigillo**: dichiarato di non sapere scrivere, lo hanno sottoscritto\n- **Giuliano Sigillo**: con me.\n- **Giuliano Sigillo**: Pasquale Sigillo\n- **Giuliano Sigillo**: Luigi Sigillo\n- **Giuliano Sigillo**: Giuseppe Sigillo\n- **Giuliano Sigillo**: M. La Berg\n- **Giuliano Sigillo**: L'anno milleottocento settantatre il giorno undici\n- **Giuliano Sigillo**: di Gennaio, alle ore dieci e minuti quindici, nella\n- **Giuliano Sigillo**: Casa Comunale.\n- **Giuliano Sigillo**: Avanti di me Pasquale Sigillo, delegato dal Sindaco con atto\n- **Giuliano Sigillo**: del ventotto Dicembre milleottocento settantadue, approvato\n- **Giuliano Sigillo**: dall'Ufficiale dello Stato Civile del Comune di S. Quirico\n- **Giuliano Sigillo**: d'Orcia, giusta la disposizione contenuta nell'articolo\n- **Giuliano Sigillo**: settantuno della legge sullo Stato Civile, sono comparsi\n- **Giuliano Sigillo**: Giuliano Sigillo, di anni venticinque, contadino, domiciliato\n- **Giuliano Sigillo**: in questo Comune, e che ha dichiarato di essere il padre\n- **Giuliano Sigillo**: del bambino che presento, e che è nato da lui e da\n- **Giuliano Sigillo**: Maria Sigillo, sua moglie, di anni venticinque, contadina\n- **Giuliano Sigillo**: domiciliata in questo Comune, nella casa posta in\n- **Giuliano Sigillo**: questo Comune, il giorno otto del corrente mese, alle\n- **Giuliano Sigillo**: ore otto e minuti trenta.\n- **Giuliano Sigillo**: Il medesimo ha inoltre dichiarato di dare al bambino\n- **Giuliano Sigillo**: il nome di Giuliano.\n- **Giuliano Sigillo**: A quanto sopra, sono stati presenti, quali testimoni,\n- **Giuliano Sigillo**: Giuseppe Sigillo, di anni cinquantacinque, contadino,\n- **Giuliano Sigillo**: domiciliato in questo Comune, e che ha dichiarato di\n- **Giuliano Sigillo**: essere il nonno del bambino, e Luigi Sigillo, di anni\n- **Giuliano Sigillo**: cinquantacinque, contadino, domiciliato in questo Comune.\n- **Giuliano Sigillo**: Il presente atto è stato letto ai comparenti ed ai\n- **Giuliano Sigillo**: testimoni, i quali, ad eccezione del padre, che ha\n- **Giuliano Sigillo**: dichiarato di non sapere scrivere, lo hanno sottoscritto\n- **Giuliano Sigillo**: con me.\n- **Giuliano Sigillo**: Pasquale Sigillo\n- **Giuliano Sigillo**: Luigi Sigillo\n- **Giuliano Sigillo**: Giuseppe Sigillo\n- **Giuliano Sigillo**: M. La Berg\n- **Giuliano Sigillo**: L'anno milleottocento settantatre il giorno undici\n- **Giuliano Sigillo**: di Gennaio, alle ore dieci e minuti quindici, nella\n- **Giuliano Sigillo**: Casa Comunale.\n- **Giuliano Sigillo**: Avanti di me Pasquale Sigillo, delegato dal Sindaco con atto\n- **Giuliano Sigillo**: del ventotto Dicembre milleottocento settantadue, approvato\n- **Giuliano Sigillo**: dall'Ufficiale dello Stato Civile del Comune di S. Quirico\n- **Giuliano Sigillo**: d'Orcia, giusta la disposizione contenuta nell'articolo\n- **Giuliano Sigillo**: settantuno della legge sullo Stato Civile, sono comparsi\n- **Giuliano Sigillo**: Giuliano Sigillo, di anni venticinque, contadino, domiciliato\n- **Giuliano Sigillo**: in questo Comune, e che ha dichiarato di essere il padre\n- **Giuliano Sigillo**: del bambino che presento, e che è nato da lui e da\n- **Giuliano Sigillo**: Maria Sigillo, sua moglie, di anni venticinque, contadina\n- **Giuliano Sigillo**: domiciliata in questo Comune, nella casa posta in\n- **Giuliano Sigillo**: questo Comune, il giorno otto del corrente mese, alle\n- **Giuliano Sigillo**: ore otto e minuti trenta.\n- **Giuliano Sigillo**: Il medesimo ha inoltre dichiarato di dare al bambino\n- **Giuliano Sigillo**: il nome di Giuliano.\n- **Giuliano Sigillo**: A quanto sopra, sono stati presenti, quali testimoni,\n- **Giuliano Sigillo**: Giuseppe Sigillo, di anni cinquantacinque, contadino,\n- **Giuliano Sigillo**: domiciliato in questo Comune, e che ha dichiarato di\n- **Giuliano Sigillo**: essere il nonno del bambino, e Luigi Sigillo, di anni\n- **Giuliano Sigillo**: cinquantacinque, contadino, domiciliato in questo Comune.\n- **Giuliano Sigillo**: Il presente atto è stato letto ai comparenti ed ai\n- **Giuliano Sigillo**: testimoni, i quali, ad eccezione del padre, che ha\n- **Giuliano Sigillo**: dichiarato di non sapere scrivere, lo hanno sottoscritto\n- **Giuliano Sigillo**: con me.\n- **Giuliano Sigillo**: Pasquale Sigillo\n- **Giuliano Sigillo**: Luigi Sigillo\n- **Giuliano Sigillo**: Giuseppe Sigillo\n- **Giuliano Sigillo**: M. La Berg\n- **Giuliano Sigillo**: L'anno milleottocento settantatre il giorno undici\n- **Giuliano Sigillo**: di Gennaio, alle ore dieci e minuti quindici, nella\n- **Giuliano Sigillo**: Casa Comunale.\n- **Giuliano Sigillo**: Avanti di me Pasquale Sigillo, delegato dal Sindaco con atto\n- **Giuliano Sigillo**: del ventotto Dicembre milleottocento settantadue, approvato\n- **Giuliano Sigillo**: dall'Ufficiale dello Stato Civile del Comune di S. Quirico\n- **Giuliano Sigillo**: d'Orcia, giusta la disposizione contenuta nell'articolo\n- **Giuliano Sigillo**: settantuno della legge sullo Stato Civile, sono comparsi\n- **Giuliano Sigillo**: Giuliano Sigillo, di anni venticinque, contadino, domiciliato\n- **Giuliano Sigillo**: in questo Comune, e che ha dichiarato di essere il padre\n- **Giuliano Sigillo**: del bambino che presento, e che è nato da lui e da\n- **Giuliano Sigillo**: Maria Sigillo, sua moglie, di anni venticinque, contadina\n- **Giuliano Sigillo**: domiciliata in questo Comune, nella casa posta in\n- **Giuliano Sigillo**: questo Comune, il giorno otto del corrente mese, alle\n- **Giuliano Sigillo**: ore otto e minuti trenta.\n- **Giuliano Sigillo**: Il medesimo ha inoltre dichiarato di dare al bambino\n- **Giuliano Sigillo**: il nome di Giuliano.\n- **Giuliano Sigillo**: A quanto sopra, sono stati presenti, quali testimoni,\n- **Giuliano Sigillo**: Giuseppe Sigillo, di anni cinquantacinque, contadino,\n- **Giuliano Sigillo**: domiciliato in questo Comune, e che ha dichiarato di\n- **Giuliano Sigillo**: essere il nonno del bambino, e Luigi Sigillo, di anni\n- **Giuliano Sigillo**: cinquantacinque, contadino, domiciliato in questo Comune.\n- **Giuliano Sigillo**: Il presente atto è stato letto ai comparenti ed ai\n- **Giuliano Sigillo**: testimoni, i quali, ad eccezione del padre, che ha\n- **Giuliano Sigillo**: dichiarato di non sapere scrivere, lo hanno sottoscritto\n- **Giuliano Sigillo**: con me.\n- **Giuliano Sigillo**: Pasquale Sigillo\n- **Giuliano Sigillo**: Luigi Sigillo\n- **Giuliano Sigillo**: Giuseppe Sigillo\n- **Giuliano Sigillo**: M. La Berg\n- **Giuliano Sigillo**: L'anno milleottocento settantatre il giorno undici\n- **Giuliano Sigillo**: di Gennaio, alle ore dieci e minuti quindici, nella\n- **Giuliano Sigillo**: Casa Comunale.\n- **Giuliano Sigillo**: Avanti di me Pasquale Sigillo, delegato dal Sindaco con atto\n- **Giuliano Sigillo**: del ventotto Dicembre milleottocento settantadue, approvato\n- **Giuliano Sigillo**: dall'Ufficiale dello Stato Civile del Comune di S. Quirico\n- **Giuliano Sigillo**: d'Orcia, giusta la disposizione contenuta nell'articolo\n- **Giuliano Sigillo**: settantuno della legge sullo Stato Civile, sono comparsi\n- **Giuliano Sigillo**: Giuliano Sigillo, di anni venticinque, contadino, domiciliato\n- **Giuliano Sigillo**: in questo Comune, e che ha dichiarato di essere il padre\n- **Giuliano Sigillo**: del bambino che presento, e che è nato da lui e da\n- **Giuliano Sigillo**: Maria Sigillo, sua moglie, di anni venticinque, contadina\n- **Giuliano Sigillo**: domiciliata in questo Comune, nella casa posta in\n- **Giuliano Sigillo**: questo Comune, il giorno otto del corrente mese, alle\n- **Giuliano Sigillo**: ore otto e minuti trenta.\n- **Giuliano Sigillo**: Il medesimo ha inoltre dichiarato di dare al bambino\n- **Giuliano Sigillo**: il nome di Giuliano.\n- **Giuliano Sigillo**: A quanto sopra, sono stati presenti, quali testimoni,\n- **Giuliano Sigillo**: Giuseppe Sigillo, di anni cinquantacinque, contadino,\n- **Giuliano Sigillo**: domiciliato in questo Comune, e che ha dichiarato di\n- **Giuliano Sigillo**: essere il nonno del bambino, e Luigi Sigillo, di anni\n- **Giuliano Sigillo**: cinquantacinque, contadino, domiciliato in questo Comune.\n- **Giuliano Sigillo**: Il presente atto è stato letto ai comparenti ed ai\n- **Giuliano Sigillo**: testimoni, i quali, ad eccezione del padre, che ha\n- **Giuliano Sigillo**: dichiarato di non sapere scrivere, lo hanno sottoscritto\n- **Giuliano Sigillo**: con me.\n- **Giuliano Sigillo**: Pasquale Sigillo\n- **Giuliano Sigillo**: Luigi Sigillo\n- **Giuliano Sigillo**: Giuseppe Sigillo\n- **Giuliano Sigillo**: M. La Berg\n- **Giuliano Sigillo**: L'anno milleottocento settantatre il giorno undici\n- **Giuliano Sigillo**: di Gennaio, alle ore dieci e minuti quindici, nella\n- **Giuliano Sigillo**: Casa Comunale.\n- **Giuliano Sigillo**: Avanti di me Pasquale Sigillo, delegato dal Sindaco con atto\n- **Giuliano Sigillo**: del ventotto Dicembre milleottocento settantadue, approvato\n- **Giuliano Sigillo**: dall'Ufficiale dello Stato Civile del Comune di S. Quirico\n- **Giuliano Sigillo**: d'Orcia, giusta la disposizione contenuta nell'articolo\n- **Giuliano Sigillo**: settantuno della legge sullo Stato Civile, sono comparsi\n- **Giuliano Sigillo**: Giuliano Sigillo, di anni venticinque, contadino, domiciliato\n- **Giuliano Sigillo**: in questo Comune, e che ha dichiarato di essere il padre\n- **Giuliano Sigillo**: del bambino che presento, e che è nato da lui e da\n- **Giuliano Sigillo**: Maria Sigillo, sua moglie, di anni venticinque, contadina\n- **Giuliano Sigillo**: domiciliata in questo Comune, nella casa posta in\n- **Giuliano Sigillo**: questo Comune, il giorno otto del corrente mese, alle\n- **Giuliano Sigillo**: ore otto e minuti trenta.\n- **Giuliano Sigillo**: Il medesimo ha inoltre dichiarato di dare al bambino\n- **Giuliano Sigillo**: il nome di Giuliano.\n- **Giuliano Sigillo**: A quanto sopra, sono stati presenti, quali testimoni,\n- **Giuliano Sigillo**: Giuseppe Sigillo, di anni cinquantacinque, contadino,\n- **Giuliano Sigillo**: domiciliato in questo Comune, e che ha dichiarato"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "naive",
+      "imageMode": "full",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1934",
+      "sample": 2,
+      "ok": true,
+      "fieldScore": 0,
+      "criticalScore": 0,
+      "dice": 0.415684264479754,
+      "chars": 3483,
+      "missed": [
+        "atto",
+        "anno",
+        "comune_origine",
+        "morte_data",
+        "eta",
+        "professione",
+        "padre",
+        "madre",
+        "luogo"
+      ],
+      "text": "- **Parte II. (Serie C)**\n- **Giuliano Sigillo**: L'anno milleottocento settantatre il giorno\n- **Giuliano Sigillo**: dieci di Gennaio ad ore dieci e minuti quindici, nella\n- **Giuliano Sigillo**: Casa Comunale. Innanzi a me Sigillo Giuliano\n- **Giuliano Sigillo**: Uffiziale dello Stato Civile del Comune di\n- **Giuliano Sigillo**: S. Quirico d'Orcia, sono comparsi\n- **Giuliano Sigillo**: il Sig. Michele della Ripa, di anni settantaquattro,\n- **Giuliano Sigillo**: proprietario, domiciliato in questo Comune,\n- **Giuliano Sigillo**: e il Sig. Raffaele dello Stato, di anni cinquantasei,\n- **Giuliano Sigillo**: proprietario, domiciliato in questo Comune,\n- **Giuliano Sigillo**: i quali mi hanno dichiarato che alle ore\n- **Giuliano Sigillo**: otto e minuti trenta del giorno otto del corrente\n- **Giuliano Sigillo**: mese, nella casa posta in questo Comune,\n- **Giuliano Sigillo**: al numero civico venti, è morto\n- **Giuliano Sigillo**: M. La Berg, di anni settantaquattro,\n- **Giuliano Sigillo**: di professione proprietario, domiciliato in questo\n- **Giuliano Sigillo**: Comune, nato in questo Comune, figlio\n- **Giuliano Sigillo**: del fu Sig. [?] e della fu Sig. [?],\n- **Giuliano Sigillo**: vedovo della fu Sig. [?].\n- **Giuliano Sigillo**: A tale dichiarazione sono stati presenti\n- **Giuliano Sigillo**: il Sig. [?] di anni cinquantasei,\n- **Giuliano Sigillo**: proprietario, domiciliato in questo Comune,\n- **Giuliano Sigillo**: e il Sig. [?] di anni cinquantasei,\n- **Giuliano Sigillo**: proprietario, domiciliato in questo Comune,\n- **Giuliano Sigillo**: i quali hanno sottoscritto con me il presente\n- **Giuliano Sigillo**: atto, dopo averlo letto e trovato conforme\n- **Giuliano Sigillo**: alla dichiarazione.\n- **Giuliano Sigillo**: [?]\n- **Giuliano Sigillo**: L'anno milleottocento settantatre il giorno\n- **Giuliano Sigillo**: dieci di Gennaio ad ore dieci e minuti quindici, nella\n- **Giuliano Sigillo**: Casa Comunale. Innanzi a me Sigillo Giuliano\n- **Giuliano Sigillo**: Uffiziale dello Stato Civile del Comune di\n- **Giuliano Sigillo**: S. Quirico d'Orcia, sono comparsi\n- **Giuliano Sigillo**: il Sig. Michele della Ripa, di anni settantaquattro,\n- **Giuliano Sigillo**: proprietario, domiciliato in questo Comune,\n- **Giuliano Sigillo**: e il Sig. Raffaele dello Stato, di anni cinquantasei,\n- **Giuliano Sigillo**: proprietario, domiciliato in questo Comune,\n- **Giuliano Sigillo**: i quali mi hanno dichiarato che alle ore\n- **Giuliano Sigillo**: otto e minuti trenta del giorno otto del corrente\n- **Giuliano Sigillo**: mese, nella casa posta in questo Comune,\n- **Giuliano Sigillo**: al numero civico venti, è morto\n- **Giuliano Sigillo**: M. La Berg, di anni settantaquattro,\n- **Giuliano Sigillo**: di professione proprietario, domiciliato in questo\n- **Giuliano Sigillo**: Comune, nato in questo Comune, figlio\n- **Giuliano Sigillo**: del fu Sig. [?] e della fu Sig. [?],\n- **Giuliano Sigillo**: vedovo della fu Sig. [?].\n- **Giuliano Sigillo**: A tale dichiarazione sono stati presenti\n- **Giuliano Sigillo**: il Sig. [?] di anni cinquantasei,\n- **Giuliano Sigillo**: proprietario, domiciliato in questo Comune,\n- **Giuliano Sigillo**: e il Sig. [?] di anni cinquantasei,\n- **Giuliano Sigillo**: proprietario, domiciliato in questo Comune,\n- **Giuliano Sigillo**: i quali hanno sottoscritto con me il presente\n- **Giuliano Sigillo**: atto, dopo averlo letto e trovato conforme\n- **Giuliano Sigillo**: alla dichiarazione.\n- **Giuliano Sigillo**: [?]"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "structured",
+      "imageMode": "full",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1930",
+      "sample": 1,
+      "ok": true,
+      "fieldScore": 0.6,
+      "criticalScore": 0.5,
+      "dice": 0.6578827805542935,
+      "chars": 1577,
+      "missed": [
+        "eta",
+        "professione",
+        "madre",
+        "coniuge"
+      ],
+      "text": "Here's the transcription and description of the civil death register page:\n\n**STEP 1 — Describe the page layout:**\nThis page contains one civil death act, numbered 84, with a wide left margin for annotations and a narrow right margin.\n\n**STEP 2 — List EVERY act:**\n- Atto 84: Emmi Egidio\n\n**STEP 3 — For EACH act transcribe line by line:**\n\n**Atto 84**\n- Anno: L'anno millenovecento trenta, addì ventitre di ottobre\n- Data: (assente)\n- Ora: a ore undici e minuti dieci, nella Casa Comunale.\n- Ufficiale: Avanti a me Emmi dottor Rosario Segretario delegato dal Commissario Prefettizio, atto che mille novecento trenta\n- Denunzianti: Ufficiale dello Stato Civile del Comune di Linguaglossa sono comparsi Gangemi Giovanni, di anni trentotto, falegname domiciliato in Linguaglossa, e Stefano Giovanni\n- Deceduto: di anni cinquantadue, muratore, domiciliato in Linguaglossa, quali mi han dichiarato che a ore ventidue e minuti dieci nella casa posta in Via Sciotto al numero è morto Emmi Egidio\n- Deceduto (eta): di anni novanta\n- Deceduto (professione): (assente)\n- Deceduto (residenza): residente in Linguaglossa\n- Deceduto (nato): nato in Linguaglossa\n- Padre: da fu Antonino\n- Madre: e da fu Marti Rosaria\n- Coniuge: celibe\n- Testimoni: A quest'atto sono stati presenti quali testimoni Ragonese Egidio di anni cinquantuno, becchino, e Catalano Antonino di anni quarantasei, becchino, ambi residenti in questo Comune. Letto il presente atto a tutti gli intervenuti, e da me e dai denunzianti sottoscritto, avendo dichiarato i testimoni essere analfabeti.\n- Annotazioni: (assente)"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "structured",
+      "imageMode": "full",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1930",
+      "sample": 2,
+      "ok": true,
+      "fieldScore": 0.6,
+      "criticalScore": 0.5,
+      "dice": 0.6499552372426142,
+      "chars": 1613,
+      "missed": [
+        "eta",
+        "professione",
+        "madre",
+        "coniuge"
+      ],
+      "text": "Here's the transcription and description of the civil death register page:\n\n**STEP 1: Page Layout**\nThis page contains one civil death act. The main content is centered on the page, with a vertical margin on the right side for additional information or annotations.\n\n**STEP 2: List of Acts**\n- Atto 84: Emmi Egidio\n\n**STEP 3: Transcription of Act 84**\n\n**Atto 84**\n- Anno: L'anno millenovecento trenta, addì ventitre di ottobre\n- Data: (assente)\n- Ora: a ore undici e minuti dieci, nella Casa Comunale.\n- Ufficiale: Avanti a me Emmi dottor Rosario Segretario delegato dal Commissario Prefettizio atto che millenovecento trenta Ufficiale dello Stato Civile del Comune di Linguaglossa sono comparsi Gangemi Giovanni, di anni trentotto, falegname domiciliato in Linguaglossa, e Alfano Giovanni di anni cinquantadue, muratore domiciliato in Linguaglossa, quali mi\n- Denunzianti: han dichiarato che a ore ventidue e minuti dieci nella casa posta in Via Sciotto al numero è morto Emmi Egidio\n- Deceduto:\n    - nome: Emmi Egidio\n    - età: di anni quaranta\n    - professione: manovale\n    - residenza: residente in Linguaglossa\n    - nato: nato in Linguaglossa\n- Padre: da fu Antonino\n- Madre: e da fu Marti Rosaria\n- Coniuge: (assente)\n- Testimoni: A quest'atto sono stati presenti quali testimoni Ragonese Egidio di anni quarantuno, becchino, e Catalano Antonino di anni quarantasei, becchino ambi residenti in questo Comune. Letto il presente atto a tutti gli intervenuti si è da me e dai denunzianti sottoscritto, avendo dichiarato i testimoni essere analfabeti.\n- Annotazioni: Gangemi Giovanni Ragonese Egidio Melle"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "structured",
+      "imageMode": "full",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1934",
+      "sample": 1,
+      "ok": true,
+      "fieldScore": 0.2222222222222222,
+      "criticalScore": 0.4,
+      "dice": 0.6364674533688618,
+      "chars": 1863,
+      "missed": [
+        "comune_origine",
+        "morte_data",
+        "eta",
+        "professione",
+        "padre",
+        "madre",
+        "luogo"
+      ],
+      "text": "Here's the transcription of the Italian civil death register page:\n\n**STEP 1 — Page Layout**\nThe page contains two acts, each occupying a separate column. The left column is for the act itself, and the right column is for marginal annotations.\n\n**STEP 2 — List of Acts**\n- Atto 194: Giuseppa Epifanio\n- Atto 195: Giuseppina Giglio\n\n**STEP 3 — Transcription of Acts**\n\n**Atto 194**\n- Atto 194:\n- Anno: Millenovecentotrentaquattro\n- Data: il giorno tredici del mese di novembre\n- Ora: alle ore nove, nella Casa Comunale\n- Ufficiale: Io La Rosa Michele delegato dal Podestà\n- Denunzianti: con atto millenovecentotrentaquattro, approvato, Ufficiale dello Stato Civile del Comune di Linguaglossa, avendo ricevuto la dichiarazione di morte fatta da Giuseppa Epifanio, di anni sessantaquattro, contadina, residente in Linguaglossa, figlia del fu Giuseppe e della fu Maria [?]\n- Deceduto: Giuseppa Epifanio, di anni sessantaquattro, contadina, residente in Linguaglossa, nata in Linguaglossa\n- Padre: del fu Giuseppe\n- Madre: della fu Maria [?]\n- Coniuge: (assente)\n- Testimoni: (assente)\n- Annotazioni: (assente)\n\n**Atto 195**\n- Atto 195:\n- Anno: Millenovecentotrentaquattro\n- Data: il giorno tredici del mese di novembre\n- Ora: alle ore dieci e minuti quindici, nella Casa Comunale\n- Ufficiale: Io La Rosa Michele delegato dal Podestà\n- Denunzianti: con atto millenovecentotrentaquattro, approvato, Ufficiale dello Stato Civile del Comune di Linguaglossa, avendo ricevuto la dichiarazione di morte fatta da Giuseppina Giglio, di anni sessantaquattro, contadina, residente in Linguaglossa, figlia del fu Giuseppe e della fu Maria [?]\n- Deceduto: Giuseppina Giglio, di anni sessantaquattro, contadina, residente in Linguaglossa, nata in Linguaglossa\n- Padre: del fu Giuseppe\n- Madre: della fu Maria [?]\n- Coniuge: (assente)\n- Testimoni: (assente)\n- Annotazioni: (assente)"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "structured",
+      "imageMode": "full",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1934",
+      "sample": 2,
+      "ok": true,
+      "fieldScore": 0.1111111111111111,
+      "criticalScore": 0.2,
+      "dice": 0.6676204101096805,
+      "chars": 1343,
+      "missed": [
+        "atto",
+        "comune_origine",
+        "morte_data",
+        "eta",
+        "professione",
+        "padre",
+        "madre",
+        "luogo"
+      ],
+      "text": "Here's the transcription of the Italian civil death register page:\n\n**STEP 1 — Page Layout**\nThe page contains two acts, each occupying a separate column. The left column is for the main act, and the right column is for annotations or additional information.\n\n**STEP 2 — List of Acts**\n- Atto 1: Giuseppa Epifanio\n- Atto 2: Giuseppina Giglio\n\n**STEP 3 — Transcription of Acts**\n\n**Atto 1**\n- Atto 1: (assente)\n- Anno: Millenovecentotrentaquattro\n- Data: il giorno tredici del mese di novembre\n- Ora: alle ore nove, nella Casa Comunale\n- Ufficiale: Io La Rosa Michele delegato dal Podestà\n- Denunzianti: atto [?] di [?]\n- Deceduto: Giuseppa Epifanio, d'anni sessanta, professione contadina, residente in Linguaglossa, nata in Linguaglossa\n- Padre: del fu [?]\n- Madre: del fu [?]\n- Coniuge: coniugata con il fu [?]\n- Testimoni: (assente)\n- Annotazioni: (assente)\n\n**Atto 2**\n- Atto 2: (assente)\n- Anno: Millenovecentotrentaquattro\n- Data: il giorno tredici del mese di novembre\n- Ora: alle ore nove, nella Casa Comunale\n- Ufficiale: Io La Rosa Michele delegato dal Podestà\n- Denunzianti: atto [?] di [?]\n- Deceduto: Giuseppina Giglio, d'anni sessanta, professione contadina, residente in Linguaglossa, nata in Linguaglossa\n- Padre: del fu [?]\n- Madre: del fu [?]\n- Coniuge: coniugata con il fu [?]\n- Testimoni: (assente)\n- Annotazioni: (assente)"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "targeted",
+      "imageMode": "full",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1930",
+      "sample": 1,
+      "ok": true,
+      "fieldScore": 0.5,
+      "criticalScore": 0.5,
+      "dice": 0.5431654676258992,
+      "chars": 442,
+      "missed": [
+        "anno",
+        "ora",
+        "professione",
+        "madre",
+        "coniuge"
+      ],
+      "text": "- atto: 84 (evidence: \"Numero 84\")\n- anno: settanta (evidence: \"L'anno millenovecento settanta\")\n- giorno: ventitre (evidence: \"addi ventitre\")\n- eta: sessanta (evidence: \"di anni sessanta\")\n- professione: NON LEGGIBILE\n- padre: Antonino (evidence: \"da fu Antonino\")\n- madre: Maria Rosaria (evidence: \"e da fu Maria Rosaria\")\n- coniuge: Gioi Coletta (evidence: \"Marito di Gioi Coletta\")\n- luogo: Via Sciotto (evidence: \"posta in Via Sciotto\")"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "targeted",
+      "imageMode": "full",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1930",
+      "sample": 2,
+      "ok": true,
+      "fieldScore": 0.5,
+      "criticalScore": 0.5,
+      "dice": 0.5491949910554562,
+      "chars": 448,
+      "missed": [
+        "anno",
+        "ora",
+        "professione",
+        "madre",
+        "coniuge"
+      ],
+      "text": "- atto: 84 (evidence: \"Numero 84\")\n- anno: settantotto (evidence: \"L'anno millenovecento settantotto\")\n- giorno: ventitre (evidence: \"addi ventitre\")\n- eta: sessanta (evidence: \"di anni sessanta\")\n- professione: NON LEGGIBILE\n- padre: Antonino (evidence: \"da fu Antonino\")\n- madre: Maria Rosaria (evidence: \"e da fu Maria Rosaria\")\n- coniuge: Gioi Coletta (evidence: \"Marito di Gioi Coletta\")\n- luogo: Via Sciotto (evidence: \"posta in Via Sciotto\")"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "targeted",
+      "imageMode": "full",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1934",
+      "sample": 1,
+      "ok": true,
+      "fieldScore": 0,
+      "criticalScore": 0,
+      "dice": 0.45861807137433563,
+      "chars": 447,
+      "missed": [
+        "atto",
+        "anno",
+        "comune_origine",
+        "morte_data",
+        "eta",
+        "professione",
+        "padre",
+        "madre",
+        "luogo"
+      ],
+      "text": "Here are the answers to your questions based on the provided Italian civil death register page:\n\n- atto: 195 (evidence: \"N° 195\")\n- anno: trentotto (evidence: \"L'anno millenovecento trentotto\")\n- giorno: otto (evidence: \"addi otto\")\n- eta: sessanta (evidence: \"di anni sessanta\")\n- professione: NON LEGGIBILE\n- padre: Giuseppe (evidence: \"figlio di Giuseppe\")\n- madre: Maria (evidence: \"e di Maria\")\n- coniuge: NON LEGGIBILE\n- luogo: NON LEGGIBILE"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "targeted",
+      "imageMode": "full",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1934",
+      "sample": 2,
+      "ok": true,
+      "fieldScore": 0,
+      "criticalScore": 0,
+      "dice": 0.48997772828507796,
+      "chars": 482,
+      "missed": [
+        "atto",
+        "anno",
+        "comune_origine",
+        "morte_data",
+        "eta",
+        "professione",
+        "padre",
+        "madre",
+        "luogo"
+      ],
+      "text": "Here are the answers to your questions based on the provided Italian civil death register page:\n\n- atto: 195 (evidence: \"N° 195\")\n- anno: trentotto (evidence: \"L'anno millenovecento trentotto\")\n- giorno: otto (evidence: \"addi otto\")\n- eta: sessanta (evidence: \"di anni sessanta\")\n- professione: contadino (evidence: \"contadino\")\n- padre: Michele (evidence: \"da fu Michele\")\n- madre: Maria Giuditta (evidence: \"e da fu Maria Giuditta\")\n- coniuge: NON LEGGIBILE\n- luogo: NON LEGGIBILE"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "english",
+      "imageMode": "full",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1930",
+      "sample": 1,
+      "ok": true,
+      "fieldScore": 0.6,
+      "criticalScore": 0.3333333333333333,
+      "dice": 0.5915492957746479,
+      "chars": 1972,
+      "missed": [
+        "anno",
+        "eta",
+        "madre",
+        "coniuge"
+      ],
+      "text": "Here's the information extracted from the death register page:\n\n| Field | Value in Italian | Confidence |\n|---|---|---|\n| Numero | 84 | High |\n| Nome del defunto | Emmi Egidio | High |\n| L'anno millenovecento | settanta | High |\n| addì | ventitre | High |\n| di (mese) | ottobre | High |\n| a ore | undici | High |\n| e minuti | dieci | High |\n| Ufficiale dello Stato Civile del Comune di | Girifalco | High |\n| Nome dell'Ufficiale | Gangemi Giovanni | High |\n| di anni | trentotto | High |\n| professione dell'Ufficiale | falegname | High |\n| domiciliato in | Girifalco | High |\n| e (nome del secondo dichiarante) | Stefano Giovanni | High |\n| di anni | cinquantadue | High |\n| professione del secondo dichiarante | giardiniere | High |\n| domiciliato in | Girifalco | High |\n| han dichiarato che a ore | ventidue | High |\n| e minuti | dieci | High |\n| di (giorno) | ventitre | High |\n| nella casa posta in | Via Sciotto | High |\n| al numero | 19 | High |\n| è morto | Emmi Egidio | High |\n| di anni | quaranta | High |\n| professione del defunto | bracciante | High |\n| residente in | Girifalco | High |\n| nato in | Girifalco | High |\n| da fu (nome del padre) | Antonino | High |\n| e da fu (nome della madre) | Marti Rosaria | High |\n| professione della madre | casalinga | High |\n| domiciliata in | Girifalco | High |\n| stato civile del defunto | Marito di Gioi Coletta | High |\n| A quest'atto sono stati presenti quali testimoni | Ragonese Egidio | High |\n| di anni | quarantuno | High |\n| professione del primo testimone | becchino | High |\n| e (nome del secondo testimone) | Catarinaro Antonino | High |\n| di anni | quarantasei | High |\n| professione del secondo testimone | becchino | High |\n| gli intervenuti | si è da me e dai denunzianti sottoscritto, avendo dichiarato i testimoni essere analfabeti | High |\n| Firma dell'Ufficiale | Gangemi Giovanni | High |\n| Firma del secondo dichiarante | D. Ragazzo Giovanni | High |\n| Firma del primo dichiarante | Melle | High |"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "english",
+      "imageMode": "full",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1930",
+      "sample": 2,
+      "ok": true,
+      "fieldScore": 0.3,
+      "criticalScore": 0.16666666666666666,
+      "dice": 0.5816368923971749,
+      "chars": 2063,
+      "missed": [
+        "anno",
+        "eta",
+        "professione",
+        "padre",
+        "madre",
+        "coniuge",
+        "luogo"
+      ],
+      "text": "Here's the transcription of the Italian civil death register page:\n\n| Field | Value in Italian | Confidence |\n|---|---|---|\n| Numero | 84 | High |\n| Nome del defunto | Emmi Egidio | High |\n| L'anno | millenovecentosettantotto | High |\n| addì | ventitre | High |\n| di | ottobre | High |\n| a ore | undici | High |\n| e minuti | dieci | High |\n| Ufficiale dello Stato Civile del Comune di | Genzano di Roma | High |\n| Avanti a me | Emmi dottor | High |\n| Segretario delegato dal Commissario | Prefettizio con atto del | High |\n| L'anno | millenovecentosettanta | High |\n| sono comparsi | Gangelini Giovanni | High |\n| di anni | trentotto | High |\n| professione | falegname | High |\n| domiciliato in | Genzano di Roma | High |\n| e | Stefano Giovanni | High |\n| di anni | cinquantadue | High |\n| professione | giardiniere | High |\n| domiciliato in | Genzano di Roma | High |\n| quali mi han dichiarato che a ore | ventidue | High |\n| e minuti | dieci | High |\n| del giorno | ventitre | High |\n| del mese | ottobre | High |\n| dell'anno | millenovecentosettantotto | High |\n| nella casa posta in | Via Giotto | High |\n| al numero | 19 | High |\n| è morto | Emmi Egidio | High |\n| di anni | novanta | High |\n| professione | pensionato | High |\n| residente in | Genzano di Roma | High |\n| nato in | Genzano di Roma | High |\n| da fu | Antonio | High |\n| e da fu | Marti Rosaria | High |\n| stato civile | celibe | High |\n| A quest'atto sono stati presenti quali testimoni | Ragone Egidio | High |\n| di anni | cinquantuno | High |\n| professione | becchino | High |\n| e | Catalano Antonio | High |\n| di anni | quarantasei | High |\n| professione | becchino | High |\n| entrambi residenti in questo Comune. Letto il presente atto a tutti gli intervenuti | si è da me e dai denunzianti sottoscritto avendo dichiarato i testimoni essere analfabeti | High |\n| Firma Ufficiale dello Stato Civile | Gangelini Giovanni | High |\n| Firma Denunziante 1 | Emmi | High |\n| Firma Denunziante 2 | Ragone Giovanni | High |\n| Firma Testimone 1 | Nullo | High |\n| Firma Testimone 2 | Nullo | High |"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "english",
+      "imageMode": "full",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1934",
+      "sample": 1,
+      "ok": true,
+      "fieldScore": 0,
+      "criticalScore": 0,
+      "dice": 0.5265225933202358,
+      "chars": 60474,
+      "missed": [
+        "atto",
+        "anno",
+        "comune_origine",
+        "morte_data",
+        "eta",
+        "professione",
+        "padre",
+        "madre",
+        "luogo"
+      ],
+      "text": "Here's the information extracted from the Italian civil death register page:\n\n**Printed Form Fields:**\n\n*   Numero\n*   Nome e Cognome del defunto\n*   Data di morte\n*   Luogo di morte\n*   Età\n*   Stato civile\n*   Professione\n*   Domicilio\n*   Causa della morte\n*   Dichiarante (Nome e Cognome)\n*   Dichiarante (Relazione con il defunto)\n*   Dichiarante (Età)\n*   Dichiarante (Professione)\n*   Dichiarante (Domicilio)\n*   Testimone 1 (Nome e Cognome)\n*   Testimone 1 (Età)\n*   Testimone 1 (Professione)\n*   Testimone 1 (Domicilio)\n*   Testimone 2 (Nome e Cognome)\n*   Testimone 2 (Età)\n*   Testimone 2 (Professione)\n*   Testimone 2 (Domicilio)\n*   Ufficiale dello Stato Civile\n\n**Extracted Data:**\n\n| Field | Value in Italian | Confidence |\n| :-------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "english",
+      "imageMode": "full",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1934",
+      "sample": 2,
+      "ok": true,
+      "fieldScore": 0.1111111111111111,
+      "criticalScore": 0.2,
+      "dice": 0.5895316804407713,
+      "chars": 1900,
+      "missed": [
+        "atto",
+        "comune_origine",
+        "morte_data",
+        "eta",
+        "professione",
+        "padre",
+        "madre",
+        "luogo"
+      ],
+      "text": "Here's the information extracted from the Italian civil death register page, presented as a table:\n\n| Field | Value in Italian | Confidence |\n|---|---|---|\n| Numero d'ordine | 195 | High |\n| Cognome e Nome del defunto | Giuliano Egidio | High |\n| Data di morte (giorno) | addì ventisette | High |\n| Data di morte (mese) | di novembre | High |\n| Data di morte (anno) | millenovecento trentaquattro | High |\n| Ora di morte | alle ore nove, nella Casa Comunale | High |\n| Nome del dichiarante | La Rosa Michele | High |\n| Età del dichiarante | di anni sessantaquattro | High |\n| Professione del dichiarante | proprietario | High |\n| Residenza del dichiarante | in questo Comune | High |\n| Relazione del dichiarante con il defunto | zio | High |\n| Nome del secondo dichiarante | Affidato Gello | High |\n| Età del secondo dichiarante | di anni sessantotto | High |\n| Professione del secondo dichiarante | proprietario | High |\n| Residenza del secondo dichiarante | in questo Comune | High |\n| Relazione del secondo dichiarante con il defunto | zio | High |\n| Nome del defunto | Giuliano Egidio | High |\n| Sesso del defunto | maschio | High |\n| Età del defunto | di anni settantuno | High |\n| Professione del defunto | proprietario | High |\n| Luogo di nascita del defunto | in questo Comune | High |\n| Residenza del defunto | in questo Comune | High |\n| Stato civile del defunto | celibe | High |\n| Nome del padre del defunto | Giuliano Giuseppe | High |\n| Professione del padre del defunto | proprietario | High |\n| Residenza del padre del defunto | in questo Comune | High |\n| Nome della madre del defunto | La Rosa Maria | High |\n| Professione della madre del defunto | proprietaria | High |\n| Residenza della madre del defunto | in questo Comune | High |\n| Luogo di morte | nella Casa Comunale | High |\n| Causa di morte | per morte naturale | High |\n| Ufficiale dello Stato Civile | M. La Rosa | High |"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "json",
+      "imageMode": "full",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1930",
+      "sample": 1,
+      "ok": true,
+      "fieldScore": 0.4,
+      "criticalScore": 0.16666666666666666,
+      "dice": 0.4731610337972167,
+      "chars": 334,
+      "missed": [
+        "anno",
+        "eta",
+        "professione",
+        "padre",
+        "madre",
+        "coniuge"
+      ],
+      "text": "```json\n{\"acts\":[{\"atto\":\"84\",\"deceased\":\"Emmi Egidio\",\"anno\":\"millenovecentosettantotto\",\"giorno\":\"ventitre\",\"morte_ora\":\"ventidue\",\"eta\":\"anni quaranta\",\"professione\":\"manovale\",\"padre\":\"Emmi Ignazio\",\"madre\":\"Marti Rosaria\",\"coniuge\":\"Marito di Gioi Colletta\",\"luogo\":\"Via Sciotto al numero due\",\"uncertain\":[\"Emmi Ignazio\"]}]}\n```"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "json",
+      "imageMode": "full",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1930",
+      "sample": 2,
+      "ok": true,
+      "fieldScore": 0.3,
+      "criticalScore": 0.16666666666666666,
+      "dice": 0.45271629778672035,
+      "chars": 322,
+      "missed": [
+        "anno",
+        "ora",
+        "eta",
+        "professione",
+        "padre",
+        "madre",
+        "coniuge"
+      ],
+      "text": "```json\n{\"acts\":[{\"atto\":\"84\",\"deceased\":\"Emmi Egidio\",\"anno\":\"millenovecentosettantotto\",\"giorno\":\"ventitre\",\"morte_ora\":\"ventitre\",\"eta\":\"anni quaranta\",\"professione\":\"manovale\",\"padre\":\"Emmi Ignazio\",\"madre\":\"Marti Rosaria\",\"coniuge\":\"Marietta di Gioi Colletta\",\"luogo\":\"Via Sciotto\",\"uncertain\":[\"Emmi Ignazio\"]}]}\n```"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "json",
+      "imageMode": "full",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1934",
+      "sample": 1,
+      "ok": true,
+      "fieldScore": 0.1111111111111111,
+      "criticalScore": 0.2,
+      "dice": 0.544674767691208,
+      "chars": 744,
+      "missed": [
+        "anno",
+        "comune_origine",
+        "morte_data",
+        "eta",
+        "professione",
+        "padre",
+        "madre",
+        "luogo"
+      ],
+      "text": "```json\n{\"acts\": [\n  {\n    \"atto\": \"n. 4\",\n    \"deceased\": \"Giuliano Egidio\",\n    \"anno\": \"milleottocentosettantotto\",\n    \"giorno\": \"dieci di novembre\",\n    \"morte_ora\": \"alle ore nove\",\n    \"eta\": \"di anni sessantaquattro\",\n    \"professione\": \"null\",\n    \"padre\": \"null\",\n    \"madre\": \"null\",\n    \"coniuge\": \"null\",\n    \"luogo\": \"nella Casa Comunale\",\n    \"uncertain\": []\n  },\n  {\n    \"atto\": \"n. 5\",\n    \"deceased\": \"Giuliano Egidio\",\n    \"anno\": \"milleottocentosettantotto\",\n    \"giorno\": \"dieci di novembre\",\n    \"morte_ora\": \"alle ore nove\",\n    \"eta\": \"di anni sessantaquattro\",\n    \"professione\": \"null\",\n    \"padre\": \"null\",\n    \"madre\": \"null\",\n    \"coniuge\": \"null\",\n    \"luogo\": \"nella Casa Comunale\",\n    \"uncertain\": []\n  }\n]}\n```"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "json",
+      "imageMode": "full",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1934",
+      "sample": 2,
+      "ok": true,
+      "fieldScore": 0.1111111111111111,
+      "criticalScore": 0.2,
+      "dice": 0.6066350710900474,
+      "chars": 822,
+      "missed": [
+        "anno",
+        "comune_origine",
+        "morte_data",
+        "eta",
+        "professione",
+        "padre",
+        "madre",
+        "luogo"
+      ],
+      "text": "```json\n{\"acts\": [\n  {\n    \"atto\": \"n. 4\",\n    \"deceased\": \"Giuliano Egidio\",\n    \"anno\": \"milleottocentonovantatre\",\n    \"giorno\": \"il giorno dodici del mese di novembre\",\n    \"morte_ora\": \"alle ore nove\",\n    \"eta\": \"di anni sessantaquattro\",\n    \"professione\": \"proprietario\",\n    \"padre\": \"Michele\",\n    \"madre\": \"Maria Antonia\",\n    \"coniuge\": \"null\",\n    \"luogo\": \"nella Casa Comunale\",\n    \"uncertain\": []\n  },\n  {\n    \"atto\": \"n. 5\",\n    \"deceased\": \"Giuliano Egidio\",\n    \"anno\": \"milleottocentonovantatre\",\n    \"giorno\": \"il giorno dodici del mese di novembre\",\n    \"morte_ora\": \"alle ore nove\",\n    \"eta\": \"di anni sessantaquattro\",\n    \"professione\": \"proprietario\",\n    \"padre\": \"Michele\",\n    \"madre\": \"Maria Antonia\",\n    \"coniuge\": \"null\",\n    \"luogo\": \"nella Casa Comunale\",\n    \"uncertain\": []\n  }\n]}\n```"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "fewshot",
+      "imageMode": "full",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1930",
+      "sample": 1,
+      "ok": true,
+      "fieldScore": 0.5,
+      "criticalScore": 0.5,
+      "dice": 0.42436974789915966,
+      "chars": 242,
+      "missed": [
+        "anno",
+        "ora",
+        "eta",
+        "professione",
+        "madre"
+      ],
+      "text": "- Atto n.: 84\n- Anno: millenovecento settanta\n- Data: addi ventitre di ottobre\n- Deceduto: Emmi Egidio, di anni quaranta, falegname\n- Padre: da fu Antonino\n- Madre: e da fu Marti Rosaria\n- Coniuge: marito di Gioi Concetta\n- Luogo: Via Sciotto"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "fewshot",
+      "imageMode": "full",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1930",
+      "sample": 2,
+      "ok": true,
+      "fieldScore": 0.5,
+      "criticalScore": 0.5,
+      "dice": 0.42436974789915966,
+      "chars": 242,
+      "missed": [
+        "anno",
+        "ora",
+        "eta",
+        "professione",
+        "madre"
+      ],
+      "text": "- Atto n.: 84\n- Anno: millenovecento settanta\n- Data: addi ventitre di ottobre\n- Deceduto: Emmi Egidio, di anni quaranta, falegname\n- Padre: da fu Antonino\n- Madre: e da fu Marti Rosaria\n- Coniuge: marito di Gioi Concetta\n- Luogo: Via Sciotto"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "fewshot",
+      "imageMode": "full",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1934",
+      "sample": 1,
+      "ok": true,
+      "fieldScore": 0,
+      "criticalScore": 0,
+      "dice": 0.3224669603524229,
+      "chars": 244,
+      "missed": [
+        "atto",
+        "anno",
+        "comune_origine",
+        "morte_data",
+        "eta",
+        "professione",
+        "padre",
+        "madre",
+        "luogo"
+      ],
+      "text": "- Atto n.: 195\n- Anno: millenovecento trentotto\n- Data: addi ventitre di novembre\n- Deceduto: Giudiciano Egidio, di anni sessantaquattro, contadino\n- Padre: da fu Giuseppe\n- Madre: e da fu [?] Rosa\n- Coniuge: marito di [?] Anna\n- Luogo: Via [?]"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "thinking": {
+        "label": "off",
+        "budget": 0
+      },
+      "promptKey": "fewshot",
+      "imageMode": "full",
+      "thinkingLabel": "off",
+      "budget": 0,
+      "caseKey": "1934",
+      "sample": 2,
+      "ok": true,
+      "fieldScore": 0,
+      "criticalScore": 0,
+      "dice": 0.30728241563055064,
+      "chars": 235,
+      "missed": [
+        "atto",
+        "anno",
+        "comune_origine",
+        "morte_data",
+        "eta",
+        "professione",
+        "padre",
+        "madre",
+        "luogo"
+      ],
+      "text": "- Atto n.: 1925\n- Anno: millenovecento trentuno\n- Data: addi ventidue di novembre\n- Deceduto: Giuliano Egidio, di anni sessanta, contadino\n- Padre: da fu Giuseppe\n- Madre: e da fu [?] Rosa\n- Coniuge: marito di [?] Anna\n- Luogo: Via [?]"
+    }
+  ]
+}

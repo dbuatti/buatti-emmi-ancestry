@@ -27,3 +27,7 @@ dist/
 # Dyad builder files (screenshots of the app)
 .dyad/
 *.tsbuildinfo
+
+# Local HTR tooling (heavy, machine-specific)
+.venv-kraken/
+models/*.mlmodel

@@ -196,13 +196,13 @@ export function Spotlight() {
                   >
                     <div className="flex items-center gap-3">
                       <Avatar personId={m.id} name={person.name} />
-                      <button
-                        onClick={() => navigate(`/research/people/${m.id}`)}
-                        className="min-w-0 text-left flex-1"
+                      <a
+                        href={`/research/people/${m.id}`}
+                        className="min-w-0 text-left flex-1 rounded focus:outline-none focus:ring-2 focus:ring-[#800020]/40"
                       >
                         <div className="font-bold text-sm text-stone-800 truncate hover:underline">{person.name}</div>
                         <div className="text-[11px] text-stone-500 capitalize">{m.relationship}</div>
-                      </button>
+                      </a>
                     </div>
                     <div className="mt-2 flex items-center justify-between text-[11px] font-sans">
                       <span className="font-bold text-stone-700">{score}%</span>

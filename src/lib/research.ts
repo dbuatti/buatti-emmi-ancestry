@@ -1,5 +1,6 @@
 import type { Person } from '@/types';
 import type { OpenQuestion } from '@/types';
+import { getMeta } from '@/lib/person-meta';
 
 export interface CompletenessResult {
   score: number;
@@ -14,6 +15,7 @@ export interface CompletenessResult {
     facts: number;
     questions: number;
     tasks: number;
+    familySearch: number;
   };
 }
 
@@ -103,14 +105,22 @@ export function calculateCompleteness(
     tasksScore = Math.max(0, 1 - pendingTaskCount * 0.2);
   }
 
+  // FamilySearch ID score (10%): the person exists on FamilySearch and the
+  // ID is saved back (familyData or the person-meta sidecar). Living people
+  // are correctly absent from FamilySearch, so they score full marks.
+  const familySearchScore = person.isLiving
+    ? 1.0
+    : (person.familySearchId ?? getMeta(person.id).familySearchId) ? 1.0 : 0.0;
+
   // Weighted average
-  const weights = { records: 0.4, status: 0.2, facts: 0.2, questions: 0.1, tasks: 0.1 };
+  const weights = { records: 0.35, status: 0.2, facts: 0.15, questions: 0.1, tasks: 0.1, familySearch: 0.1 };
   const totalScore =
     recordsScore * weights.records +
     statusScore * weights.status +
     factsScore * weights.facts +
     questionsScore * weights.questions +
-    tasksScore * weights.tasks;
+    tasksScore * weights.tasks +
+    familySearchScore * weights.familySearch;
 
   const score = Math.round(totalScore * 100);
 
@@ -127,6 +137,7 @@ export function calculateCompleteness(
       facts: Math.round(factsScore * 100),
       questions: Math.round(questionsScore * 100),
       tasks: Math.round(tasksScore * 100),
+      familySearch: Math.round(familySearchScore * 100),
     },
   };
 }

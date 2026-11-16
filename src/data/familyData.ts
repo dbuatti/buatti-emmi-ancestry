@@ -335,7 +335,7 @@ export const initialPeople: Person[] = [
     deathDate: 'Unknown',
     spouses: ['clementina-curcozzi'],
     parents: [],
-    children: ['ida-galanti-1904-candidate', 'galanti-alessandro'],
+    children: ['galanti-alessandro'],
     notes: [
       'Father of 1904 Ida Galanti candidate (foglio 5545, Registro 59, Ascoli Piceno). Occupation: barber.',
       'BREAKTHROUGH (22 Jul 2026): Confirmed as real person via WWI Morti allegati — son Galanti Alessandro (fu Ignazio) died 16 Oct 1917. First hard evidence beyond single birth entry that Ignazio + Clementina were a real couple with children in Ascoli Piceno.',
@@ -361,7 +361,7 @@ export const initialPeople: Person[] = [
     deathDate: 'Unknown',
     spouses: ['ignazio-galanti'],
     parents: [],
-    children: ['ida-galanti-1904-candidate', 'galanti-alessandro'],
+    children: ['galanti-alessandro'],
     notes: [
       'Mother of 1904 Ida Galanti candidate (foglio 5545). Surname spelled variously: Curcozzi, Curiozzi, Furcozzi across documents — all clearly the same name.',
       'BREAKTHROUGH (22 Jul 2026): Confirmed as real person via WWI Morti allegati — recorded as mother of Galanti Alessandro (d. 1917). First hard evidence beyond single birth entry.',
@@ -710,26 +710,26 @@ export const initialPeople: Person[] = [
     line: 'Chiappini',
     gender: 'F',
     birthDate: 'Unknown / to be confirmed',
-    deathDate: 'Unknown / to be confirmed',
+    deathDate: '16 January 1935',
     spouses: ['remo-chiappini'],
-    parents: [],
+    parents: ['giuseppe-pirri', 'vincenza-talamonti'],
     children: ['bruna-lilia-chiappini'],
     notes: [
       'Mother of Bruna Lilia Chiappini, confirmed via Branxton Catholic Parish marriage register extract (4 Oct 1952, Ezio Buatti + Lilia Chiappini). Listed as "Irma Pirri", residing in Ascoli Piceno, Italy.',
       'The family story about Remo\'s wife dying of tuberculosis after childbirth (relayed via Alfred Buatti from an aunt) may refer to Irma or may refer to a different wife — unclear whether the story involves the mother of a son (not Lilia) or Irma herself.',
       'KEY FINDING (Aug 2026): Irma Pirri was ALREADY DEAD by 4 October 1952 — recorded on the NSW marriage certificate (reg. 27340/1952, Maitland district) for Ezio Buatti + Lilia Chiappini. Death window 1930–1952, almost certainly at San Benedetto del Tronto; she would have been at most about forty. The narrowest unexplored question in the Chiappini line — nobody has searched for her death record.',
+      'VERIFIED 11/11/2026 (Teramo death act n. 10, ATTI DI MORTE Parte II Serie B): died 16 Jan 1935 (~08:xx, minutes illegible), Sanatorio [Alessandrini? Romualdo?] Villa Mosca, Teramo — age 22 (Daniele zoom 11/11 + FS index; Claude ventisei withdrawn), di Giuseppe e di Talamonti Vincenza (mother provisional: Daniele crop verdict 11/11, recheck at FS full zoom), moglie di Chiappini Remo, nata e residente in San Benedetto del Tronto. Birth year converged 11/11/2026 to ~1912/13: di anni ventidue (Daniele full-zoom — overrules Claude ventisei; FS index agrees 22) + 18 at 1930 marriage + 1913 profile. SBT birth act still wanted as paper proof.',
     ],
     records: [
       { type: 'Birth Record', status: 'Not Found', notes: 'Name now known -- implied ~1911-12 from age 18 at 1930 marriage (arithmetic only). Search SBT parish registers (Antenati has no SBT holdings); Curia D15 route pending.' },
       { type: 'Marriage Record', status: 'Found', notes: 'To Remo Chiappini — 13 Sep 1930, SBT, atto 45 parte 2 serie A. Estratto per riassunto received 06/08/2026 (prot. 0066017/2026, same PDF as Lilia birth). Transcribed in-app; VERIFIED by Daniele in check mode. Act states: Remo 22, Irma 18, both of San Benedetto del Tronto; NESSUNA annotazione. WARNING: riassunto does NOT name parents — parents still need the D10 estratto-with-parents. Implied birth windows (arithmetic, not documents): Remo ~1907–08, Irma ~1911–12. Filed: 1930_San-Benedetto_marriage_Chiappini-Pirri_atto45.' },
-      { type: 'Death Record', status: 'Requested', notes: 'DIED BEFORE 4 Oct 1952 (recorded on NSW marriage cert 27340/1952). Window 1930–1952, probably San Benedetto del Tronto. D14 SENT 05/11/2026 to Sig.ra Rosa De Falco (Comune di SBT, Ufficio Stato Civile): copia integrale of her death act showing her parents, 1930–1952 window, flagging the family story that she may have died at "San Giorgio" (probably Porto San Giorgio, Fermo). The request states explicitly that this is a DEATH act, not one of the birth/marriage acts SBT refused on privacy grounds on 02/11/2026. Secondary route: Curia di San Benedetto del Tronto (Sig.ra Veccia) for the parish burial record.' }
-    ,
+      { type: 'Death Record', status: 'Found', recordId: '1935_Teramo_death_Pirri-Irma_P2SB-n10', notes: 'FOUND + VERIFIED 11/11/2026 by Daniele in check mode (10/10 lines): died 16 Jan 1935 (~08:xx, minutes illegible), Sanatorio [Alessandrini? Romualdo?] Villa Mosca, Teramo — act n. 10, ATTI DI MORTE Parte II Serie B. Age 26, di Giuseppe e di Talamonti Vincenza (mother provisional — Daniele crop verdict 11/11, recheck at FS full zoom), moglie di Chiappini Remo, nata e residente in San Benedetto del Tronto. Filed as 1935_Teramo_death_Pirri-Irma_P2SB-n10 (found via FS profile PX1Q-K7F). D14 (Comune SBT, De Falco) + D15 (Curia, Veccia) now corroboration routes, not discovery — both still waiting.' },
       { type: 'Baptism Record', status: 'Not Found', notes: 'Not yet located' },
       { type: 'Population Register', status: 'Not Found', notes: 'Not yet searched' }],
     lifeEvents: [
       { type: 'birth', status: 'known_no_record', note: 'Unknown. Implied ~1911–12 from age 18 at 13 Sep 1930 marriage (arithmetic only, not a document).' },
       { type: 'marriage', recordId: '1930_San-Benedetto_marriage_Chiappini-Pirri_atto45', status: 'linked', note: 'Married Remo Chiappini 13 Sep 1930, San Benedetto del Tronto — atto n. 45, parte 2, serie A.' },
-      { type: 'death', status: 'known_no_record', note: 'DIED BEFORE 4 Oct 1952 (recorded on NSW marriage cert 27340/1952). Window 1930–1952, probably San Benedetto del Tronto. D14 SENT 05/11/2026 (copia integrale, parents) + Curia D15 parish route — both waiting.' }
+      { type: 'death', recordId: '1935_Teramo_death_Pirri-Irma_P2SB-n10', status: 'linked', note: 'Died 16 Jan 1935, Sanatorio Villa Mosca, Teramo — act n. 10, ATTI DI MORTE Parte II Serie B (age 22: Daniele zoom + FS index; parents Giuseppe + Talamonti Vincenza provisional). D14 (Comune SBT) + D15 (Curia) now corroboration — both still waiting.' }
     ],
     researchStatus: {
       status: 'In Progress',
@@ -764,11 +764,12 @@ export const initialPeople: Person[] = [
     birthDate: '3 February 1870',
     birthPlace: 'Linguaglossa, Province of Catania, Sicily, Italy',
     occupation: 'Farmer (contadino)',
-    deathDate: 'Deceased prior to 1943',
+    deathDate: '22 October 1930',
+    deathPlace: 'Via Sciotto, Linguaglossa, Province of Catania, Sicily, Italy',
     notes: [
       'Birth confirmed via Comune di Linguaglossa estratto: Nati 1870, atto n. 31, parte I (issued 27/10/2026 by Ufficiale delegato Foti Maria Angela). Born 03/02/1870, Linguaglossa. Parents Antonino Emmi × Rosaria Raiti. Margin: married Sgroi Concetta 04/11/1900, Linguaglossa (Matrimoni 1900 n. 59).',
       'Recorded as "DEC" on Gregorio\'s 1943 POW report, and as "fu Egidio" (the late Egidio) on the 1949 Comune di Linguaglossa certificate.',
-      'Parents recorded as fu Antonino Emmi (bracciante, b. ~1849, d. 11 Mar 1889) + Rosaria Nasti/Raiti. Extract gives mother as Raiti; earlier clerks read Nasti (Carmelo Vecchio death act 1889, Concetto Scarlata marriage act 1900) — preserve both until original act checked (Nasti also surname of namesake\'s bride).',
+      'Parents recorded as fu Antonino Emmi (bracciante, b. ~1849, d. 11 Mar 1889) + Rosaria Nasti/Raiti. MOTHER SURNAME SPLIT NOW 3-vs-1 FOR RAITI (13/11/2026): RAITI on the 1930 death act (atto 84, Claude zoomed reading — "-aiti", no long s, capital matching Ragonese below), RAITI on the 2026 Linguaglossa birth estratto, RAITI in the Catania Tribunale index; NASTI only on the 1900 marriage act. Both kept — the original 1870 Nati 1870 act is the decider. Do not treat Nasti as settled.',
       'Married Concetta Sgroi on 4 Nov 1900 in Linguaglossa (atto № 59). Officer: Concetto Scarlata. Witnesses: Cassaniti Vincenzo (40, contadino) and Arlotta Giuseppe (23). Both spouses illiterate.',
       'Father Antonino died when Egidio was ~19. Family lived on Via S. Egidio — Egidio\'s name likely derives from the street.',
       'Father was a bracciante (day labourer), NOT the same Antonino (industrioso, son of Francesco) who fathered the other Egidio Emmi (1868).',
@@ -782,12 +783,12 @@ export const initialPeople: Person[] = [
     records: [
       { type: 'Birth Record', status: 'Found', notes: '03/02/1870, Linguaglossa — Nati 1870, atto n. 31, parte I. Estratto issued 27/10/2026 by Comune di Linguaglossa (Foti Maria Angela). Parents: Antonino Emmi × Rosaria Raiti (variant Nasti). Margin: married Sgroi Concetta 04/11/1900. Atto-number dispute closed 10/11/2026 as 31. Filed as 1870_Linguaglossa_birth_Emmi-Egidio_atto31.' },
       { type: 'Marriage Record', status: 'Found', notes: 'Marriage act atto № 59, 4 Nov 1900, Linguaglossa. Officer: Concetto Scarlata. Witnesses: Cassaniti Vincenzo (40), Arlotta Giuseppe (23). Both illiterate. Banns also atto № 59 (8 Sep 1900) — coincidental same number. CORRECTS earlier banns which had wrong mother (Raiti — clerical slip), father (Salvatore), age (20), and bride occupation (contadina vs industriosa). Estratto per riassunto (Foti, 27/10/2026): NESSUNA annotazione; bride birth date blank on extract. Filed as 1900_Linguaglossa_marriage_Emmi-Sgroi_atto59.' },
-      { type: 'Death Record', status: 'Found', notes: 'Pre-1943 per POW report — confirmed "fu Egidio" on 1949 certificate' }
+      { type: 'Death Record', status: 'Found', recordId: '1930_Linguaglossa_death_Emmi-Egidio_atto84', notes: 'FOUND 12/11/2026: Linguaglossa Morti 1930, atto n. 84 — died 22 Oct 1930 at 10:00pm at Via Sciotto, Linguaglossa; aged 60, bracciante, born Linguaglossa; husband of Sgroi Concetta; son of fu Antonino (bracciante) + fu [Nasti] Rosaria (casalinga). Registrar: Emmi dottor Antonino (possibly a relative — the act does not say). Declarants: Gangemi Giovanni (38, falegname) + Pagano Giovanni (52, guardia). Witnesses: Ragonese Egidio (61, becchino) + Catalano Antonino (46, becchino). Filed as 1930_Linguaglossa_death_Emmi-Egidio_atto84; transcribed by Claude 12/11/2026, awaiting Daniele check-mode verification. Replaces the old "pre-1943 per POW report" estimate with a primary act. Mother still Raiti/Nasti-flagged — this act reads Raiti-like (third vote); the original 1870 birth act is the decider.' }
     ],
     lifeEvents: [
       { type: 'birth', recordId: '1870_Linguaglossa_birth_Emmi-Egidio_atto31', status: 'linked', note: 'Born 03/02/1870, Linguaglossa — Nati 1870 atto n. 31 (estratto Foti 27/10/2026; mother RAITI vs NASTI preserved).' },
       { type: 'marriage', recordId: '1900_Linguaglossa_marriage_Emmi-Sgroi_atto59', status: 'linked', note: 'Married Concetta Sgroi 4 Nov 1900, Linguaglossa — atto n. 59 (estratto Foti 27/10/2026; NESSUNA annotazione).' },
-      { type: 'death', status: 'known_no_record', note: 'Deceased prior to 1943 (POW report "DEC"; "fu Egidio" on 1949 certificate).' }
+      { type: 'death', recordId: '1930_Linguaglossa_death_Emmi-Egidio_atto84', status: 'linked', note: 'Died 22 Oct 1930, 10:00pm, Via Sciotto, Linguaglossa — Morti 1930 atto n. 84 (aged 60, bracciante; husband of Sgroi Concetta; son of fu Antonino + fu [Nasti] Rosaria).' }
     ],
     researchStatus: {
       status: 'Confirmed',
@@ -1690,7 +1691,7 @@ export const initialPeople: Person[] = [
   // --- GENERATION 0: Great-Great-Grandparents (Patanè Line) ---
   {
     id: 'sebastiano-patane-sr',
-    name: 'Sebastiano Patanè',
+    name: 'Sebastiano Patanè (Sr., b. 1850)',
     generation: 0,
     line: 'Patanè',
     gender: 'M',
@@ -1710,6 +1711,7 @@ export const initialPeople: Person[] = [
       'Son Mariano\'s death act (atto 60, 21 Nov 1928, Fiumefreddo Morti 1928) confirms Sebastiano was still alive at age ~78, domiciliato in Fiumefreddo.',
       'Occupation: bracciante → castaldo (by 1885). The Calatabiano years (~1884–1893) were a temporary posting at Contrada Trifilippi.',
       'Sibling: Giuseppa Patanè × Alfio Vecchio (1880).',
+      'NOT the same person as Sebastiano Patanè (son of Rosario + Venera, Rosaria\'s brother) — that is his grandson, named after him. See that page for the 1936 NAA lead.',
       'The 1877–1880 witness Salvatore Raiti at three of Sebastiano\'s children\'s births may be a maternal-side connection — the Raiti surname is now confirmed as Venera Vecchio\'s mother\'s maiden name (Rosaria Raiti, corrected from Raciti per two 1911 acts).',
     ],
     records: [
@@ -1860,7 +1862,7 @@ export const initialPeople: Person[] = [
     deathDate: 'Unknown',
     spouses: ['venera-maccarrone'],
     parents: [],
-    children: ['rosaria-dagata'],
+    children: ['rosaria-dagata', 'giovanni-dagata'],
     notes: [
       'CONFIRMED as father of Rosaria D\'Agata via Fiumefreddo Matrimoni atto 5, 3 May 1876. Age 38 at Rosaria\'s birth (1855), age 59 at her marriage (1876). Occupation: bracciante.',
       'Wife: Venera Maccarrone (industriosa, living 1876, b. ~1818).',
@@ -1890,7 +1892,7 @@ export const initialPeople: Person[] = [
     deathDate: 'Unknown — living in 1876',
     spouses: ['salvatore-dagata'],
     parents: [],
-    children: ['rosaria-dagata'],
+    children: ['rosaria-dagata', 'giovanni-dagata'],
     notes: [
       'CONFIRMED as mother of Rosaria D\'Agata via Fiumefreddo Matrimoni atto 5, 3 May 1876. Occupation: industriosa (home-based textile work). Living at daughter\'s marriage.',
       'Naming convention: firstborn great-granddaughter Venera Patanè (b. 1885, daughter of Rosaria) was named after this grandmother.',
@@ -2035,7 +2037,7 @@ export const initialPeople: Person[] = [
   },
   {
     id: 'sebastiano-patane',
-    name: 'Sebastiano Patanè',
+    name: 'Sebastiano Patanè (son of Rosario + Venera)',
     generation: 2,
     line: 'Patanè',
     gender: 'M',
@@ -2048,14 +2050,14 @@ export const initialPeople: Person[] = [
     notes: [
       'Brother of Rosaria Patanè.',
       'Trained his sister Rosaria in tailoring.',
-      'Named after his paternal grandfather Sebastiano Patanè (Sr.).',
+      'Named after his paternal grandfather Sebastiano Patanè (Sr.) — a different person (grandfather, b. 1850); do not merge.',
       'NAA file A446, 1967/39646 (Item ID 7775953) includes a Sebastiano Patanè b. 18 Feb 1936 — could be this person or another Sebastiano. Access application submitted.',
       'Per Connie Emmi (28 Jun 2026): his mother Venera Vecchio had a nickname "Ni Ni Na" (Nenina?).',
     ],
     records: [
       { type: 'Birth Record', status: 'Not Found', notes: 'No records found in Fiumefreddo — likely born c. 1920s-1930s' },
       { type: 'Death Record', status: 'Not Found', notes: 'No records found' },
-      { type: 'NAA File (A446 1967/39646)', status: 'Searching', notes: 'Requested 28 Jun 2026 — due 2 Nov 2026. Includes a Sebastiano Patanè b. 18 Feb 1936' }
+      { type: 'NAA File (A446 1967/39646)', status: 'Searching', notes: 'Requested 28 Jun 2026 — 90-day deadline PASSED 02/11/2026; NAA still processing. Includes a Sebastiano Patanè b. 18 Feb 1936 — candidate match for this person.' }
     ],
     researchStatus: {
       status: 'Outstanding',

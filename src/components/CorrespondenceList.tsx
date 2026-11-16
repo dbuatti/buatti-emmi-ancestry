@@ -56,7 +56,14 @@ export function CorrespondenceList({ relevance, onSelectThread, setIsDetailOpen 
         setLoading(true);
         setError(null);
         const response = await fetch(`/api/correspondence/genealogy/messages?relevance=${relevance}`);
-        if (!response.ok) throw new Error('Failed to load messages');
+        const contentType = response.headers.get('content-type') || '';
+        if (!response.ok || !contentType.includes('application/json')) {
+          throw new Error(
+            'Correspondence API is not available. ' +
+            'This page needs the local dev server (run `pnpm dev` on the Mac, then open http://localhost:8080). ' +
+            `Server returned ${response.status} ${response.statusText || ''}.`
+          );
+        }
         const data = await response.json();
         setMessages(data.messages || []);
       } catch (err) {

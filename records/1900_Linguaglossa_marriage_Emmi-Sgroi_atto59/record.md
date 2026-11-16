@@ -16,7 +16,7 @@ filed: true
 transcribed: true
 verified: true
 in_app: true
-on_familysearch: false
+on_familysearch: true
 people:
   - egidio-emmi
   - concetta-sgroi
@@ -91,3 +91,4 @@ Name, Marriage
 
 ### 8. Add Source to My Source Box
 Yes — reusable for both spouses' pages.
+

@@ -228,7 +228,7 @@ function PersonPageInner() {
             <div className="flex items-center justify-between text-xs">
               <span className="font-bold">Completeness: {completeness.result.score}%</span>
               <span className="opacity-80 font-sans">
-                Records {completeness.result.breakdown.records} · Status {completeness.result.breakdown.status} · Facts {completeness.result.breakdown.facts} · Questions {completeness.result.breakdown.questions} · Tasks {completeness.result.breakdown.tasks}
+                Records {completeness.result.breakdown.records} · Status {completeness.result.breakdown.status} · Facts {completeness.result.breakdown.facts} · Questions {completeness.result.breakdown.questions} · Tasks {completeness.result.breakdown.tasks} · FS {completeness.result.breakdown.familySearch}
               </span>
             </div>
             <div className="mt-1.5 h-2 rounded-full bg-white/20 overflow-hidden">

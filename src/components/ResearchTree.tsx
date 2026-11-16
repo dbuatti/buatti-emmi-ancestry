@@ -268,6 +268,8 @@ export function ResearchTree() {
     return (
       <g key={n.id} transform={`translate(${n.x + ox},${n.y + oy})`}>
         <title>{label}</title>
+        {/* Opaque halo: masks any connector passing behind this node. */}
+        <circle r={RR + 16} fill="#FBFAF7" />
         <circle r={RR} fill="none" stroke="#e7e5e4" strokeWidth={5} />
         <circle
           r={RR} fill="none" stroke="#059669" strokeWidth={5} strokeLinecap="round"
@@ -437,8 +439,9 @@ export function ResearchTree() {
             const dy = e.y2 - e.y1;
             const len = Math.hypot(dx, dy) || 1;
             // Stop the line at the rings instead of running through the circles.
-            const t1 = (RING_R + 10) / len;
-            const t2 = (RING_R + 10) / len;
+            const trim = RING_R + 22;
+            const t1 = trim / len;
+            const t2 = trim / len;
             const sx = e.x1 + ox + dx * t1;
             const sy = e.y1 + oy + dy * t1;
             const ex = e.x2 + ox - dx * t2;

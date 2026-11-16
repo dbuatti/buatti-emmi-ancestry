@@ -19,7 +19,7 @@ filed: true
 transcribed: true
 verified: true
 in_app: true
-on_familysearch: false
+on_familysearch: true
 pages:
   - 1
   - 2
@@ -90,3 +90,4 @@ Name, Sex, Birth
 
 ### 8. Add Source to My Source Box
 Yes — reusable for Antonino Emmi, Rosaria (Raiti/Nasti), and Concetta Sgroi.
+

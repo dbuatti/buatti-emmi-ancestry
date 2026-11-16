@@ -1,0 +1,219 @@
+{
+  "started": "2026-11-12T04:30:39.335Z",
+  "phase": "2",
+  "matrix": 2,
+  "results": [
+    {
+      "phase": 2,
+      "model": "gemini-2.5-flash",
+      "thinking": false,
+      "promptKey": "targeted",
+      "imageMode": "full",
+      "caseKey": "1930",
+      "ok": true,
+      "fieldScore": 0.5,
+      "fields": [
+        {
+          "field": "atto",
+          "hit": true
+        },
+        {
+          "field": "anno",
+          "hit": false
+        },
+        {
+          "field": "morte_data",
+          "hit": true
+        },
+        {
+          "field": "ora",
+          "hit": false
+        },
+        {
+          "field": "eta",
+          "hit": true
+        },
+        {
+          "field": "professione",
+          "hit": false
+        },
+        {
+          "field": "padre",
+          "hit": true
+        },
+        {
+          "field": "madre",
+          "hit": false
+        },
+        {
+          "field": "coniuge",
+          "hit": false
+        },
+        {
+          "field": "luogo",
+          "hit": true
+        }
+      ],
+      "dice": 0.55,
+      "chars": 450,
+      "text": "- atto: 84 (evidence: \"Numero 84\")\n- anno: settantotto (evidence: \"L'anno millenovecento settantotto\")\n- giorno: ventitre (evidence: \"addi ventitre\")\n- eta: sessanta (evidence: \"di anni sessanta\")\n- professione: NON LEGGIBILE\n- padre: Antonino (evidence: \"da fu Antonino\")\n- madre: Marti Rosaria (evidence: \"e da fu Marti Rosaria\")\n- coniuge: Gioi Colletta (evidence: \"Marito di Gioi Colletta\")\n- luogo: Via Sciotto (evidence: \"posta in Via Sciotto\")"
+    },
+    {
+      "phase": 2,
+      "model": "gemini-2.5-flash",
+      "thinking": false,
+      "promptKey": "targeted",
+      "imageMode": "full",
+      "caseKey": "1934",
+      "ok": true,
+      "fieldScore": 0,
+      "fields": [
+        {
+          "field": "atto",
+          "hit": false
+        },
+        {
+          "field": "anno",
+          "hit": false
+        },
+        {
+          "field": "comune_origine",
+          "hit": false
+        },
+        {
+          "field": "morte_data",
+          "hit": false
+        },
+        {
+          "field": "eta",
+          "hit": false
+        },
+        {
+          "field": "professione",
+          "hit": false
+        },
+        {
+          "field": "padre",
+          "hit": false
+        },
+        {
+          "field": "madre",
+          "hit": false
+        },
+        {
+          "field": "luogo",
+          "hit": false
+        }
+      ],
+      "dice": 0.5530085959885387,
+      "chars": 528,
+      "text": "Here are the answers to your questions based on the provided Italian civil death register page:\n\n- atto: 195 (evidence: \"N° 195\")\n- anno: trentotto (evidence: \"L'anno millenovecento trentotto, addì ventotto del mese di novembre, alle ore nove, nella Casa Comunale\")\n- giorno: ventotto (evidence: \"addì ventotto\")\n- eta: sessanta (evidence: \"di anni sessanta\")\n- professione: NON LEGGIBILE\n- padre: Michele (evidence: \"figlio di fu Michele\")\n- madre: Maria (evidence: \"e di Maria\")\n- coniuge: NON LEGGIBILE\n- luogo: NON LEGGIBILE"
+    },
+    {
+      "phase": 2,
+      "model": "gemini-2.5-flash",
+      "thinking": false,
+      "promptKey": "targeted",
+      "imageMode": "tiles",
+      "caseKey": "1930",
+      "ok": true,
+      "fieldScore": 0.1,
+      "fields": [
+        {
+          "field": "atto",
+          "hit": true
+        },
+        {
+          "field": "anno",
+          "hit": false
+        },
+        {
+          "field": "morte_data",
+          "hit": false
+        },
+        {
+          "field": "ora",
+          "hit": false
+        },
+        {
+          "field": "eta",
+          "hit": false
+        },
+        {
+          "field": "professione",
+          "hit": false
+        },
+        {
+          "field": "padre",
+          "hit": false
+        },
+        {
+          "field": "madre",
+          "hit": false
+        },
+        {
+          "field": "coniuge",
+          "hit": false
+        },
+        {
+          "field": "luogo",
+          "hit": false
+        }
+      ],
+      "dice": 0.5087557603686635,
+      "chars": 420,
+      "text": "- atto: 84 (evidence: \"Numero 84\")\n- anno: settanta (evidence: \"L'anno millenovecento settanta\")\n- giorno: venti (evidence: \"addi venti\")\n- eta: quaranta (evidence: \"di anni quaranta\")\n- professione: sarto (evidence: \"sarto\")\n- padre: Antonio (evidence: \"da fu Antonio\")\n- madre: Rosaria (evidence: \"e da fu Rosaria\")\n- coniuge: Giulia (evidence: \"Marito di Giulia\")\n- luogo: Via Giotto (evidence: \"posta in Via Giotto\")"
+    },
+    {
+      "phase": 2,
+      "model": "gemini-2.5-flash",
+      "thinking": false,
+      "promptKey": "targeted",
+      "imageMode": "tiles",
+      "caseKey": "1934",
+      "ok": true,
+      "fieldScore": 0.1111111111111111,
+      "fields": [
+        {
+          "field": "atto",
+          "hit": false
+        },
+        {
+          "field": "anno",
+          "hit": false
+        },
+        {
+          "field": "comune_origine",
+          "hit": false
+        },
+        {
+          "field": "morte_data",
+          "hit": true
+        },
+        {
+          "field": "eta",
+          "hit": false
+        },
+        {
+          "field": "professione",
+          "hit": false
+        },
+        {
+          "field": "padre",
+          "hit": false
+        },
+        {
+          "field": "madre",
+          "hit": false
+        },
+        {
+          "field": "luogo",
+          "hit": false
+        }
+      ],
+      "dice": 0.41812400635930047,
+      "chars": 390,
+      "text": "- atto: 21 (evidence: \"N° 21\")\n- anno: trenta (evidence: \"L'anno millenovecentotrenta\")\n- giorno: ventitre (evidence: \"addi ventitre\")\n- eta: sessanta (evidence: \"di anni sessanta\")\n- professione: calzolaio (evidence: \"di professione calzolaio\")\n- padre: Giuseppe (evidence: \"figlio di fu Giuseppe\")\n- madre: Maria (evidence: \"e di fu Maria\")\n- coniuge: NON LEGGIBILE\n- luogo: NON LEGGIBILE"
+    }
+  ]
+}
