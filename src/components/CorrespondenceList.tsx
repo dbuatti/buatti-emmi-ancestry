@@ -60,7 +60,9 @@ export function CorrespondenceList({ relevance, onSelectThread, setIsDetailOpen 
         if (!response.ok || !contentType.includes('application/json')) {
           throw new Error(
             'Correspondence API is not available. ' +
-            'This page needs the local dev server (run `pnpm dev` on the Mac, then open http://localhost:8080). ' +
+            'This page needs the local dev server. Open the research centre at ' +
+            'https://macbook-pro-6.tailab1fd5.ts.net:8447/research/centre ' +
+            '(or run `pnpm dev` on the Mac and open http://localhost:8080). ' +
             `Server returned ${response.status} ${response.statusText || ''}.`
           );
         }

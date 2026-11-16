@@ -15,14 +15,23 @@ export function ScanStatusBanner() {
   const [scan, setScan] = useState<ScanInfo[] | null>(null);
   const [loading, setLoading] = useState(true);
   const [scanning, setScanning] = useState(false);
+  const [apiAvailable, setApiAvailable] = useState(true);
 
   const refresh = async () => {
     setLoading(true);
     try {
       const res = await fetch('/api/correspondence/health');
+      const contentType = res.headers.get('content-type') || '';
+      if (!res.ok || !contentType.includes('application/json')) {
+        setApiAvailable(false);
+        setScan([]);
+        return;
+      }
       const json = await res.json();
+      setApiAvailable(true);
       setScan((json?.scan as ScanInfo[]) ?? []);
     } catch {
+      setApiAvailable(false);
       setScan([]);
     } finally {
       setLoading(false);
@@ -51,6 +60,18 @@ export function ScanStatusBanner() {
     return (
       <div className="mb-4 rounded-xl border border-stone-200 bg-[#F4EFE6] px-4 py-3 text-xs text-stone-500 font-sans">
         Checking last Gmail scan…
+      </div>
+    );
+  }
+
+  if (!apiAvailable) {
+    return (
+      <div className="mb-4 rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-xs text-amber-900 font-sans">
+        Correspondence API is unavailable here (this page needs the local dev server). Open{' '}
+        <a href="https://macbook-pro-6.tailab1fd5.ts.net:8447/research/centre" className="underline font-medium">
+          https://macbook-pro-6.tailab1fd5.ts.net:8447/research/centre
+        </a>{' '}
+        instead.
       </div>
     );
   }

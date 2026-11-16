@@ -3851,6 +3851,7 @@ export default defineConfig(() => ({
   server: {
     host: "::",
     port: 8080,
+    allowedHosts: ["localhost", "127.0.0.1", "macbook-pro-6.tailab1fd5.ts.net"],
   },
   ...(isFamilyBuild
     ? { build: { rollupOptions: { input: path.resolve(__dirname, "family.html") } } }
