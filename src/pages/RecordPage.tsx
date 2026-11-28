@@ -4,6 +4,7 @@ import { parseFamilySearchSection } from '@/lib/record-loader';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
+import { FileText } from 'lucide-react';
 import { Input } from '@/components/ui/input';
 import { RecordBody } from '@/components/RecordBody';
 import { RecordViewer } from '@/components/RecordViewer';
@@ -295,9 +296,16 @@ export default function RecordPage() {
 
   if (!record) {
     return (
-      <div className="p-8 text-center">
+      <div className="max-w-5xl mx-auto p-8 text-center">
+        <FileText className="w-12 h-12 text-stone-300 mx-auto mb-3" />
         <h1 className="text-lg font-bold text-stone-800">Record not found</h1>
-        <p className="text-stone-500 mt-2">The record "{recordId}" was not found.</p>
+        <p className="text-stone-500 mt-2 text-sm">The record "{recordId}" doesn't exist or hasn't been filed yet.</p>
+        <button
+          className="mt-4 inline-flex items-center gap-1 text-sm text-[#800020] hover:underline"
+          onClick={() => navigate('/research/records')}
+        >
+          ← Back to all records
+        </button>
       </div>
     );
   }
@@ -467,6 +475,18 @@ export default function RecordPage() {
 
   return (
     <div className="max-w-7xl mx-auto p-4 space-y-6">
+      <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-sans text-stone-500">
+        <button
+          className="inline-flex items-center gap-1 text-[#800020] hover:underline"
+          onClick={() => navigate('/research/records')}
+        >
+          ← Records
+        </button>
+        <span className="text-stone-300">/</span>
+        <span className="text-stone-700 truncate">{frontMatter.type || 'Untitled record'}</span>
+        {frontMatter.verified && <span className="text-emerald-700 font-semibold">· Verified</span>}
+        {frontMatter.on_familysearch && <span className="text-purple-700 font-semibold">· On FamilySearch</span>}
+      </nav>
       <div className="flex flex-col lg:flex-row lg:gap-6 lg:items-start">
         <div className="lg:w-[42%] lg:shrink-0 lg:sticky lg:top-4 lg:h-[calc(100vh-2rem)]">
           <div className="h-full">

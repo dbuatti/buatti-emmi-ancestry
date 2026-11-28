@@ -5,6 +5,7 @@ import { ArrowLeft, Copy, ExternalLink, Trash2, Plus, Check } from 'lucide-react
 import { initialPeople } from '@/data/familyDataWrapper';
 import { initialOpenQuestions } from '@/data/familyDataWrapper';
 import { calculateCompleteness } from '@/lib/research';
+import { PageShell } from '@/components/ui/page-shell';
 import { getAllTasksForPerson } from '../../scripts/next-task';
 import fsChecksJson from '@/data/fs-checks.json';
 import personSkipsJson from '@/data/person-skips.json';
@@ -208,8 +209,18 @@ function PersonPageInner() {
   const notes = meta.notes ?? [];
 
   return (
-    <div className="min-h-screen bg-[#FAF6F0] p-4 md:p-8">
-      <div className="max-w-5xl mx-auto space-y-4">
+    <PageShell>
+      <div className="space-y-4">
+        <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-sans text-stone-500">
+          <button
+            className="inline-flex items-center gap-1 text-[#800020] hover:underline"
+            onClick={() => navigate('/research/people')}
+          >
+            ← People
+          </button>
+          <span className="text-stone-300">/</span>
+          <span className="text-stone-700 truncate">{person.name}</span>
+        </nav>
         <PersonSwitcher current={person} />
 
         {/* Header */}
@@ -457,7 +468,7 @@ function PersonPageInner() {
           <FamilySearchCheck person={person} people={initialPeople} />
         </Section>
       </div>
-    </div>
+    </PageShell>
   );
 }
 
@@ -539,7 +550,7 @@ function PersonSwitcher({ current }: { current: Person }) {
           ))}
         </div>
       )}
-    </div>
+      </div>
   );
 }
 

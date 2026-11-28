@@ -7,6 +7,7 @@ import { toast } from 'sonner';
 import { initialPeople } from '@/data/familyDataWrapper';
 import { getAllRecords } from '@/lib/record-loader';
 import { buildClueReport, type Clue, type ClueReport, type FiledAct, type TextSource } from '@/lib/clues';
+import { PageShell, PageHeader } from '@/components/ui/page-shell';
 
 type TabKey = keyof ClueReport;
 
@@ -107,17 +108,13 @@ export default function Clues() {
   };
 
   return (
-    <div className="min-h-screen bg-[#FAF6F0] text-stone-900 font-serif">
-      <main className="max-w-5xl mx-auto px-4 md:px-8 py-8">
-        <div className="mb-6">
-          <h1 className="text-3xl font-bold text-stone-900 mb-2 flex items-center gap-3">
-            <Lightbulb className="w-7 h-7 text-[#800020]" /> Clues
-          </h1>
-          <p className="text-stone-600 font-sans max-w-3xl">
-            What the tree and the filed records already imply but nobody has acted on yet. Worked out from your own
-            data each time the page opens — nothing here is changed for you, and nothing is sent anywhere.
-          </p>
-        </div>
+    <PageShell>
+      <div className="space-y-6">
+        <PageHeader
+          icon={<Lightbulb className="w-7 h-7" />}
+          title="Clues"
+          subtitle="What the tree and the filed records already imply but nobody has acted on yet. Worked out from your own data each time the page opens — nothing here is changed for you, and nothing is sent anywhere."
+        />
 
         <div role="tablist" aria-label="Clue types" className="grid grid-cols-2 md:grid-cols-4 gap-3 mb-6">
           {TABS.map((t) => {
@@ -232,7 +229,7 @@ export default function Clues() {
           a year is left alone. A contradiction is only shown when it holds under every possible reading. Dismissed
           clues are remembered in this browser only.
         </p>
-      </main>
-    </div>
+      </div>
+    </PageShell>
   );
 }

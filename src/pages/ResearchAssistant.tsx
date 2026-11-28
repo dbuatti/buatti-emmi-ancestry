@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef } from 'react';
+import { PageShell } from '@/components/ui/page-shell';
 import { Card, CardHeader, CardTitle, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -49,8 +50,8 @@ const ResearchAssistant = () => {
   };
 
   return (
-    <div className="min-h-screen bg-[#FAF6F0] text-stone-900 font-serif">
-      <nav className="border-b border-stone-200 px-4 py-3 bg-white sticky top-0 z-10">
+    <PageShell maxWidth="max-w-7xl">
+      <nav className="border-b border-stone-200 -mx-4 md:-mx-8 -mt-8 px-4 py-3 bg-white sticky top-0 z-10 mb-6">
         <div className="max-w-7xl mx-auto flex flex-wrap items-center gap-3">
           <h1 className="text-2xl font-serif font-bold text-[#800020]">Research Assistant</h1>
           <Select onValueChange={(v) => setFilterAccount(v as 'all' | 'daniele' | 'info')}>
@@ -83,7 +84,7 @@ const ResearchAssistant = () => {
         </div>
       </nav>
 
-      <main className="max-w-7xl mx-auto px-4 md:px-8 py-8 space-y-6">
+      <div className="space-y-6">
         {suggestions.length > 0 && (
           <div className="mb-6">
             <h2 className="text-lg font-serif font-bold text-[#800020] mb-4">Automatic Suggestions</h2>
@@ -163,8 +164,8 @@ const ResearchAssistant = () => {
             />
           </div>
         ) : null}
-      </main>
-    </div>
+      </div>
+    </PageShell>
   );
 };
 

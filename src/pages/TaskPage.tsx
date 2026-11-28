@@ -7,6 +7,7 @@ import { Badge } from '@/components/ui/badge';
 import { NextGuide } from '@/components/NextGuide';
 import { AllTasksByPerson } from '@/components/AllTasksByPerson';
 import { getAllRecords } from '@/lib/record-loader';
+import { PageShell, PageHeader } from '@/components/ui/page-shell';
 
 export default function TaskPage() {
   const [records, setRecords] = useState<Awaited<ReturnType<typeof getAllRecords>>>([]);
@@ -18,14 +19,13 @@ export default function TaskPage() {
   const incomplete = records.filter((r) => r.stepNumber < 5);
 
   return (
-    <div className="min-h-screen bg-[#FAF6F0] text-stone-900 font-serif">
-      <main className="max-w-5xl mx-auto px-4 md:px-8 py-8 space-y-6">
-        <div>
-          <h1 className="text-3xl font-bold text-stone-900 mb-2 flex items-center gap-2">
-            <ListTodo className="w-8 h-8 text-[#800020]" /> Tasks
-          </h1>
-          <p className="text-stone-600 font-sans">Your task list — the full picture. Up next is just the pointer.</p>
-        </div>
+    <PageShell>
+      <div className="space-y-6">
+        <PageHeader
+          icon={<ListTodo className="w-7 h-7" />}
+          title="Tasks"
+          subtitle="Your task list — the full picture. Up next is just the pointer."
+        />
 
         <NextGuide compact />
 
@@ -59,7 +59,7 @@ export default function TaskPage() {
             ))}
           </CardContent>
         </Card>
-      </main>
-    </div>
+      </div>
+    </PageShell>
   );
 }

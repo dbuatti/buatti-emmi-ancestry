@@ -12,6 +12,7 @@ import { DecisionsLog } from '@/components/DecisionsLog';
 import { ScanStatusBanner } from '@/components/ScanStatusBanner';
 import { MailLedger } from '@/components/MailLedger';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
+import { PageShell, PageHeader } from '@/components/ui/page-shell';
 
 
 export interface CorrespondenceAttachment {
@@ -80,19 +81,13 @@ export function ResearchCentre() {
   };
 
   return (
-    <div className="min-h-screen bg-[#FAF6F0] text-stone-900 font-serif selection:bg-[#800020]/20 selection:text-[#800020]">
-      <main className="max-w-7xl mx-auto px-4 md:px-8 py-8">
-        <div className="mb-6">
-          <h1 className="text-3xl font-bold text-stone-900 mb-2 flex items-center gap-3">
-            <Mail className="w-8 h-8 text-[#800020]" />
-            Correspondence
-          </h1>
-          <p className="text-stone-600 font-sans max-w-3xl">
-            The living inbox of research correspondence — Gmail messages and attachments Daniele sends or
-            receives, swept daily, classified against the family tree, and turned into tracked requests,
-            drafts and chases.
-          </p>
-        </div>
+    <PageShell maxWidth="max-w-7xl" className="selection:bg-[#800020]/20 selection:text-[#800020]">
+      <div className="space-y-6">
+        <PageHeader
+          icon={<Mail className="w-7 h-7" />}
+          title="Correspondence"
+          subtitle="The living inbox of research correspondence — Gmail messages and attachments Daniele sends or receives, swept daily, classified against the family tree, and turned into tracked requests, drafts and chases."
+        />
 
         <ScanStatusBanner />
 
@@ -173,7 +168,7 @@ export function ResearchCentre() {
             <DecisionsLog />
           </TabsContent>
         </Tabs>
-      </main>
-    </div>
+      </div>
+    </PageShell>
   );
 }

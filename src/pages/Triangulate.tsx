@@ -5,6 +5,7 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Badge } from '@/components/ui/badge';
 import { Crosshair, Copy, ExternalLink, AlertTriangle, CalendarRange, MapPin, FileText, Mail } from 'lucide-react';
+import { PageShell, PageHeader } from '@/components/ui/page-shell';
 import { initialPeople } from '@/data/familyDataWrapper';
 import { getAllRecords, type RecordEntry } from '@/lib/record-loader';
 import { useEffect } from 'react';
@@ -141,18 +142,13 @@ export default function Triangulate() {
   }, [tri, person]);
 
   return (
-    <div className="min-h-screen bg-[#FAF6F0] text-stone-900 font-serif">
-      <main className="max-w-5xl mx-auto px-4 md:px-8 py-8">
-        <div className="mb-6">
-          <h1 className="text-3xl font-bold text-stone-900 mb-2 flex items-center gap-3">
-            <Crosshair className="w-8 h-8 text-[#800020]" />
-            Triangulator
-          </h1>
-          <p className="text-stone-600 font-sans max-w-3xl">
-            Everything the archive knows about one person, turned into search constraints:
-            date windows, places, name evidence, and a ready-to-send request draft.
-          </p>
-        </div>
+    <PageShell>
+      <div className="space-y-6">
+        <PageHeader
+          icon={<Crosshair className="w-7 h-7" />}
+          title="Triangulator"
+          subtitle="Everything the archive knows about one person, turned into search constraints: date windows, places, name evidence, and a ready-to-send request draft."
+        />
 
         {/* Controls */}
         <Card className="border-stone-200 mb-6">
@@ -490,7 +486,7 @@ export default function Triangulate() {
             </Card>
           </div>
         )}
-      </main>
-    </div>
+      </div>
+    </PageShell>
   );
 }

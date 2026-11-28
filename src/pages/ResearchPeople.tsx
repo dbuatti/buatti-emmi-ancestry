@@ -17,6 +17,7 @@ import { FactQualificationPanel } from '@/components/FactQualificationPanel';
 import { PersonTaskList } from '@/components/PersonTaskList';
 import { Spotlight } from '@/components/Spotlight';
 import { calculateCompleteness } from '@/lib/research';
+import { PageShell, PageHeader } from '@/components/ui/page-shell';
 
 interface ThreadLink {
   thread_id: number;
@@ -147,18 +148,12 @@ const ResearchPeople = () => {
   }
 
   return (
-    <div className="min-h-screen bg-[#FAF6F0] text-stone-900 font-serif">
-      <main className="max-w-7xl mx-auto px-4 md:px-8 py-8">
-        <div className="mb-6">
-          <h1 className="text-3xl font-bold text-stone-900 mb-2 flex items-center gap-3">
-            <Users className="w-8 h-8 text-[#800020]" />
-            Research People
-          </h1>
-          <p className="text-stone-600 font-sans max-w-3xl">
-            Systems-analyst view of every person in the tree: research completeness, linked records,
-            open leads, open questions, and connected correspondence threads.
-          </p>
-        </div>
+    <PageShell maxWidth="max-w-7xl">
+      <PageHeader
+        icon={<Users className="w-7 h-7" />}
+        title="Research People"
+        subtitle="Systems-analyst view of every person in the tree: research completeness, linked records, open leads, open questions, and connected correspondence threads."
+      />
 
         <div className="mb-6">
           <Spotlight />
@@ -215,6 +210,13 @@ const ResearchPeople = () => {
 
         {/* People list */}
         <div className="space-y-3">
+          {filteredPeople.length === 0 ? (
+            <div className="rounded-lg border border-dashed border-stone-300 bg-white p-8 text-center">
+              <Users className="w-10 h-10 text-stone-300 mx-auto mb-3" />
+              <p className="text-sm font-semibold text-stone-700 font-sans">No people match your search.</p>
+              <p className="text-xs text-stone-500 font-sans mt-1">Try a different name, place, or clear the filters above.</p>
+            </div>
+          ) : null}
           {filteredPeople.map((person) => {
             const personVerifiedCount = verifiedCounts.get(person.id) ?? 0;
             const unresolvedPersonQs = initialOpenQuestions.filter(
@@ -450,8 +452,7 @@ const ResearchPeople = () => {
             );
           })}
         </div>
-      </main>
-    </div>
+    </PageShell>
   );
 };
 

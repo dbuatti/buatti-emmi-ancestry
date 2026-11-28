@@ -5,6 +5,7 @@ import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/com
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { getAllRecords } from '@/lib/record-loader';
+import { PageShell, PageHeader } from '@/components/ui/page-shell';
 import type { RecordEntry } from '@/lib/record-loader';
 import { stepLabel, WORKFLOW_STEPS, type WorkflowStep } from '@/types/record';
 import { recordTitle } from '@/lib/record-title';
@@ -121,25 +122,19 @@ export default function Records() {
 
   if (records === null) {
     return (
-      <div className="min-h-screen bg-[#FAF6F0] text-stone-900 font-serif">
-        <main className="max-w-5xl mx-auto px-4 md:px-8 py-8">
-          <p className="text-sm text-stone-500 font-sans">Loading records…</p>
-        </main>
-      </div>
+      <PageShell>
+        <p className="text-sm text-stone-500 font-sans">Loading records…</p>
+      </PageShell>
     );
   }
 
   return (
-    <div className="min-h-screen bg-[#FAF6F0] text-stone-900 font-serif">
-      <main className="max-w-5xl mx-auto px-4 md:px-8 py-8">
-        <div className="mb-6">
-          <h1 className="text-3xl font-bold text-stone-900 mb-2 flex items-center gap-3">
-            <FileText className="w-8 h-8 text-[#800020]" />
-            Records
-          </h1>
-          <p className="text-stone-600 font-sans max-w-3xl">
-            Every transcription record filed in the research workspace. Filter by type, person, or workflow step.
-          </p>
+    <PageShell>
+      <PageHeader
+        icon={<FileText className="w-7 h-7" />}
+        title="Records"
+        subtitle="Every transcription record filed in the research workspace. Filter by type, person, or workflow step."
+      />
           <div className="mt-3 flex gap-2 font-sans">
             <button
               onClick={() => setView('all')}
@@ -159,7 +154,6 @@ export default function Records() {
               {fsReady.length} ready now (verified — open the record, use its FamilySearch section, attach, then tick it done). The rest need transcribing or your check-mode verify first. Every sourced person and record you add is another hook for relatives to find you.
             </p>
           )}
-        </div>
 
         {/* Filters */}
         <div className="mb-6 flex flex-wrap items-end gap-3">
@@ -236,7 +230,26 @@ export default function Records() {
 
         {/* Grouped by type */}
         {Object.keys(grouped).length === 0 ? (
-          <p className="text-sm text-stone-500 font-sans">No records match your filters.</p>
+          <div className="rounded-lg border border-dashed border-stone-300 bg-white p-8 text-center">
+            <FileText className="w-10 h-10 text-stone-300 mx-auto mb-3" />
+            {records.length === 0 ? (
+              <>
+                <p className="text-sm font-semibold text-stone-700 font-sans">No records filed yet.</p>
+                <p className="text-xs text-stone-500 font-sans mt-1">Process files from the <code className="bg-stone-100 px-1 rounded">_inbox</code> folder in OpenCode to create your first record.</p>
+              </>
+            ) : (
+              <>
+                <p className="text-sm font-semibold text-stone-700 font-sans">No records match your filters.</p>
+                <p className="text-xs text-stone-500 font-sans mt-1">Try clearing the filters above, or switch to a different view.</p>
+                <button
+                  className="mt-3 rounded border border-stone-300 bg-white px-3 py-1.5 text-xs font-sans text-stone-600 hover:border-[#800020] hover:text-[#800020]"
+                  onClick={() => { setTypeFilter('all'); setPersonFilter('all'); setStepFilter('all'); setView('all'); }}
+                >
+                  Reset all filters
+                </button>
+              </>
+            )}
+          </div>
         ) : (
           Object.entries(grouped).map(([type, recs]) => (
             <div key={type} className="mb-8">
@@ -292,7 +305,6 @@ export default function Records() {
             </div>
           ))
         )}
-      </main>
-    </div>
+    </PageShell>
   );
 }

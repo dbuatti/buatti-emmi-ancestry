@@ -4,6 +4,7 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
 import { Badge } from '@/components/ui/badge';
 import { Table2, Search } from 'lucide-react';
+import { PageShell, PageHeader } from '@/components/ui/page-shell';
 import { initialPeople } from '@/data/familyDataWrapper';
 import { getAllRecords } from '@/lib/record-loader';
 import {
@@ -181,8 +182,8 @@ export default function Matrix() {
   );
 
   return (
-    <div className="min-h-screen bg-[#FAF6F0] text-stone-900 font-serif">
-      <main className="max-w-7xl mx-auto px-4 md:px-8 py-8">
+    <PageShell maxWidth="max-w-7xl">
+      <div className="space-y-6">
         <div className="mb-6">
           <h1 className="text-3xl font-bold text-stone-900 mb-2 flex items-center gap-3">
             <Table2 className="w-8 h-8 text-[#800020]" />
@@ -442,7 +443,7 @@ export default function Matrix() {
             </CardContent>
           </Card>
         </div>
-      </main>
-    </div>
+      </div>
+    </PageShell>
   );
 }

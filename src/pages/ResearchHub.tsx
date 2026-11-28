@@ -6,6 +6,7 @@ import { getAllRecords, type RecordEntry } from '@/lib/record-loader';
 import { buildClueReport } from '@/lib/clues';
 import eventRequests from '@/data/event-requests.json';
 import { RESEARCH_NAV } from '@/lib/research-nav';
+import { PageShell, PageHeader } from '@/components/ui/page-shell';
 
 const DESCRIPTIONS: Record<string, string> = {
   '/research/tasks': 'The single next thing to do, then the one after that.',
@@ -25,10 +26,14 @@ interface Requests { [key: string]: { requestedOn?: string; requestedFrom?: stri
 
 const DAY = 86_400_000;
 
-function Stat({ to, value, label, hint, tone = 'text-stone-900' }: { to: string; value: string | number; label: string; hint: string; tone?: string }) {
+function Stat({ to, value, label, hint, tone = 'text-stone-900', loading }: { to: string; value: string | number; label: string; hint: string; tone?: string; loading?: boolean }) {
   return (
     <Link to={to} className="block rounded-lg border border-stone-200 bg-white p-4 hover:border-[#800020] transition-colors">
-      <span className={`block text-3xl font-bold font-serif ${tone}`}>{value}</span>
+      {loading ? (
+        <span className="block h-9 w-16 rounded bg-stone-200 animate-pulse" />
+      ) : (
+        <span className={`block text-3xl font-bold font-serif ${tone}`}>{value}</span>
+      )}
       <span className="block text-sm font-sans font-medium text-stone-800 mt-1">{label}</span>
       <span className="block text-xs font-sans text-stone-500 mt-0.5">{hint}</span>
     </Link>
@@ -72,14 +77,11 @@ export default function ResearchHub() {
   const sections = RESEARCH_NAV.filter((n) => n.to !== '/research');
 
   return (
-    <div className="min-h-screen bg-[#FAF6F0] text-stone-900 font-serif">
-      <main className="max-w-5xl mx-auto px-4 md:px-8 py-8">
-        <div className="mb-6">
-          <h1 className="text-3xl font-bold text-stone-900 mb-2">Research</h1>
-          <p className="text-stone-600 font-sans">
-            {initialPeople.length} people in the tree · {loading ? '…' : stats.total} documents filed.
-          </p>
-        </div>
+    <PageShell>
+      <PageHeader
+        title="Research"
+        subtitle={`${initialPeople.length} people in the tree · ${loading ? '…' : stats.total} documents filed.`}
+      />
 
         <section aria-label="Where things stand" className="grid grid-cols-2 md:grid-cols-4 gap-3 mb-8">
           <Stat
@@ -88,6 +90,7 @@ export default function ResearchHub() {
             label="Records to work on"
             hint={loading ? 'Reading records…' : `${stats.toTranscribe} to transcribe · ${stats.toCheck} to check · ${stats.verified} verified`}
             tone={stats.toCheck + stats.toTranscribe > 0 ? 'text-[#800020]' : 'text-emerald-700'}
+            loading={loading}
           />
           <Stat
             to="/research/tasks"
@@ -95,6 +98,7 @@ export default function ResearchHub() {
             label="Requests awaiting a reply"
             hint={stats.overdue > 0 ? `${stats.overdue} waiting over 30 days — time to chase` : 'None overdue'}
             tone={stats.overdue > 0 ? 'text-amber-700' : 'text-stone-900'}
+            loading={loading}
           />
           <Stat
             to="/research/clues"
@@ -102,12 +106,14 @@ export default function ResearchHub() {
             label="Contradictions in the tree"
             hint="Links and dates that can't all be true"
             tone={stats.toFix ? 'text-amber-700' : 'text-emerald-700'}
+            loading={loading}
           />
           <Stat
             to="/research/clues"
             value={stats.cited ?? '–'}
             label="Known acts not yet filed"
             hint="Mentioned by number in your notes"
+            loading={loading}
           />
         </section>
 
@@ -131,7 +137,6 @@ export default function ResearchHub() {
             );
           })}
         </div>
-      </main>
-    </div>
+    </PageShell>
   );
 }

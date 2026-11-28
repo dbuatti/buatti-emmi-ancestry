@@ -1,6 +1,7 @@
 import { AreaSwitcher } from '@/components/AreaSwitcher';
 import { Button } from '@/components/ui/button';
 import { GitFork, Users } from 'lucide-react';
+import { PageShell } from '@/components/ui/page-shell';
 import { useNavigate } from 'react-router-dom';
 
 /**
@@ -10,8 +11,8 @@ import { useNavigate } from 'react-router-dom';
 const FamilyArea = () => {
   const navigate = useNavigate();
   return (
-    <div className="min-h-screen bg-[#FAF6F0] text-stone-900 font-serif">
-      <header className="border-b border-stone-200 bg-[#F4EFE6] py-6 px-4 md:px-8">
+    <PageShell>
+      <header className="border-b border-stone-200 bg-[#F4EFE6] -mx-4 md:-mx-8 -mt-8 px-4 md:px-8 py-6 mb-6 rounded-b-xl">
         <div className="max-w-5xl mx-auto flex items-center justify-between gap-4">
           <div>
             <h1 className="text-2xl md:text-3xl font-bold text-[#800020] font-serif">Buatti — Emmi Family</h1>
@@ -20,7 +21,7 @@ const FamilyArea = () => {
           <AreaSwitcher />
         </div>
       </header>
-      <main className="max-w-5xl mx-auto px-4 md:px-8 py-10 space-y-6">
+      <main className="py-6 space-y-6">
         <div className="rounded-xl border border-stone-200 bg-white p-6 shadow-sm">
           <h2 className="text-lg font-serif text-[#800020] mb-2">Family area — coming in Phase B</h2>
           <p className="text-sm text-stone-600 font-sans">
@@ -37,7 +38,7 @@ const FamilyArea = () => {
           </div>
         </div>
       </main>
-    </div>
+    </PageShell>
   );
 };
 

@@ -2,6 +2,7 @@ import { useState, useMemo } from 'react';
 import { initialPeople } from '@/data/familyData';
 import { generateGoals, type ResearchGoal } from '@/lib/researchGoals';
 import { BookOpen, ArrowLeft, Search, CheckCircle2, Clock, XCircle } from 'lucide-react';
+import { PageShell } from '@/components/ui/page-shell';
 
 const LINE_COLORS: Record<string, string> = {
   Buatti: 'text-rose-800 border-rose-300 bg-rose-50',
@@ -56,8 +57,8 @@ export default function ResearchGoals() {
   };
 
   return (
-    <div className="min-h-screen bg-[#FAF6F0] text-stone-900 font-serif">
-      <header className="border-b border-stone-200 bg-[#F4EFE6] py-6 px-4 md:px-8">
+    <PageShell maxWidth="max-w-7xl">
+      <header className="border-b border-stone-200 bg-[#F4EFE6] -mx-4 md:-mx-8 -mt-8 px-4 md:px-8 py-6 mb-6 rounded-b-xl">
         <div className="max-w-7xl mx-auto">
           <div className="flex items-center gap-3 mb-4">
             <a href="/" className="text-stone-500 hover:text-[#800020] transition-colors">
@@ -89,7 +90,7 @@ export default function ResearchGoals() {
         </div>
       </header>
 
-      <main className="max-w-7xl mx-auto px-4 md:px-8 py-6">
+      <main className="py-6">
         <div className="grid gap-6 md:grid-cols-2">
           {filtered.map(({ person, goals }) => {
             const isCollapsed = collapsed.has(person.id);
@@ -180,6 +181,6 @@ export default function ResearchGoals() {
       <footer className="border-t border-stone-200 bg-[#F4EFE6] py-6 px-4 text-center text-xs text-stone-400 font-sans">
         Buatti — Emmi Ancestry &middot; Research Goals &middot; Auto-generated from family tree data
       </footer>
-    </div>
+    </PageShell>
   );
 }
