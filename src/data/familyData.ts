@@ -2710,14 +2710,71 @@ export const initialPeople: Person[] = [
     line: 'Emmi',
     gender: 'F',
     isLiving: true,
+    birthDate: '19 February 1966',
+    birthPlace: 'Melbourne, Victoria, Australia',
     parents: ['gregorio-emmi', 'rosaria-patane'],
+    spouses: ['quentin-mcwilliams'],
+    children: ['shae-mcwilliams', 'laine-mcwilliams'],
+    siblings: ['Venera Buatti', 'Concetta ("Connie") Emmi', 'John Emmi', 'Greg Emmi', 'Ross Emmi'],
+    notes: [
+      'Full legal name: Angela Grazia McWilliams (née Emmi) — per email to Daniele, 03 Dec 2026.',
+      'Sister of Venera Buatti.',
+      'Provided crucial family documents (passports, identity card, funeral service card) for this record.',
+      'Husband Quentin John McWilliams (b. 13 Dec 1956, Sydney). Children: Shae Emmi McWilliams (b. 22 May 1998, Mitcham) and Laine Quentin McWilliams (b. 29 Aug 2000, Mitcham).'
+    ],
+    researchStatus: { status: 'Confirmed', details: 'Living. Details confirmed via email from Angie, 03 Dec 2026.' }
+  },
+  {
+    id: 'quentin-mcwilliams',
+    name: 'Quentin John McWilliams',
+    generation: 3,
+    line: 'Other',
+    gender: 'M',
+    isLiving: true,
+    birthDate: '13 December 1956',
+    birthPlace: 'Sydney, New South Wales, Australia',
+    spouses: ['angie-mcwilliams-extended'],
+    parents: [],
+    children: ['shae-mcwilliams', 'laine-mcwilliams'],
+    notes: [
+      'Husband of Angie McWilliams (née Emmi).',
+      'Parents unknown — to be confirmed (Angie offered further details; ask for grandparents names).'
+    ],
+    researchStatus: { status: 'Confirmed', details: 'Living. Birth details confirmed via email from Angie, 03 Dec 2026.' }
+  },
+  {
+    id: 'shae-mcwilliams',
+    name: 'Shae Emmi McWilliams',
+    generation: 4,
+    line: 'Other',
+    gender: 'F',
+    isLiving: true,
+    birthDate: '22 May 1998',
+    birthPlace: 'Mitcham, Victoria, Australia',
     spouses: [],
+    parents: ['quentin-mcwilliams', 'angie-mcwilliams-extended'],
     children: [],
     notes: [
-      'Sister of Venera Buatti.',
-      'Provided crucial family documents (passports, identity card, funeral service card) for this record.'
+      'Child of Quentin John McWilliams and Angie McWilliams (née Emmi).'
     ],
-    researchStatus: { status: 'Confirmed' }
+    researchStatus: { status: 'Confirmed', details: 'Living. Birth details confirmed via email from Angie, 03 Dec 2026.' }
+  },
+  {
+    id: 'laine-mcwilliams',
+    name: 'Laine Quentin McWilliams',
+    generation: 4,
+    line: 'Other',
+    gender: 'M',
+    isLiving: true,
+    birthDate: '29 August 2000',
+    birthPlace: 'Mitcham, Victoria, Australia',
+    spouses: [],
+    parents: ['quentin-mcwilliams', 'angie-mcwilliams-extended'],
+    children: [],
+    notes: [
+      'Child of Quentin John McWilliams and Angie McWilliams (née Emmi).'
+    ],
+    researchStatus: { status: 'Confirmed', details: 'Living. Birth details confirmed via email from Angie, 03 Dec 2026.' }
   },
   {
     id: 'connie-emmi-extended',

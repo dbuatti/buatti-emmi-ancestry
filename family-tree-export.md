@@ -1,12 +1,12 @@
 # Buatti — Emmi Family Tree Export
 
-- **Export date:** 11/11/2026
-- **Total people:** 84 — 82 in the main tree, 2 excluded candidates
+- **Export date:** 03/12/2026
+- **Total people:** 87 — 85 in the main tree, 2 excluded candidates
 - **Research leads stored:** 36 (27 open, 2 ruled out)
 - **Open questions stored:** 19 (14 unresolved, 5 resolved)
 - **Root person:** Daniele Ezio Adriano Buatti (daniele-buatti)
 - **Generation convention:** Daniele = 0, parents = -1, grandparents = -2, etc. Generations are computed from the stored parent/child links (the `generation` field in the data is not relative to Daniele and is used only as a last-resort fallback for disconnected records).
-- **Ordering:** grouped by the stored family-line field (BUATTI–GALANTI, CHIAPPINI–PIRRI, EMMI–PATANÈ, PATANÈ–D'AGATA / VECCHIO–RAITI), then oldest generation first, then birth year, then name.
+- **Ordering:** grouped by the stored family-line field (BUATTI–GALANTI, CHIAPPINI–PIRRI, EMMI–PATANÈ, PATANÈ–D'AGATA / VECCHIO–RAITI, OTHER / EXTENDED), then oldest generation first, then birth year, then name.
 - **Conventions:** dates are rendered DD/MM/YYYY only when that is lossless; every qualifier ("~", "ca.", "likely", "lettura incerta", "?", "Unknown — likely ...", document disagreements) is preserved verbatim. Conflicting readings are both printed, never resolved. Missing values are printed as "unknown".
 
 ---
@@ -668,8 +668,8 @@ _3 people, generations -3 to -2._
 - Relationship to Daniele: great-grandmother (bisnonna), paternal line
 - Generation: -3
 - Born: Unknown / to be confirmed, place unknown
-- Died: Unknown / to be confirmed, place unknown
-- Parents: unknown
+- Died: 16/01/1935, place unknown
+- Parents: unknown (id giuseppe-pirri not in dataset); unknown (id vincenza-talamonti not in dataset)
 - Spouse(s):
   - Remo Chiappini — Marriage Record [Found]: To Remo Chiappini — 13 Sep 1930, SBT, atto 45 parte 2 serie A. Estratto per riassunto received 06/08/2026 (prot. 0066017/2026, same PDF as Lilia birth). Transcribed in-app; VERIFIED by Daniele in check mode. Act states: Remo 22, Irma 18, both of San Benedetto del Tronto; NESSUNA annotazione. WARNING: riassunto does NOT name parents — parents still need the D10 estratto-with-parents. Implied birth windows (arithmetic, not documents): Remo ~1907–08, Irma ~1911–12. Filed: 1930_San-Benedetto_marriage_Chiappini-Pirri_atto45. | Marriage Record [Found]: To Irma Pirri — 13 Sep 1930, SBT, atto 45 parte 2 serie A. Estratto per riassunto received 06/08/2026 (prot. 0066017/2026, same PDF as Lilia birth). Transcribed in-app; VERIFIED by Daniele in check mode. Act states: Remo 22, Irma 18, both of San Benedetto del Tronto; NESSUNA annotazione. WARNING: riassunto does NOT name parents (names/ages/places only) — parents still need the D10 estratto-with-parents. Implied birth windows (arithmetic, not documents): Remo ~1907–08, Irma ~1911–12. Filed: 1930_San-Benedetto_marriage_Chiappini-Pirri_atto45. Also recorded as father on NSW marriage cert 27340/1952.
 - Children: Bruna Lilia Chiappini ("Nonna Lilia")
@@ -677,7 +677,7 @@ _3 people, generations -3 to -2._
 - Sources:
   - Birth Record — Not Found — Name now known -- implied ~1911-12 from age 18 at 1930 marriage (arithmetic only). Search SBT parish registers (Antenati has no SBT holdings); Curia D15 route pending.
   - Marriage Record — Found — To Remo Chiappini — 13 Sep 1930, SBT, atto 45 parte 2 serie A. Estratto per riassunto received 06/08/2026 (prot. 0066017/2026, same PDF as Lilia birth). Transcribed in-app; VERIFIED by Daniele in check mode. Act states: Remo 22, Irma 18, both of San Benedetto del Tronto; NESSUNA annotazione. WARNING: riassunto does NOT name parents — parents still need the D10 estratto-with-parents. Implied birth windows (arithmetic, not documents): Remo ~1907–08, Irma ~1911–12. Filed: 1930_San-Benedetto_marriage_Chiappini-Pirri_atto45.
-  - Death Record — Requested — DIED BEFORE 4 Oct 1952 (recorded on NSW marriage cert 27340/1952). Window 1930–1952, probably San Benedetto del Tronto. D14 SENT 05/11/2026 to Sig.ra Rosa De Falco (Comune di SBT, Ufficio Stato Civile): copia integrale of her death act showing her parents, 1930–1952 window, flagging the family story that she may have died at "San Giorgio" (probably Porto San Giorgio, Fermo). The request states explicitly that this is a DEATH act, not one of the birth/marriage acts SBT refused on privacy grounds on 02/11/2026. Secondary route: Curia di San Benedetto del Tronto (Sig.ra Veccia) for the parish burial record.
+  - Death Record — Found — FOUND + VERIFIED 11/11/2026 by Daniele in check mode (10/10 lines): died 16 Jan 1935 (~08:xx, minutes illegible), Sanatorio [Alessandrini? Romualdo?] Villa Mosca, Teramo — act n. 10, ATTI DI MORTE Parte II Serie B. Age 26, di Giuseppe e di Talamonti Vincenza (mother provisional — Daniele crop verdict 11/11, recheck at FS full zoom), moglie di Chiappini Remo, nata e residente in San Benedetto del Tronto. Filed as 1935_Teramo_death_Pirri-Irma_P2SB-n10 (found via FS profile PX1Q-K7F). D14 (Comune SBT, De Falco) + D15 (Curia, Veccia) now corroboration routes, not discovery — both still waiting.
   - Baptism Record — Not Found — Not yet located
   - Population Register — Not Found — Not yet searched
   - NSW Marriage Certificate (Ezio Buatti + Lilia Chiappini) (Marriage Certificate) — Reg. 27340/1952, Maitland district, NSW. Records Irma Pirri as deceased by 4 Oct 1952. Ordered via NSW BDM Jul 2026.
@@ -686,6 +686,7 @@ _3 people, generations -3 to -2._
   - Mother of Bruna Lilia Chiappini, confirmed via Branxton Catholic Parish marriage register extract (4 Oct 1952, Ezio Buatti + Lilia Chiappini). Listed as "Irma Pirri", residing in Ascoli Piceno, Italy.
   - The family story about Remo's wife dying of tuberculosis after childbirth (relayed via Alfred Buatti from an aunt) may refer to Irma or may refer to a different wife — unclear whether the story involves the mother of a son (not Lilia) or Irma herself.
   - KEY FINDING (Aug 2026): Irma Pirri was ALREADY DEAD by 4 October 1952 — recorded on the NSW marriage certificate (reg. 27340/1952, Maitland district) for Ezio Buatti + Lilia Chiappini. Death window 1930–1952, almost certainly at San Benedetto del Tronto; she would have been at most about forty. The narrowest unexplored question in the Chiappini line — nobody has searched for her death record.
+  - VERIFIED 11/11/2026 (Teramo death act n. 10, ATTI DI MORTE Parte II Serie B): died 16 Jan 1935 (~08:xx, minutes illegible), Sanatorio [Alessandrini? Romualdo?] Villa Mosca, Teramo — age 22 (Daniele zoom 11/11 + FS index; Claude ventisei withdrawn), di Giuseppe e di Talamonti Vincenza (mother provisional: Daniele crop verdict 11/11, recheck at FS full zoom), moglie di Chiappini Remo, nata e residente in San Benedetto del Tronto. Birth year converged 11/11/2026 to ~1912/13: di anni ventidue (Daniele full-zoom — overrules Claude ventisei; FS index agrees 22) + 18 at 1930 marriage + 1913 profile. SBT birth act still wanted as paper proof.
   - Research status: In Progress — Name confirmed as Lilia Chiappini's mother via Branxton marriage extract 10 Jul 2026. KEY: already dead by 4 Oct 1952 (NSW marriage cert 27340/1952) — death window 1930–1952, probably San Benedetto del Tronto. 1930 marriage act (Remo × Irma) requested from SBT anagrafe.
   - Next step: D14 SENT 05/11/2026 to Sig.ra Rosa De Falco (Comune di SBT): death act of Irma Pirri (window 1930–1952) showing her parents. Sent alongside D10 — watch for both replies; SBT has had three requests in a week, so no further nudging.
   - Next step: Ask Curia di San Benedetto del Tronto (Sig.ra Veccia) for Irma Pirri's death/burial record in the parish registers — the "after September 2026" window is now open.
@@ -935,7 +936,7 @@ _18 people, generations -5 to -1._
 - Relationship to Daniele: great-grandfather (bisnonno), maternal line
 - Generation: -3
 - Born: 03/02/1870, Linguaglossa, Province of Catania, Sicily, Italy
-- Died: Deceased prior to 1943, place unknown
+- Died: 22/10/1930, Via Sciotto, Linguaglossa, Province of Catania, Sicily, Italy
 - Parents: Antonino Emmi; Rosaria Nasti (aka Raiti)
 - Spouse(s):
   - Concetta Sgroi — Marriage Record [Found]: Marriage act atto № 59, 4 Nov 1900, Linguaglossa. Officer: Concetto Scarlata. Witnesses: Cassaniti Vincenzo (40), Arlotta Giuseppe (23). Both illiterate. Banns also atto № 59 (8 Sep 1900) — coincidental same number. CORRECTS earlier banns which had wrong mother (Raiti — clerical slip), father (Salvatore), age (20), and bride occupation (contadina vs industriosa). Estratto per riassunto (Foti, 27/10/2026): NESSUNA annotazione; bride birth date blank on extract. Filed as 1900_Linguaglossa_marriage_Emmi-Sgroi_atto59. | Marriage Record [Found]: Marriage act atto № 59, 4 Nov 1900, Linguaglossa. Officer: Concetto Scarlata. CORRECTS earlier banns (8 Sep 1900). Bride age 23, father Gregorio Sgroi. Estratto per riassunto (Foti, 27/10/2026): NESSUNA annotazione; bride birth date blank on extract (use Nati 1877 atto 58: 10 Mar 1877). Filed as 1900_Linguaglossa_marriage_Emmi-Sgroi_atto59.
@@ -944,7 +945,7 @@ _18 people, generations -5 to -1._
 - Sources:
   - Birth Record — Found — 03/02/1870, Linguaglossa — Nati 1870, atto n. 31, parte I. Estratto issued 27/10/2026 by Comune di Linguaglossa (Foti Maria Angela). Parents: Antonino Emmi × Rosaria Raiti (variant Nasti). Margin: married Sgroi Concetta 04/11/1900. Atto-number dispute closed 10/11/2026 as 31. Filed as 1870_Linguaglossa_birth_Emmi-Egidio_atto31.
   - Marriage Record — Found — Marriage act atto № 59, 4 Nov 1900, Linguaglossa. Officer: Concetto Scarlata. Witnesses: Cassaniti Vincenzo (40), Arlotta Giuseppe (23). Both illiterate. Banns also atto № 59 (8 Sep 1900) — coincidental same number. CORRECTS earlier banns which had wrong mother (Raiti — clerical slip), father (Salvatore), age (20), and bride occupation (contadina vs industriosa). Estratto per riassunto (Foti, 27/10/2026): NESSUNA annotazione; bride birth date blank on extract. Filed as 1900_Linguaglossa_marriage_Emmi-Sgroi_atto59.
-  - Death Record — Found — Pre-1943 per POW report — confirmed "fu Egidio" on 1949 certificate
+  - Death Record — Found — FOUND 12/11/2026: Linguaglossa Morti 1930, atto n. 84 — died 22 Oct 1930 at 10:00pm at Via Sciotto, Linguaglossa; aged 60, bracciante, born Linguaglossa; husband of Sgroi Concetta; son of fu Antonino (bracciante) + fu [Nasti] Rosaria (casalinga). Registrar: Emmi dottor Antonino (possibly a relative — the act does not say). Declarants: Gangemi Giovanni (38, falegname) + Pagano Giovanni (52, guardia). Witnesses: Ragonese Egidio (61, becchino) + Catalano Antonino (46, becchino). Filed as 1930_Linguaglossa_death_Emmi-Egidio_atto84; transcribed by Claude 12/11/2026, awaiting Daniele check-mode verification. Replaces the old "pre-1943 per POW report" estimate with a primary act. Mother still Raiti/Nasti-flagged — this act reads Raiti-like (third vote); the original 1870 birth act is the decider.
   - Gregorio Emmi 1943 POW Report (Military Record) — NAA: MP1103/2, 55491
   - 1949 Comune di Linguaglossa Certificate (Civil Certificate) — fu Egidio notation
   - Linguaglossa Marriage Act 1900 (Civil Record) — Atto № 59, 4 Nov 1900. Egidio Emmi (30) + Concetta Sgroi (23). Parents: fu Antonino Emmi + Rosaria Nasti (groom); Gregorio Sgroi + Santa Calì (bride). Officer: Concetto Scarlata. Witnesses: Cassaniti Vincenzo, Arlotta Giuseppe.
@@ -953,7 +954,7 @@ _18 people, generations -5 to -1._
 - Notes:
   - Birth confirmed via Comune di Linguaglossa estratto: Nati 1870, atto n. 31, parte I (issued 27/10/2026 by Ufficiale delegato Foti Maria Angela). Born 03/02/1870, Linguaglossa. Parents Antonino Emmi × Rosaria Raiti. Margin: married Sgroi Concetta 04/11/1900, Linguaglossa (Matrimoni 1900 n. 59).
   - Recorded as "DEC" on Gregorio's 1943 POW report, and as "fu Egidio" (the late Egidio) on the 1949 Comune di Linguaglossa certificate.
-  - Parents recorded as fu Antonino Emmi (bracciante, b. ~1849, d. 11 Mar 1889) + Rosaria Nasti/Raiti. Extract gives mother as Raiti; earlier clerks read Nasti (Carmelo Vecchio death act 1889, Concetto Scarlata marriage act 1900) — preserve both until original act checked (Nasti also surname of namesake's bride).
+  - Parents recorded as fu Antonino Emmi (bracciante, b. ~1849, d. 11 Mar 1889) + Rosaria Nasti/Raiti. MOTHER SURNAME SPLIT NOW 3-vs-1 FOR RAITI (13/11/2026): RAITI on the 1930 death act (atto 84, Claude zoomed reading — "-aiti", no long s, capital matching Ragonese below), RAITI on the 2026 Linguaglossa birth estratto, RAITI in the Catania Tribunale index; NASTI only on the 1900 marriage act. Both kept — the original 1870 Nati 1870 act is the decider. Do not treat Nasti as settled.
   - Married Concetta Sgroi on 4 Nov 1900 in Linguaglossa (atto № 59). Officer: Concetto Scarlata. Witnesses: Cassaniti Vincenzo (40, contadino) and Arlotta Giuseppe (23). Both spouses illiterate.
   - Father Antonino died when Egidio was ~19. Family lived on Via S. Egidio — Egidio's name likely derives from the street.
   - Father was a bracciante (day labourer), NOT the same Antonino (industrioso, son of Francesco) who fathered the other Egidio Emmi (1868).
@@ -1136,17 +1137,21 @@ _18 people, generations -5 to -1._
 ### MCWILLIAMS, Angie (née Emmi)  — ID: angie-mcwilliams-extended
 - Relationship to Daniele: daughter of grandfather (nonno) Gregorio Emmi × grandmother (nonna) Rosaria Patanè (married Emmi), maternal line; sibling of mother (madre) Venera Buatti (née Emmi)
 - Generation: -1
-- Born: unknown
+- Born: 19/02/1966, Melbourne, Victoria, Australia
 - Died: unknown — recorded as living
 - Parents: Gregorio Emmi; Rosaria Patanè (married Emmi)
-- Spouse(s): unknown
-- Children: unknown (none recorded in data)
+- Spouse(s):
+  - Quentin John McWilliams — marriage date/place: unknown (no marriage record in data)
+- Children: Shae Emmi McWilliams; Laine Quentin McWilliams
 - Occupation / residences: unknown
 - Sources: unknown
 - Notes:
+  - Full legal name: Angela Grazia McWilliams (née Emmi) — per email to Daniele, 03 Dec 2026.
   - Sister of Venera Buatti.
   - Provided crucial family documents (passports, identity card, funeral service card) for this record.
-  - Research status: Confirmed
+  - Husband Quentin John McWilliams (b. 13 Dec 1956, Sydney). Children: Shae Emmi McWilliams (b. 22 May 1998, Mitcham) and Laine Quentin McWilliams (b. 29 Aug 2000, Mitcham).
+  - Research status: Confirmed — Living. Details confirmed via email from Angie, 03 Dec 2026.
+- Siblings (as stored): Venera Buatti; Concetta ("Connie") Emmi; John Emmi; Greg Emmi; Ross Emmi
 
 ### EMMI, Greg  — ID: greg-emmi-extended
 - Relationship to Daniele: son of grandfather (nonno) Gregorio Emmi × grandmother (nonna) Rosaria Patanè (married Emmi), maternal line; sibling of mother (madre) Venera Buatti (née Emmi)
@@ -1987,6 +1992,58 @@ _33 people, generations -5 to -1._
   - Son of Pietro Patanè and Maria Patane. His son Jordan Christopher Patanè (1987-1987) predeceased him.
   - Research status: Confirmed
 - Burial: New Ingham Cemetery, Ingham, Queensland — Uniting Sect: 12, Plot: 635.
+
+## OTHER / EXTENDED
+
+_3 people, generations -1 to 0._
+
+#### Generation -1
+
+### MCWILLIAMS, Quentin John  — ID: quentin-mcwilliams
+- Relationship to Daniele: extended family — exact relationship to Daniele not stated in data
+- Generation: -1
+- Born: 13/12/1956, Sydney, New South Wales, Australia
+- Died: unknown — recorded as living
+- Parents: unknown
+- Spouse(s):
+  - Angie McWilliams (née Emmi) — marriage date/place: unknown (no marriage record in data)
+- Children: Shae Emmi McWilliams; Laine Quentin McWilliams
+- Occupation / residences: unknown
+- Sources: unknown
+- Notes:
+  - Husband of Angie McWilliams (née Emmi).
+  - Parents unknown — to be confirmed (Angie offered further details; ask for grandparents names).
+  - Research status: Confirmed — Living. Birth details confirmed via email from Angie, 03 Dec 2026.
+
+#### Generation 0
+
+### MCWILLIAMS, Shae Emmi  — ID: shae-mcwilliams
+- Relationship to Daniele: sister (same generation as Daniele)
+- Generation: 0
+- Born: 22/05/1998, Mitcham, Victoria, Australia
+- Died: unknown — recorded as living
+- Parents: Quentin John McWilliams; Angie McWilliams (née Emmi)
+- Spouse(s): unknown
+- Children: unknown (none recorded in data)
+- Occupation / residences: unknown
+- Sources: unknown
+- Notes:
+  - Child of Quentin John McWilliams and Angie McWilliams (née Emmi).
+  - Research status: Confirmed — Living. Birth details confirmed via email from Angie, 03 Dec 2026.
+
+### MCWILLIAMS, Laine Quentin  — ID: laine-mcwilliams
+- Relationship to Daniele: brother (same generation as Daniele)
+- Generation: 0
+- Born: 29/08/2000, Mitcham, Victoria, Australia
+- Died: unknown — recorded as living
+- Parents: Quentin John McWilliams; Angie McWilliams (née Emmi)
+- Spouse(s): unknown
+- Children: unknown (none recorded in data)
+- Occupation / residences: unknown
+- Sources: unknown
+- Notes:
+  - Child of Quentin John McWilliams and Angie McWilliams (née Emmi).
+  - Research status: Confirmed — Living. Birth details confirmed via email from Angie, 03 Dec 2026.
 
 ## EXCLUDED CANDIDATES
 
